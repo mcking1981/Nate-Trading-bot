@@ -2006,3 +2006,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Saturday — market closed, no trades. Held WMT; Fri final close $133.13 (vs $133.02 pre-close quote), just under $133.19 HWM so GTC trail unchanged at $119.87. Manual -7% cut ~$122.07. Day P&L vs logged 11/27 pre-close snapshot equity $48,922.83 (Alpaca last_equity $48,926.90 = Fri final close; true move flat). Phase P&L uses $50,000 start. Week of 11/23: 1 of 1 BEAR new trades used. Mon 11/30: re-stamp regime (Chop flip needs SPY ≥ ~$742.7 w/ VIX <25); new week slot — KO >$96.93, PG >$173.59, LIN >$505 (verify live), post-09:45 ET, ≤10% BEAR. OPEC+ Sun weekend gap risk. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Nov 29 — EOD Snapshot (Day 185, Sunday)
+
+**Portfolio:** $48,926.90 | **Cash:** $44,001.09 (89.9%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,073.10 (-2.15%)
+**Regime:** BEAR (SPY ~-3.9% vs 50DMA, VIX ~23.81 — per Nov 29 pre-market; 11th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $133.13 | 0.0% | +$69.30 (+1.4%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** Sunday — market closed, no trades. Held WMT at Fri close $133.13; GTC trail unchanged at $119.87 off $133.19 HWM. Manual -7% cut ~$122.07. Day P&L vs logged 11/28 snapshot equity $48,926.90 (= Alpaca last_equity; flat). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Mon 11/30: re-stamp regime (Chop flip needs SPY ≥ ~$742.7 w/ VIX <25); KO >$96.93, PG >$173.59, LIN >$505 (verify live), post-09:45 ET, ≤10% BEAR. Watch OPEC+ outcome for Mon gap. Fix DST cron drift. Patience > activity.
+
+---
