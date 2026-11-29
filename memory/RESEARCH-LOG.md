@@ -5367,3 +5367,50 @@ HOLD. Manage WMT trail (10% GTC $119.87; manual -7% cut ~$122.07). No new entrie
 
 ### Decision
 HOLD. Weekend. Mon 11/30: re-stamp regime; new week = 1 BEAR slot (2nd position allowed), XOM >$166.15 or LIN >$548 by last trade post-09:45 ET, ≤10%, 10% GTC trail. Manage WMT trail. Patience > activity.
+
+## 2026-11-29 — Pre-market Research (Sunday — market closed)
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-3.9% (Fri close $728.32 vs 50DMA $757.89 Financhill / $757.20 Yahoo; Barchart 50DMA $768.61 → -5.2%) | VIX: 23.81 Fri close
+*(Regime limits: max 2 positions, max 10%/position (≈$4.9k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band <25. Chop flip needs SPY ≥ ~$742.7 (-2%) at Mon pre-market. 11th session. Data unchanged since Fri — weekend.)*
+
+### Account Snapshot
+- Equity: $48,926.90 | Cash: $44,001.09 | Buying power: $189,796.63 | Daytrade count: n/a | 1 position (WMT 37sh), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- All data STALE (Fri 11/27 half-day). S&P 7,297.49 (+1.6%), week +5.6%; all 11 sectors up on thin volume; still >10% off record. No Sunday futures yet.
+- Oil Fri: WTI ~$82.80 (-1.1%), Brent ~$90-95 (sources conflict). Houthi strikes on Saudi energy infra ongoing.
+- 10Y ~4.94%, 2Y 4.70%. DXY no fresh print (~104 per 11/28 log).
+- OPEC+ today (Sun): no outcome yet; previews = Q1/2027 targets unchanged; Iraq baseline dispute; 2027 surplus 2-5 mb/d forecast → low surprise, mild bearish oil bias.
+- Week: Tue JOLTS + ISM Mfg, Wed ADP, Thu ISM Svcs + claims, Fri 12/4 NFP. FOMC 12/8-9 (hike ~priced). AWS re:Invent 11/30-12/4.
+- No weekend Fed/geopolitical surprise found.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (totalrealreturns): XLE +40.7%, XLP +21.6%, XLV +20.5%, XLB +16.5%, XLRE +12.0%, XLK +11.6%; XLC -7.9% weakest.
+- Off-peak: XLP 0% (ATH), XLV -2.9%, XLB -3.3%, XLE -11.9% from 10/30 peak → energy momentum broken.
+- Strongest: Staples #1, Materials #2, Healthcare #3 backup.
+- LIN ~$525, ~4% under ~$548 52w high. PG ~$172 vs $173.59 trigger. XOM Alpaca bid $151.4 (stale/one-sided IEX; web ~$158-160 per 11/28) — below $155.5 support either way risk; breakout >$166.15 setup downgraded. CVX ~$213 < $215 reclaim.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- None (Sunday). Fri AMC: none notable.
+- Week AMC: Tue 12/1 MRVL (IR-confirmed; guide rev $3.15B ±5%, EPS $1.10), CRWD; Wed 12/2 CRM, SNOW (verify IR). Implied moves per 11/28 log: CRWD ±18.9%, MRVL ±19.4%, CRM ±13.1%, SNOW ±18.1%.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Fri close $133.13 (+0.9%), day high, light vol; 52w high $135.16. Adobe BF online +12.8%; Salesforce BF +4%, Nov 24-30 +6%. Highest inventory of year; deals through Cyber Monday. Coachella trademark suit (minor). Thesis INTACT. Trail $119.87 (~10% below); manual -7% cut ~$122.07.
+
+### Trade Ideas
+1. LIN — Materials #2 breadth, 52w-high breakout; entry ~$549 only on last trade >$548 post-09:45 ET, stop ~$510 (-7%) / 10% GTC trail, target ~$626 (2:1), ~8sh ≈ $4.4k, regime check: CONDITIONAL (BEAR ≤10%, 1 of 1 weekly slot; primary — non-staple pairing per weekly review)
+2. XOM — DOWNGRADED to watch: energy -11.9% off peak; only revisit on last trade >$166.15 with OPEC+ tailwind. regime check: CONDITIONAL / low priority
+- PG >$173.59 staple backup only (avoid 2nd staple). CVX watch reclaim >$215. Healthcare (LLY/JNJ) watch — no setup levels yet. No tech/semis ahead of MRVL/CRWD/CRM/SNOW vol.
+- If Mon flips CHOP: up to 2 slots ≤15% (≈$7.3k) — LIN + best of PG/XOM on confirmed trigger.
+
+### Risk Factors
+- BEAR 11th session; +5.6% thin holiday week — Mon fade risk (11/23 bounce faded).
+- OPEC+ Sun outcome unknown at run time — energy gap both ways; Houthi/Saudi infra strikes.
+- Heavy data week (ISM, JOLTS, NFP 12/4) into FOMC 12/8-9 hike; 10Y ~4.94%.
+- Risk-on rotation may cap WMT/staples.
+- Data-quality: Alpaca IEX quotes stale/one-sided; web prices conflicting — confirm by last trade.
+- TOOLING: Tavily HTTP 432 (plan/usage limit) on most queries today — research fell back to WebSearch; Mon runs degraded unless quota restored.
+- Market-open DST cron drift unresolved; weekend runs still firing (no schedule guard).
+
+### Decision
+HOLD. Weekend. Mon 11/30: re-stamp regime; new week = 1 BEAR slot (2nd position allowed) — LIN >$548 by last trade post-09:45 ET, ≤10%, 10% GTC trail. Manage WMT trail. Patience > activity.
