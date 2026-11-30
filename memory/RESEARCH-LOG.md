@@ -5414,3 +5414,54 @@ HOLD. Weekend. Mon 11/30: re-stamp regime; new week = 1 BEAR slot (2nd position 
 
 ### Decision
 HOLD. Weekend. Mon 11/30: re-stamp regime; new week = 1 BEAR slot (2nd position allowed) — LIN >$548 by last trade post-09:45 ET, ≤10%, 10% GTC trail. Manage WMT trail. Patience > activity.
+
+## 2026-11-30 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-2.2% to -3.9% (Fri close $728.32; ES futures +0.55% → SPY ~$732 implied; 50DMA $749-758 across sources — Binance perp $735.56/$749.26 ignored, not SPY) | VIX: 23.81 Fri close (no live print; Dec VIX fut ~22.5)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.9k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band <25. Chop flip needs SPY ≥ ~$742.7-$743 live. 12th session.)*
+
+### Account Snapshot
+- Equity: $48,914.88 | Cash: $44,001.09 | Buying power: $189,762.96 | Daytrade count: n/a | 1 position (WMT 37sh), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- Futures: ES +0.5-0.6% (~7,342), NQ +1.2% tech-led. SPX wk +5.6% to 7,297.49; Nov still ~-5%.
+- Oil early: WTI ~$83.57 (+0.6%), Brent ~$95.83 (+0.4%) (one src ~$90); ~-20% m/m.
+- OPEC+ Sun: no deal — Iraq capacity dispute, 2027 baseline punted to June, quotas frozen. Neutral/mildly bearish.
+- Houthis claimed Sat strikes on Aramco Jazan refinery + Hawiyah gas (unconfirmed); Riyadh missile intercepted; Hormuz tanker attacks ongoing.
+- DXY ~104.2 (+0.2%). 10Y ~4.95% (+1.4bp).
+- Week: Tue ISM Mfg (~55.0) + JOLTS (~7.4M) 10:00, Wed ADP, Thu ISM Svcs + claims, Fri NFP (82-90k, UR 4.2%). No CPI/PPI. FOMC 12/8-9 (blackout; hike "widely expected" single-source).
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD thru 11/27: XLE +40.7, XLP +21.6, XLV +20.5, XLB +16.5, XLRE +12.0, XLK +11.6, XLI +7.6, XLF +5.6, XLU +4.6, XLC -7.9; SPY +7.6.
+- Last week: XLB/XLC >+7%, XLK/XLY >+6%, XLI ~+5.5%; XLU/XLV/XLE lagged Fri. Copper +4%, gold +3%.
+- Strongest: Materials (YTD + week) #1; Tech/Discretionary higher-beta #2.
+- LIN ~$525 (mid; 52w high $548.20), ex-div ~12/3. FCX skip (broken, ~$50 vs $79.91 high).
+- AMZN ~$242 (bid only), +4% Fri on holiday; no verified breakout level. AVGO price unverified.
+- PG ~$172 < $173.59 trigger. XOM ~$151 — dead. CVX ~$213 < $215.
+- Alpaca IEX quotes still Fri 13:00 ET, wide/one-sided — confirm live.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO: no majors (CHA, NAT, HMR, BOSC small caps). AMC: RBRK, CANG.
+- Fri/weekend: nothing notable.
+- Week: Tue AMC CRWD, MRVL, OKTA, MDB, NTAP; Wed AMC CRM, SNOW; Thu BMO KR, DG, RY; Thu AMC ULTA, DOCU, VEEV.
+- Holiday: Adobe BF online record $13.1B (+11.1% YoY, beat $12.9B fcst); BF store visits -2.2% (PassBy). Cyber Monday fcst $15.1B (+6.2%). Salesforce actuals pending.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: no material 24h news; Alpaca last $132.81 (stale/wide). +1.2-1.4% vs entry, ~8% above -7% cut ($122.07). Q3 US comps +4.5%; 14 deal days vs 10; Cyber Monday event 11/30-12/2; WMT recap ~12/2. Online strong, stores soft → net positive. Thesis INTACT. Trail $119.87, HWM $133.19.
+
+### Trade Ideas
+1. LIN — Materials #1 sector momentum, 52w-high breakout; entry ~$549 only on last trade >$548.20 post-09:45 ET, stop ~$510.5 (-7%) / 10% GTC trail, target ~$626 (2:1), 8sh ≈ $4.4k (9.0%), regime check: CONDITIONAL PASS (BEAR ≤10%, 1 of 1 weekly slot, 2nd position allowed; non-staple pairing per weekly review)
+2. AMZN — Discretionary/holiday catalyst (Cyber Week), higher-beta; WATCH only — no verified level; revisit only on a confirmed hold above the opening-range high post-09:45 ET with a fresh stop/target calc, ≤10%. regime check: CONDITIONAL (backup to LIN)
+- PG >$173.59 staple backup only (avoid 2nd staple). CVX reclaim >$215 watch. XOM dropped. No semis/software ahead of Tue CRWD/MRVL vol.
+
+### Risk Factors
+- BEAR 12th session; futures green but SPY still >2% below 50DMA — fade risk after thin +5.6% holiday week.
+- Houthi/Saudi energy infra strikes + Hormuz — oil spike risk; OPEC+ no-deal.
+- Heavy data week (ISM, JOLTS, NFP) into FOMC 12/8-9 hike; 10Y ~4.95%, DXY ~104.
+- LIN ex-div ~12/3 (small gap down on ex-date).
+- Data quality: Alpaca IEX quotes stale since Fri; regime 50DMA spread across sources — confirm SPY live at open.
+- TOOLING: Tavily HTTP 432 again (2nd day) — all research via WebSearch. Restore quota.
+- Market-open DST cron drift unresolved.
+
+### Decision
+HOLD (default). New week = 1 BEAR slot: LIN on last trade >$548.20 post-09:45 ET, ≤10%, 10% GTC trail; AMZN backup on confirmed opening-range high. Manage WMT trail. Patience > activity.
