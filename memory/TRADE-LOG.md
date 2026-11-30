@@ -2017,3 +2017,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Sunday — market closed, no trades. Held WMT at Fri close $133.13; GTC trail unchanged at $119.87 off $133.19 HWM. Manual -7% cut ~$122.07. Day P&L vs logged 11/28 snapshot equity $48,926.90 (= Alpaca last_equity; flat). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Mon 11/30: re-stamp regime (Chop flip needs SPY ≥ ~$742.7 w/ VIX <25); KO >$96.93, PG >$173.59, LIN >$505 (verify live), post-09:45 ET, ≤10% BEAR. Watch OPEC+ outcome for Mon gap. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Nov 30 — EOD Snapshot (Day 186, Monday)
+
+**Portfolio:** $48,799.62 | **Cash:** $44,001.09 (90.2%) | **Day P&L:** -$127.28 (-0.26%) | **Phase P&L:** -$1,200.38 (-2.40%)
+**Regime:** BEAR (SPY ~-2.2% to -3.9% vs 50DMA, VIX ~23.81 — per Nov 30 pre-market; 12th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $129.69 | -2.6% | -$57.98 (-1.2%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT -2.6% on staples→tech rotation (Cyber Monday, NQ-led), no stock-specific news; thesis intact. ~$7.6 above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LIN/AMZN/PG/CVX triggers not confirmed; SPY ~$731 < ~$742.7 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 11/29 equity $48,926.90 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Tomorrow: Tue ISM Mfg + JOLTS 10:00, CRWD/MRVL AMC; LIN >$548.20 post-09:45 ET (≤10%), manage WMT. Tavily 432 3rd day; fix DST cron drift. Patience > activity.
+
+---
