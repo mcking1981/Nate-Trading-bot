@@ -5474,3 +5474,9 @@ HOLD (default). New week = 1 BEAR slot: LIN on last trade >$548.20 post-09:45 ET
 - PG: NO CONFIRMED SETUP — stale bid $163.02 vs >$173.59, below. Carry.
 - CVX: NO CONFIRMED SETUP — stale bid $201.49 vs >$215, below. Carry.
 - SPY pre-mkt ~$730.5 (< ~$742.7 Chop flip) — BEAR holds. No entries. HOLD.
+
+### Midday Check — 11:10 ET
+- WMT: HOLD — 37sh @ $128.94 (-3.1% day, -1.8% vs $131.26 entry). >5% above -7% cut ($122.07). Trail $119.87 / HWM $133.19 unchanged. No tighten (<+15%).
+- Sharp drop, no WMT-specific news found (WebSearch; Tavily 432 3rd day). Likely staples→tech rotation on Cyber Monday (NQ-led). Thesis INTACT — no cut.
+- SPY ~$731.4 (< ~$742.7 Chop flip) — BEAR holds. Positions 1/2, cap OK.
+- No trades. Patience > activity.
