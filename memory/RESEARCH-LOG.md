@@ -5480,3 +5480,54 @@ HOLD (default). New week = 1 BEAR slot: LIN on last trade >$548.20 post-09:45 ET
 - Sharp drop, no WMT-specific news found (WebSearch; Tavily 432 3rd day). Likely staples→tech rotation on Cyber Monday (NQ-led). Thesis INTACT — no cut.
 - SPY ~$731.4 (< ~$742.7 Chop flip) — BEAR holds. Positions 1/2, cap OK.
 - No trades. Patience > activity.
+
+## 2026-12-01 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-2.4% to -4.0% (Mon close ~$732.13; 50DMA $750.1-762.5 across sources, mid ~$757) | VIX: 21.81 Mon close (macrotrends; 21.96 alt; -26% Mon)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.9k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band <25. Chop flip needs SPY ≥ ~$742 live (vs ~$757 50DMA). 13th session.)*
+
+### Account Snapshot
+- Equity: $48,792.59 | Cash: $44,001.09 | Buying power: $189,420.56 | Daytrade count: n/a | 1 position (WMT 37sh, -1.3%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- Futures mildly green: ES ~7,375 (+0.3%), YM +0.3%, NQ +0.2%.
+- Oil: WTI ~$84.16, Brent ~$92.40 (06:21 UTC) — slightly lower vs Fri. Conflicting stale sources ignored.
+- VIX 21.81 Mon (-26%; 3rd 20%+ drop this month). DXY ~104.36 (-0.07%). 10Y ~4.93-4.96%.
+- Today 10:00 ET: ISM Mfg (cons 55.0-55.2, prior 55.5) + JOLTS (Oct). No CPI/PPI/FOMC. Fri NFP; CPI 12/10; FOMC 12/8-9.
+- SPY Mon ~$732.13 (Fri $728.68); near 200DMA (~$733).
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +37.9, XLP +19.3, XLV +19.0, XLB +15.0, XLK +11.2; laggards XLU +2.4, XLF +4.4.
+- Last 5d: Tech +9.0, Comm Svcs +4.9, Materials +4.6, Discretionary +4.3. Week-to-date XLB +7.9, XLC +7.5.
+- Strongest: Materials + Tech/Discretionary (tech bounce off correction; NVDA ~-30% m/m).
+- LIN Mon close $530.34 (-0.4%); 52w high $548.20; support $524.15 (5 touches). Ex-div ~12/3.
+- AMZN Mon close $258.74 (range $255.63-261.19, 45M vol); cleared $240 triple top; resistance ~$275 (mid-Nov high); support $244/$236.
+- AVGO skip — $312, below 50DMA $340 / 200DMA $367.
+- Alpaca IEX quotes stale (LIN 505, AMZN 244) — ignore.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO: CPRT (cons $0.40/$1.18B; timing conflict), NIO (cons -$0.03/$4.94B). No results yet.
+- Mon AMC: RBRK beat/raise (rev $461.5M vs $430.5M; EPS $0.27 vs $0.08; FY27 guide raised) but -9-14% AH on Q4 outlook — software "beat and sell" tone.
+- Today AMC: CRWD, MRVL (±6.5%), OKTA (±4.5%), MDB, NTAP (±3.6%).
+- Cyber Monday: Adobe final pending; fcst $15.1B (+6.2%); BF beat ($13.1B, +11.1%).
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Mon close $130.03 (-2.3%), pre-mkt ~$129.60 (-1.3% vs entry). No company news — Cyber Monday retail rotation/profit-taking. Mastercard BF in-store +3.8% (best since 2022), online +13.4%; Haskett survey: WMT a top BF gainer. Ex-div 12/11. Thesis INTACT. ~$7.5 above -7% cut ($122.07); trail $119.87.
+- Monthly deep-dive queued: TIGHTEN WMT trail 10%→7% off $133.19 HWM (~$123.87) at next midday — never move stop down.
+
+### Trade Ideas
+1. LIN — Materials top-3 5d + YTD, 52w-high breakout; entry ~$549 only on last trade >$548.20 post-09:45 ET, stop ~$510.5 (-7%) / 10% GTC trail, target ~$626 (2:1), 8sh ≈ $4.4k (9.0%), regime check: CONDITIONAL PASS (BEAR ≤10%, 0/1 weekly slot used, 2nd position allowed; non-staple pairing). Alt: pullback hold of $524-528 support — fresh stop/target calc required. Ex-div ~12/3 small gap.
+2. AMZN — Discretionary/holiday catalyst (Cyber Week), cleared $240 triple top; WATCH: pullback to $245-250 (stop ~$233, -6%; target ~$278, 2:1) or breakout >$275 by last trade post-09:45 ET; ≤10% (~18sh). regime check: CONDITIONAL (backup to LIN)
+- PG >$173.59 staple backup only (avoid 2nd staple). CVX reclaim >$215 watch. No semis/software ahead of CRWD/MRVL/OKTA/MDB tonight (RBRK AH drop = risk).
+
+### Risk Factors
+- BEAR 13th session; SPY ~3% under 50DMA despite +6% two-week bounce — fade risk; VIX already in Chop band.
+- 10:00 ISM/JOLTS volatility; NFP Fri; FOMC 12/8-9 hike risk; 10Y ~4.95%.
+- Software earnings tonight (CRWD/MRVL/OKTA/MDB) — RBRK beat-and-sell sets cautious tone.
+- Staples→tech rotation may keep capping WMT.
+- Oil/Middle East (Houthi strikes, Hormuz) — energy gap risk.
+- Data quality: Alpaca IEX quotes stale; 50DMA spread $750-762 — confirm live.
+- TOOLING: Tavily restored (all queries exit 0). Market-open DST cron drift unresolved.
+
+### Decision
+HOLD (default). 0/1 BEAR weekly slot: LIN on last trade >$548.20 post-09:45 ET, ≤10%, 10% GTC trail; AMZN backup on confirmed level. WMT: hold; midday tighten trail to 7% (~$123.87) per deep-dive. Patience > activity.
