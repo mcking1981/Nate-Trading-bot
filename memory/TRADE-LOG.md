@@ -2038,3 +2038,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **WMT:** No action. $127.64 (-2.8%). Queued 7% tighten NOT placed — $123.87 within 3% of price; replacement trail would reset HWM and lower stop. 10% GTC trail kept at $119.87 (HWM $133.19). Manual -7% cut ~$122.07.
 
 ---
+
+### Dec 1 — EOD Snapshot (Day 187, Tuesday)
+
+**Portfolio:** $48,703.61 | **Cash:** $44,001.09 (90.3%) | **Day P&L:** -$96.01 (-0.20%) | **Phase P&L:** -$1,296.39 (-2.59%)
+**Regime:** BEAR (SPY ~-2.4% to -4.0% vs 50DMA, VIX ~21.81 — per Dec 1 pre-market; 13th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $127.10 | -2.3% | -$154.00 (-3.2%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT 3rd straight down day on staples→tech rotation, no company news; thesis intact. ~$5.0 above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. Deep-dive 7% tighten skipped at midday (would be within 3% of price / reset HWM lower). LIN/AMZN/PG/CVX triggers not confirmed; SPY < ~$742 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 11/30 equity $48,799.62 (Alpaca last_equity $48,812.20). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Tomorrow: watch CRWD/MRVL/OKTA/MDB AMC reaction; LIN >$548.20 post-09:45 ET (≤10%); cut WMT if ≤$122.07. Fix DST cron drift. Patience > activity.
+
+---
