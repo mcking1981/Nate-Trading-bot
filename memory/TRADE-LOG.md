@@ -2034,3 +2034,7 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Queued for next midday run:** TIGHTEN WMT trail 10%→7% off $133.19 HWM (~$123.87 stop, ~4.5% below $129.70, above $122.07 manual cut; never move stop down).
 
 ---
+### Dec 1 — Midday Note
+**WMT:** No action. $127.64 (-2.8%). Queued 7% tighten NOT placed — $123.87 within 3% of price; replacement trail would reset HWM and lower stop. 10% GTC trail kept at $119.87 (HWM $133.19). Manual -7% cut ~$122.07.
+
+---

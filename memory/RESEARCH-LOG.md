@@ -5540,3 +5540,10 @@ HOLD (default). 0/1 BEAR weekly slot: LIN on last trade >$548.20 post-09:45 ET, 
 - PG: NO CONFIRMED SETUP — stale bid $164.72 vs >$173.59, below. Carry.
 - CVX: NO CONFIRMED SETUP — stale bid $202.90 vs >$215, below. Carry.
 - SPY pre-mkt ~$735.8 (< ~$742 Chop flip) — BEAR holds. ISM/JOLTS 10:00. No entries. HOLD.
+
+### Midday Check — 11:11 ET
+- WMT: HOLD — 37sh @ $127.64 (-1.8% day, -2.8% vs $131.26 entry). ~$5.6 above -7% cut ($122.07). Trail $119.87 / HWM $133.19 unchanged.
+- Deep-dive 7% tighten SKIPPED: $123.87 target is 2.96% below $127.64 (violates never-within-3% rule); a new trail order would also reset HWM to ~$127.64 → 7% stop ~$118.71 < $119.87 (moving stop down). Re-evaluate if WMT reclaims ≥~$127.70 HWM-relative or adds gains.
+- 3rd straight down day, no WMT-specific news (Tavily: valuation ~42x fwd, staples→tech rotation). Thesis INTACT — no cut.
+- SPY ~$738.8 (< ~$742 Chop flip) — BEAR holds. Positions 1/2, cap OK. LIN/AMZN not acted on at midday (entries are market-open's job).
+- No trades. Patience > activity.
