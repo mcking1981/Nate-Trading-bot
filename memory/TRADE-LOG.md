@@ -2028,3 +2028,9 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. WMT -2.6% on staples→tech rotation (Cyber Monday, NQ-led), no stock-specific news; thesis intact. ~$7.6 above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LIN/AMZN/PG/CVX triggers not confirmed; SPY ~$731 < ~$742.7 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 11/29 equity $48,926.90 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Tomorrow: Tue ISM Mfg + JOLTS 10:00, CRWD/MRVL AMC; LIN >$548.20 post-09:45 ET (≤10%), manage WMT. Tavily 432 3rd day; fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 1 — Monthly Deep-Dive Note
+**Verdict:** WMT TIGHTEN (thesis weakening, Staples neutral — rotation into tech). No exits.
+**Queued for next midday run:** TIGHTEN WMT trail 10%→7% off $133.19 HWM (~$123.87 stop, ~4.5% below $129.70, above $122.07 manual cut; never move stop down).
+
+---

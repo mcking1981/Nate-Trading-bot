@@ -69,3 +69,28 @@ Template for each entry:
 - Book is only 17% deployed vs 60% CHOP target with 3 open slots; XOM is the sole position — under-deployed, patience has cost opportunity (NVDA/CAT/GEV all failed checks).
 - XOM entry (Sep 1) was originally logged late via reconciliation; process gap fixed since.
 - Phase P&L -0.70% vs $50,000 baseline.
+
+---
+
+## Month ending 2026-12-01
+
+### Open Positions at Review Date
+| Ticker | Entry Date | Entry Price | Current Price | Unrealized P&L | Regime at Entry |
+|--------|------------|-------------|---------------|----------------|-----------------|
+| WMT | 2026-11-24 | $131.26 | $129.70 (Mon 11/30 close) | -$57.61 (-1.19%) | BEAR |
+
+### Position Verdicts
+| Ticker | Thesis Status | Sector Momentum | Verdict | Reasoning |
+|--------|---------------|-----------------|---------|-----------|
+| WMT | Weakening | Neutral | TIGHTEN | Stock-specific thesis holds (post-Q3 PT raises: TD Cowen $147, BofA $139, Guggenheim $140, WF $135; still > $128.22 trigger). Sector edge fading: staples' record outperformance vs tech (XLP ATH mid-Nov) began unwinding 11/30 on staples→tech rotation. Tighten trail 10%→7% off $133.19 HWM (~$123.87 stop, ~4.5% below price, above $122.07 manual cut). |
+
+### Actions Taken
+- None — no EXIT verdicts.
+- Tighten queued for next midday run: WMT trail 10%→7% (~$123.87 off $133.19 HWM; >3% from price, never moves stop down).
+
+### Monthly Observations
+- Regime distribution this month (26 stamps, 11/1–11/30): BEAR x15, CHOP x11, BULL x0. Persistent BEAR since 11/17 (VIX peaked ~35.9 11/19-22, eased to ~23.8 by 11/30).
+- Sector cooldowns active: none (Avoid Sectors block empty).
+- XOM (Nov 1 KEEP) stopped out 11/3 on 10% trail @ $169.62, +$297.90 (+4.06%) vs +14.9% peak — never reached +15% tighten trigger; giveback of ~11pp argues for earlier partial tightening in regime flips.
+- Book ~10% deployed (1 of 2 BEAR slots, WMT only); flat cash dodged the mid-Nov drawdown (S&P -8.6% week of 11/16). Phase P&L -2.40% vs $50,000 baseline.
+- Process gaps: Tavily HTTP 432 (quota) 3+ days; DST cron drift caused market-open to fire pre-bell and miss a live WMT trigger 11/23.
