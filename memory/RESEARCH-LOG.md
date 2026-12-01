@@ -5531,3 +5531,12 @@ HOLD (default). New week = 1 BEAR slot: LIN on last trade >$548.20 post-09:45 ET
 
 ### Decision
 HOLD (default). 0/1 BEAR weekly slot: LIN on last trade >$548.20 post-09:45 ET, ≤10%, 10% GTC trail; AMZN backup on confirmed level. WMT: hold; midday tighten trail to 7% (~$123.87) per deep-dive. Patience > activity.
+
+### Market-Open Check — 08:46 ET
+- Fired PRE-BELL (DST cron drift, 11th session). Live acct: equity $48,782.24, cash $44,001.09 (90.2%), 1 position, 1 order. BEAR: 0/1 weekly slot, positions 1/2.
+- WMT: HOLD — 37sh, Alpaca mark $129.22 (-1.6% vs $131.26 entry); ~$7.2 above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. Midday: tighten to 7% (~$123.87) per deep-dive.
+- LIN: NO CONFIRMED SETUP — stale Mon bid $505.18 (Mon close $530.34) vs trigger >$548.20, below; pre-bell, needs post-09:45 ET last trade. Carry to midday.
+- AMZN: NO CONFIRMED SETUP — stale Mon bid $243.96 (Mon close $258.74); no opening range yet; neither $245-250 pullback nor >$275 breakout verified. Watch.
+- PG: NO CONFIRMED SETUP — stale bid $164.72 vs >$173.59, below. Carry.
+- CVX: NO CONFIRMED SETUP — stale bid $202.90 vs >$215, below. Carry.
+- SPY pre-mkt ~$735.8 (< ~$742 Chop flip) — BEAR holds. ISM/JOLTS 10:00. No entries. HOLD.
