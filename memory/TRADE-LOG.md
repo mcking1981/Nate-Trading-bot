@@ -2049,3 +2049,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. WMT 3rd straight down day on staples→tech rotation, no company news; thesis intact. ~$5.0 above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. Deep-dive 7% tighten skipped at midday (would be within 3% of price / reset HWM lower). LIN/AMZN/PG/CVX triggers not confirmed; SPY < ~$742 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 11/30 equity $48,799.62 (Alpaca last_equity $48,812.20). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Tomorrow: watch CRWD/MRVL/OKTA/MDB AMC reaction; LIN >$548.20 post-09:45 ET (≤10%); cut WMT if ≤$122.07. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 2 — EOD Snapshot (Day 188, Wednesday)
+
+**Portfolio:** $48,696.02 | **Cash:** $44,001.09 (90.4%) | **Day P&L:** -$7.59 (-0.02%) | **Phase P&L:** -$1,303.98 (-2.61%)
+**Regime:** BEAR (SPY ~-2.4% vs mid 50DMA, VIX ~19.83 — per Dec 2 pre-market; 14th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $126.89 | -0.4% | -$161.58 (-3.3%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT 4th straight down day (-0.4%), still rotation-driven, no company news; thesis intact. ~$4.8 above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LLY >$1,385 / AMZN levels / LIN reclaim not confirmed; SPY ~$1 below ~$742 Chop flip — BEAR holds, flag for re-stamp. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 12/1 equity $48,703.61 (Alpaca last_equity $48,713.04). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Tomorrow: CRM/SNOW AMC reaction, ISM Svcs Thu 10:00; LLY >$1,385 post-09:45 ET (3sh, ≤10%); cut WMT if ≤$122.07. Fix DST cron drift. Patience > activity.
+
+---
