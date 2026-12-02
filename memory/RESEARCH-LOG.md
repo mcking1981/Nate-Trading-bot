@@ -5597,3 +5597,11 @@ HOLD (default). 0/1 BEAR weekly slot: LIN on last trade >$548.20 post-09:45 ET, 
 
 ### Decision
 HOLD (default). 0/1 BEAR weekly slot: LLY on last trade >$1,385 post-09:45 ET, 3sh (≤10%), 10% GTC trail; AMZN backup on confirmed level; LIN off trigger list until >$530 reclaim. WMT: hold, cut ≤$122.07. If SPY live ≥ ~$742 at open, flag Chop for tomorrow's re-stamp (don't reclassify intraday). Patience > activity.
+
+### Market-Open Check — 08:46 ET
+- Fired PRE-BELL (DST cron drift, 12th session). Live acct: equity $48,741.53, cash $44,001.09 (90.3%), 1 position, 1 order. BEAR: 0/1 weekly slot, positions 1/2.
+- WMT: HOLD — 37sh, Alpaca mark $128.12 (-2.4% vs $131.26 entry); ~$6.0 above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19.
+- LLY: NO CONFIRMED SETUP — stale Tue IEX quote ($1,323/$1,443; Tue close $1,376.94) vs trigger >$1,385, below; pre-bell, needs post-09:45 ET last trade. Carry to midday.
+- AMZN: NO CONFIRMED SETUP — stale bid $247.58 (Tue close ~$262.48); neither $245-250 pullback nor >$275 breakout verified live. Watch.
+- LIN: NO CONFIRMED SETUP — off trigger list (needs >$530 reclaim, then >$548.20). Stale quote. Carry.
+- SPY pre-mkt ~$740.9 (< ~$742 Chop flip, ~$1 away) — BEAR holds; flag for tomorrow's re-stamp. ADP 8:15 / EIA 10:30. No entries. HOLD.
