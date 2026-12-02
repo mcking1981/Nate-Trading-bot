@@ -5605,3 +5605,7 @@ HOLD (default). 0/1 BEAR weekly slot: LLY on last trade >$1,385 post-09:45 ET, 3
 - AMZN: NO CONFIRMED SETUP — stale bid $247.58 (Tue close ~$262.48); neither $245-250 pullback nor >$275 breakout verified live. Watch.
 - LIN: NO CONFIRMED SETUP — off trigger list (needs >$530 reclaim, then >$548.20). Stale quote. Carry.
 - SPY pre-mkt ~$740.9 (< ~$742 Chop flip, ~$1 away) — BEAR holds; flag for tomorrow's re-stamp. ADP 8:15 / EIA 10:30. No entries. HOLD.
+
+### Midday Check — 11:10 ET
+- WMT: HOLD — $127.78 (+0.3% day), -2.7% vs $131.26 entry; ~$5.7 above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. No tighten (<+15%). Thesis intact (rotation, no company news).
+- BEAR: positions 1/2 — within cap. No cuts, no stop changes. HOLD.
