@@ -5665,3 +5665,7 @@ HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) if last trade holds >$1,385 po
 - LLY: NO CONFIRMED SETUP — only stale Wed IEX close quote ($1,349.69/$1,492.46; Wed close $1,410.55) vs trigger >$1,385; in-zone on close but requires post-09:45 ET last trade (skip >$1,430). Pre-bell, can't confirm. Carry to midday.
 - AMZN: NO CONFIRMED SETUP — stale bid $251.47 vs $245-250 pullback / >$275 breakout; neither zone. Backup only. Carry.
 - XOM: NO CONFIRMED SETUP — stale quote ($155.51/$172.53) vs reclaim >$155.7; unconfirmed, regime check FAIL today. Carry.
+
+### Midday Check — 11:10 ET
+- WMT: HOLD — $125.84 (-0.6% day), -4.1% vs $131.26 entry; ~$3.77 (3.0%) above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. No tighten (<+15%). Thesis intact (rotation, no company news; 5th down day).
+- BEAR: positions 1/2 — within cap. No cuts, no stop changes. HOLD.
