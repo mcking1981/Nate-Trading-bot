@@ -5609,3 +5609,52 @@ HOLD (default). 0/1 BEAR weekly slot: LLY on last trade >$1,385 post-09:45 ET, 3
 ### Midday Check — 11:10 ET
 - WMT: HOLD — $127.78 (+0.3% day), -2.7% vs $131.26 entry; ~$5.7 above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. No tighten (<+15%). Thesis intact (rotation, no company news).
 - BEAR: positions 1/2 — within cap. No cuts, no stop changes. HOLD.
+
+## 2026-12-03 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-2.3% close / ~-2.9% pre-mkt (Wed close $738.86, pre-mkt $734.19; 50DMA $748.1 EMA / $750.1 / $755.9 / $762.5 SMA across sources, mid ~$756) | VIX: 19.35 (pre-mkt, +5.3%; 18.38 Wed close)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.87k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR on mid 50DMA; VIX in Chop band. Chop flip needs SPY ≥ ~$741 live; pre-mkt moved away (~$7). 15th session.)*
+
+### Account Snapshot
+- Equity: $48,665.68 | Cash: $44,001.09 (90.4%) | Buying power: $189,065.21 | Daytrade count: n/a | 1 position (WMT 37sh, mark $126.07, -4.0%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- Wed: SPX 7,403 (-0.02%), Nasdaq 24,689 (-0.45%, chips), Dow 51,257 (+0.63%) — rotation out of AI/tech. ES -0.43% pre-mkt (7,382.75).
+- Oil: WTI >$87, Brent ~$95-96 — +5% in 2 sessions on US-Iran Hormuz clashes; EIA crude +3.3M bbl.
+- VIX 19.35 (+5.3%). 10Y ~5.06% (steady, >5%). DXY ~104.3 (12/1, stale).
+- ADP Nov +76K (vs ~80K cons; one -32K headline unverified/likely stale).
+- Today: jobless claims 8:30, ISM Svcs 10:00. NFP Fri 8:30; FOMC 12/9; CPI 12/10.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +38-44, XLP +19-22, XLV +18-20, XLB +15; XLC laggard -5 to -9. (Tables conflict/stale thru 12/1.)
+- Last 5d (11/23-12/1): Energy +6.9, Health Care +5.9, Materials +5.7; CSIMarket has Tech #1 wk (+2.7, semis +5.5) — but Wed tech/chips sold off.
+- Strongest: Health Care (YTD + 5d + LLY breakout). Energy 2nd (oil/Hormuz driven).
+- LLY Wed close $1,410.55 (+2.4%) — CLOSED ABOVE $1,385 trigger; pre-mkt ~$1,416. 52w high $1,475; Innovation Day 12/7.
+- AMZN Wed $262.47 (flat), mid-range $244-250 / $275; AWS re:Invent news. No trigger.
+- XOM: double-bottom retest, support $151.5-152.7, reclaim $155.7 (date unclear). JNJ levels stale.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Wed AMC: SNOW +~10% AH (rev $1.74B vs $1.65B, +43% YoY; EPS $0.57 vs $0.60; FY product guide raised). CRM -~11% AH (beat, Q4 rev guide light). AI ~-10% AH. FIVE beat + FY raise, Q4 rev midpoint light (reaction unverified).
+- BMO today: KR, DG, HRL, SAIC, HOV, CSIQ, GCO, TD, RY — no results yet.
+- Tonight AMC: ULTA, DOCU, VEEV, IOT, S, PATH, GWRE, COO, PVH. AVGO 12/9; LULU ~12/8-10.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Wed close $126.64 (-0.6%, 31.2M vol vs 22.7M avg — 4th down day); pre-mkt $125.61 (-0.8%). No company news; rotation/valuation (~49x trailing). Majority Buy (31 analysts), PTs $145 (Telsey/Jefferies 11/20). HSBC downgrade found = stale (2/20). Ex-div 12/11. Thesis INTACT. ~$3.5 (2.8%) above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. LLY — Health Care leader, $1,385 breakout confirmed on Wed close ($1,410.55), Innovation Day 12/7 catalyst; entry ~$1,400-1,420 only if last trade holds >$1,385 post-09:45 ET (prefer retest $1,385-1,395; skip if gaps >$1,430 — chase risk into 52w high $1,475), stop ~$1,317 (-7%) / 10% GTC trail, target ~$1,614 (2:1), 3sh ≈ $4.25k (8.7%), regime check: PASS (BEAR ≤10%, 0/1 weekly slot, 2nd position allowed; higher-beta non-staple pairing per weekly review). Verify live price.
+2. AMZN — WATCH: pullback $245-250 (stop ~$233) or >$275 breakout post-09:45 ET; ≤10%. Backup only. regime check: CONDITIONAL.
+3. XOM — WATCH: reclaim >$155.7 with oil/Hormuz bid; energy still 1mo downtrend. regime check: FAIL today (no confirmed setup, slot reserved for LLY).
+- LIN off list (needs >$530 reclaim). No software (CRM -11% AH; SNOW pop = single-name, high beta, BEAR).
+
+### Risk Factors
+- BEAR 15th session; ES -0.4%, SPY pre-mkt drifting from Chop flip. VIX up 5%.
+- US-Iran Hormuz clashes → oil +5%/2d; energy gap and broad risk-off risk.
+- 10Y >5% + hot data → FOMC 12/9 hike risk; NFP Fri, CPI 12/10. ISM Svcs 10:00 volatility.
+- Tech/AI rotation out (chips, CRM -11%); semis whipsaw.
+- WMT 5th down day risk — cut at ≤$122.07 (2.8% away).
+- LLY: entering after +2.4% day into Innovation Day — event can sell the news; 1sh ≈ 2.9% sizing granularity.
+- Data: sector tables stale/conflicting; 50DMA spread $748-763; Alpaca IEX quotes stale — confirm live. Market-open DST cron drift unresolved (fires pre-bell).
+
+### Decision
+HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) if last trade holds >$1,385 post-09:45 ET (skip >$1,430), 10% GTC trail at fill — uses 1/1 BEAR weekly slot. AMZN backup only if LLY fails. WMT: hold, cut ≤$122.07. Patience > activity.
