@@ -5658,3 +5658,10 @@ HOLD (default). 0/1 BEAR weekly slot: LLY on last trade >$1,385 post-09:45 ET, 3
 
 ### Decision
 HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) if last trade holds >$1,385 post-09:45 ET (skip >$1,430), 10% GTC trail at fill — uses 1/1 BEAR weekly slot. AMZN backup only if LLY fails. WMT: hold, cut ≤$122.07. Patience > activity.
+
+### Market-Open Check — 08:46 ET
+- Fired PRE-BELL (DST cron drift, 15th session). Live acct: equity $48,631.27, cash $44,001.09 (90.5%), 1 position, 1 order. BEAR: 0/1 weekly slot, positions 1/2. No trades.
+- WMT: HOLD — 37sh, Alpaca pre-mkt mark $125.14 (-4.7% vs $131.26 entry); ~$3.07 (2.5%) above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. Midday: cut if ≤$122.07.
+- LLY: NO CONFIRMED SETUP — only stale Wed IEX close quote ($1,349.69/$1,492.46; Wed close $1,410.55) vs trigger >$1,385; in-zone on close but requires post-09:45 ET last trade (skip >$1,430). Pre-bell, can't confirm. Carry to midday.
+- AMZN: NO CONFIRMED SETUP — stale bid $251.47 vs $245-250 pullback / >$275 breakout; neither zone. Backup only. Carry.
+- XOM: NO CONFIRMED SETUP — stale quote ($155.51/$172.53) vs reclaim >$155.7; unconfirmed, regime check FAIL today. Carry.
