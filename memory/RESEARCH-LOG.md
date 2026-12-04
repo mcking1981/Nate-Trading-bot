@@ -5669,3 +5669,54 @@ HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) if last trade holds >$1,385 po
 ### Midday Check — 11:10 ET
 - WMT: HOLD — $125.84 (-0.6% day), -4.1% vs $131.26 entry; ~$3.77 (3.0%) above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. No tighten (<+15%). Thesis intact (rotation, no company news; 5th down day).
 - BEAR: positions 1/2 — within cap. No cuts, no stop changes. HOLD.
+
+## 2026-12-04 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-2.2% Thu close / ~-3.2% pre-mkt (SPX Thu 7,401.26 flat ≈ SPY ~$738.6; ES -0.9 to -1.3% pre-mkt ≈ SPY ~$731; 50DMA $747.4 EMA / $754.7-755.3 / $762.5 SMA across sources, mid ~$755) | VIX: 20.97 (pre-mkt, +13.6%; 18.46 Thu close)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.87k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR on mid 50DMA; VIX in Chop band. Chop flip needs SPY ≥ ~$740 live; pre-mkt moving away (~$9). 16th session.)*
+
+### Account Snapshot
+- Equity: $48,730.81 | Cash: $44,001.09 (90.3%) | Buying power: $189,247.58 | Daytrade count: n/a | 1 position (WMT 37sh, pre-mkt mark $127.93, -2.5%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- Thu: SPX 7,401 (-0.04%), flat; Dow conflicting (51,257 +0.63% vs 51,157 -0.20%).
+- Overnight risk-off: NQ -2.3 to -2.6%, ES -0.9 to -1.3%, YM -0.5%. Trigger: WSJ — OpenAI annualized rev ~$50B, ~20% below internal Q4 target → global AI sell-off. BTC 2y low. Not Iran-driven.
+- VIX 20.97 (+13.6% vs 18.46). 10Y 5.08% (eased late Thu). DXY 105.2 (+3.5% m/m).
+- Oil: Brent $92.94 (-2.5%), WTI $84.36 (-3%) — 2nd down day; Hormuz still effectively closed, nothing new.
+- Thu data: ISM Svcs 55.8 (vs 54.5), claims 181K (lowest since 1969) — hot.
+- TODAY 08:30: Nov NFP cons +90-92K (Oct 165K), UE 4.1%, AHE +0.3%. Last big print before FOMC 12/9 (hike risk). CPI 12/10.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +38-45, XLP +19, XLV +19, XLB +15; SPY +6.8. Laggards XLC -8.7, XLY +0.5.
+- Last 5d: Energy +6.9, Health Care +5.9, Materials +5.7; weakest Financials +0.1, Staples +0.2 (CSIMarket has Tech #1 — low confidence, and AI selloff today).
+- Strongest: Health Care (YTD + 5d). Energy 2nd but bounce in 1mo downtrend (-12%).
+- LLY: Thu close $1,390.95 (-1.4%; intraday low $1,374.18 dipped below $1,385, closed above). Pre-mkt ~$1,412 (+1.5%). Support $1,385 / $1,374; reclaim $1,416-1,424. Innovation Day Mon 12/7.
+- XOM: Thu $161.37 (-1.0%), pre-mkt $161.93. Old $155.7 reclaim stale — now floor; resistance ~$165.5.
+- AMZN: Thu $258.78, pre-mkt ~$255 — testing 200DMA ~$254; support $245.4 (stop <$242); resistance $287 (not $275). AI selloff exposure.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO today: nothing notable (microcaps only).
+- Thu AMC: GWRE beat, -12.4% AH; PATH light Q4/ARR guide, -9 to -11%; VEEV flat Q4 guide, -7 to -9%; S EPS guide cut, -3% (one source -12%); DOCU beat + raise, +4%; ULTA beat + raise, +0.6%; IOT beat + raise (move unverified +0.4 to +10%); COO FY27 3-4% organic (move n/a).
+- Thu BMO: HRL miss, -11.6%; KR -~3% (ID sales +0.1%); DG +0.75%; PVH -0.6%; RY/TD misses, -1.4%/-3.8%.
+- Pattern: software beat-and-sell continues.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Thu close $126.04 (-0.5%, 5th down day; range $125.05-126.63). Pre-mkt $128.05 (+1.6%) — mean-reversion + staples bid on AI risk-off. No company catalyst (Flipkart CEO named, Sam's +4 TX clubs — minor). Ex-div 12/11. Thesis INTACT. ~$5.9 above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. LLY — Health Care leader, holding $1,385 breakout (Thu low $1,374 reclaimed), Innovation Day 12/7 catalyst; entry ~$1,395-1,425 only if last trade holds >$1,385 post-09:45 ET (skip >$1,430), stop ~$1,317 (-7%) / 10% GTC trail, target ~$1,614 (2:1), 3sh ≈ $4.24k (8.7%), regime check: CONDITIONAL PASS (BEAR ≤10%, 0/1 weekly slot — last day of week 11/30, 2nd position allowed). Caveat: Friday entry carries weekend + Mon event (sell-the-news) gap risk; skip if NFP shock pushes SPY < $725 / VIX > 25.
+2. XOM — WATCH: holding >$155.6 floor at ~$162; breakout >$165.5 with oil bid. Oil -5.5% in 2d, sector 1mo downtrend. regime check: FAIL today (slot reserved for LLY).
+3. AMZN — WATCH: 200DMA test ~$254; pullback $245-250 (stop <$242). AI selloff headwind. regime check: FAIL today.
+- No software/AI (OpenAI miss → AI unwind; GWRE/PATH/VEEV beat-and-sell).
+
+### Risk Factors
+- AI unwind overnight (NQ -2.5%); VIX +13.6% to ~21 — approaching 25 BEAR VIX trigger on a hot/cold NFP.
+- NFP 08:30 + hot ISM/claims + 10Y >5% → FOMC 12/9 hike risk; CPI 12/10.
+- BEAR 16th session; SPY pre-mkt ~-3.2% vs 50DMA, moving away from Chop flip.
+- Hormuz still closed — oil/energy gap risk both ways.
+- WMT: 5 down days; cut ≤$122.07 (pre-mkt ~4.6% away). Ex-div 12/11.
+- LLY: Friday entry into Monday Innovation Day; 1sh ≈ 2.9% sizing granularity.
+- Data: 50DMA spread $747-763; Dow conflicting; Alpaca IEX SPY quote stale ($711/$763 Thu). Market-open DST cron drift unresolved (fires pre-bell).
+
+### Decision
+HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) only if last trade holds >$1,385 post-09:45 ET (skip >$1,430, skip if SPY <$725 or VIX >25 after NFP), 10% GTC trail at fill — uses 1/1 BEAR weekly slot (expires today). WMT: hold, cut ≤$122.07. No AI/software. Weekly review tonight. Patience > activity.
