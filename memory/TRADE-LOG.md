@@ -2071,3 +2071,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. WMT 5th straight down day (-0.5%), rotation-driven, no company news; thesis intact but weakening. ~$3.93 (3.1%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LLY >$1,385 post-09:45 entry not confirmed (no live quote, carried); AMZN/XOM no setup. SPY below ~$741 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 12/2 equity $48,696.02 (Alpaca last_equity $48,686.77). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used. Tomorrow (Fri): Nov jobs report 08:30 — re-stamp regime; LLY >$1,385 post-09:45 ET (3sh, ≤10%, skip >$1,430); cut WMT if ≤$122.07; weekly review. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 4 — EOD Snapshot (Day 190, Friday)
+
+**Portfolio:** $48,682.33 | **Cash:** $44,001.09 (90.4%) | **Day P&L:** +$19.24 (+0.04%) | **Phase P&L:** -$1,317.67 (-2.64%)
+**Regime:** BEAR (SPY ~-2.2% close / ~-3.2% pre-mkt vs mid 50DMA, VIX ~20.97 pre-mkt — per Dec 4 pre-market; 16th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $126.52 | +0.4% | -$175.27 (-3.6%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT snapped 5-day slide (+0.4%) on staples bid / AI risk-off, no company news; thesis intact. ~$4.45 (3.5%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LLY >$1,385 post-09:45 entry not executed (market-open fired pre-bell, unconfirmed at midday) — 1/1 BEAR weekly slot expired unused. SPY < ~$740 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 12/3 equity $48,663.09 (Alpaca last_equity $48,664.57). Phase P&L uses $50,000 start. Week of 11/30: 0 of 1 BEAR new trades used (final). Mon 12/7: re-stamp regime; new week slot — LLY Innovation Day reaction (no pre-event chase), XOM >$165.5 watch; cut WMT if ≤$122.07. Fix DST cron drift. Patience > activity.
+
+---
