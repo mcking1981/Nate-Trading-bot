@@ -953,3 +953,59 @@ No rule changes this week — performance within thresholds. CHECK A: this week 
 - Fix DST cron drift (market-open must fire ≥09:45 ET) and confirm Friday weekly-review schedule fires
 
 ### Overall Grade: C-
+
+---
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $48,926.90 (Fri 11/27 final close = Alpaca last_equity 11/28) |
+| Ending portfolio | $48,694.54 (Fri 12/4 ~15:38 ET, Alpaca equity; pre-close) |
+| Week return | -$232.36 (-0.47%) |
+| S&P 500 week | +1.49% (SPX 7,297.49 Nov 27 close -> ~7,405.98 latest, per FRED/stocksentimentapp; official 12/4 close not yet available) |
+| Bot vs S&P | -1.96% |
+| Dominant regime | BEAR (5/5 stamps Mon-Fri; SPY ~-2.2% to -2.4% vs mid 50DMA, VIX 19.4-23.8; Chop flip missed by ~$1-9 all week) |
+| Trades | 0 new, 0 closed (W:0 / L:0 / open:1) |
+| Win rate | N/A (no closed trades) |
+| Best trade | N/A (no closed trades) |
+| Worst trade | WMT -3.36% (open, unrealized) |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+| — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| WMT | $131.26 (37sh, 11/24) | $126.85 | -$163.06 (-3.36%) | $119.87 (10% GTC trail, HWM $133.19); manual -7% cut ~$122.07 |
+
+### What Worked
+- Max drawdown held to ~-0.54% (Fri 11/27 $48,926.90 -> Thu 12/3 low $48,663.09) through jobs report + AI risk-off
+- GTC trail stayed live all week; correctly refused the deep-dive 7% tighten (would be within 3% of price and reset HWM lower)
+- No chasing: LLY/LIN/AMZN triggers never confirmed live, so no unverified fills
+- Regime stamped every session, BEAR caps (2 pos / 10% / 1 trade) honored
+
+### What Didn't Work
+- Underperformed S&P by ~-1.96% — 3rd straight trailing week; ~10% deployed vs 30% BEAR target
+- WMT bled 5 straight days on staples->tech rotation (+1.5% -> -3.4%); defensive pick wrong-footed by risk-on tape again
+- 0 of 1 BEAR weekly slot used — LLY >$1,385 setup lost because market-open fired pre-bell and midday can't open trades
+- DST cron drift still unfixed: market-open checks pre-bell most sessions — 4th week flagged
+- Tavily 432 errors early week degraded regime inputs (50DMA spread $747-$764 across sources)
+
+### Key Lessons
+- Regime stuck BEAR on a wide 50DMA source spread while SPY sat ~$1-9 below flip — use one canonical 50DMA source to avoid sizing on noise
+- Staples entry in BEAR caught the rotation out of defensives; benchmark is risk-on, so defensive picks cost relative return on rebounds
+- Execution plumbing (schedule timing) is the #1 cause of missed entries for 5 weeks — strategy can't be judged until fixed
+
+### Rule Changes This Week
+No rule changes this week — performance within thresholds. CHECK A: this week underperformed S&P by ~1.96% (<2% threshold, borderline — based on pre-close equity and latest SPX ~7,406); last week (11/27) underperformed by 5.45%, but streak requires both >2% — no trigger. CHECK B: not applicable (underperformed). CHECK C: no trades closed (0 losses) — no sector cooldowns; Avoid Sectors block empty, nothing expired to remove.
+
+### Adjustments for Next Week
+- WMT: cut at ≤$122.07 (-7%) without hesitation; if staples rotation persists and no bounce by Wed, consider exit to free slot for higher-beta leader
+- Use the BEAR slot (≤10%, ~$4.87k) on first live-confirmed trigger — LLY post-Innovation Day reaction (no pre-event chase) or XOM >$165.5; if Chop flips (SPY ≥ ~$740 w/ VIX <25), 2 slots at ≤15%
+- Fix market-open cron to fire ≥09:45 ET — non-negotiable; standardize 50DMA to one source for regime stamping
+
+### Overall Grade: C-
