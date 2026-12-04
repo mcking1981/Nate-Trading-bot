@@ -5723,3 +5723,7 @@ HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) only if last trade holds >$1,3
 
 ### Market-Open Check — 08:46 ET
 NO CONFIRMED SETUP — fired PRE-BELL (DST cron drift; market opens 09:30). LLY no live trade (IEX stale Thu quote bid $1,314.82/ask $1,456.82) vs trigger >$1,385 post-09:45 ET — unconfirmable, time gate not met; carry to midday (last valid day of 1/1 BEAR slot). XOM/AMZN WATCH only (regime FAIL). SPY live $736.6 (bid/ask) < ~$740 Chop flip, BEAR holds. WMT mark $127.28 (-3.0%), $5.2 above -7% cut $122.07, GTC trail $119.87 intact. Equity $48,710.45. No orders.
+
+### Midday Check — 11:09 ET
+- WMT: HOLD — $127.81 (+1.4% day), -2.6% vs $131.26 entry; ~$5.74 (4.5%) above -7% cut ($122.07). 10% GTC trail live, stop $119.87 / HWM $133.19. No tighten (<+15%). Thesis intact (staples bid on AI risk-off, snaps 5-day slide; no company news).
+- BEAR: positions 1/2 — within cap. No cuts, no stop changes. Equity $48,729.88 (+$65.31 day). HOLD.
