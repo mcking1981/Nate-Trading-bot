@@ -5720,3 +5720,6 @@ HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) if last trade holds >$1,385 po
 
 ### Decision
 HOLD default; CONDITIONAL TRADE: LLY 3sh (≤10%) only if last trade holds >$1,385 post-09:45 ET (skip >$1,430, skip if SPY <$725 or VIX >25 after NFP), 10% GTC trail at fill — uses 1/1 BEAR weekly slot (expires today). WMT: hold, cut ≤$122.07. No AI/software. Weekly review tonight. Patience > activity.
+
+### Market-Open Check — 08:46 ET
+NO CONFIRMED SETUP — fired PRE-BELL (DST cron drift; market opens 09:30). LLY no live trade (IEX stale Thu quote bid $1,314.82/ask $1,456.82) vs trigger >$1,385 post-09:45 ET — unconfirmable, time gate not met; carry to midday (last valid day of 1/1 BEAR slot). XOM/AMZN WATCH only (regime FAIL). SPY live $736.6 (bid/ask) < ~$740 Chop flip, BEAR holds. WMT mark $127.28 (-3.0%), $5.2 above -7% cut $122.07, GTC trail $119.87 intact. Equity $48,710.45. No orders.
