@@ -5777,3 +5777,53 @@ NO CONFIRMED SETUP — fired PRE-BELL (DST cron drift; market opens 09:30). LLY 
 
 ### Decision
 HOLD (weekend — market closed). Mon plan: re-stamp regime; CONDITIONAL TRADE LLY 3sh (≤10%) only on post-Innovation Day hold >$1,400 post-09:45 ET (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7). XOM >$166.2 watch only. WMT: hold, cut ≤$122.07. No AI/semis. Patience > activity.
+
+## 2026-12-06 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -3.4% (SPY Fri close $728.16 Alpaca IEX bar; canonical 50DMA wallstreetnumbers SMA $753.89 as of 12/4; CleaRank $755.25) | VIX: ~21.8 (Fri close 21.77-21.80; Macrotrends 21.07/21.67)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.87k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band. Chop flip needs SPY ≥ ~$738.8 (-2% of $753.89) — ~$10.7 away. 18th session. SUNDAY — market closed; weekend prep for Mon 12/7, re-stamp Mon pre-market.)*
+
+### Account Snapshot
+- Equity: $48,691.21 | Cash: $44,001.09 (90.4%) | Buying power: $189,136.70 | Daytrade count: n/a | 1 position (WMT 37sh, Fri close $126.76, -3.4%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19) — unchanged vs Sat
+
+### Macro (Sub-agent 1 synthesis)
+- Fri close: SPX 7,297 (-1.5%), Nasdaq -2.4% (NVDA -7.8%), Dow -0.8%. SPX -6.7% off Oct 6 record. Futures open Sun 18:00 ET — no quotes yet.
+- VIX ~21.8 (+3.3 Fri). DXY ~104.9 (6th weekly gain). 10Y 5.01-5.02% (-6bp), 2Y 4.81%.
+- Oil: Brent $91.63 / WTI $83.15 (-1.4% Fri, flat w/w) — record US output 14.09M bpd + stock build.
+- NFP -6K vs +90K exp.
+- Weekend: IRGC claims 5 tankers exploded/fire in eastern Hormuz ("unauthorized routes"; Reuters earlier said 4, unverified). Trump: more Iran strikes "make sense"; Iran set 7 conditions to reopen Hormuz. → Mon oil gap-up risk.
+- Week: Tue 10Y auction; Wed 12/9 FOMC 14:00 — FedWatch ~92-94% 25bp HIKE to 4.00-4.25% + dots; Thu 12/10 CPI 08:30 (3.7% YoY, ~0.0% m/m, core ~2.9%) + 30Y auction. No PPI.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +38-49 (#1, but ~4% below 50DMA), XLP/XLV +16-20; laggards XLY, XLC. XLK data unreliable (-2.7 to +21.8), ~12% below 50DMA.
+- Last 5d (CSIMarket): Health Care +2.6, Biotech/Pharma +6.3, then Utilities, Materials. Industrials NOT confirmed as 5d leader (conflicts w/ Sat).
+- Strongest: Health Care (YTD + 5d). Energy YTD only.
+- LLY: Fri ~$1,424; resistance $1,443.5, 52w high ~$1,475; support $1,385 / $1,347. Innovation Day Mon 12/7.
+- XOM: Fri $162.28; breakout >$166.2 (then $171-171.5); floors $155.6 (neckline+50DMA) / $152.7.
+- GE: Thu $339.54; support $332.8 / 20DMA $325.9 / 200DMA $324.6; trigger close >$345 or pullback ~$333, stop <$324. 52w high $388.84. CAT avoid (below 50/200DMA).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Sunday — none. Fri AH: SBAC +6.1%, NTRS -5.1%.
+- Fri moves: ORCL -9.4% (~$97.5, OpenAI rev stall → $664B backlog doubt); AMD -8.1, COHR -9.5, ARM -10; NVDA 10-Q delay. Beats S +16.9, DOCU +16.4; PATH ~-12. Rotation out of megacap tech (FTNT +8.3, AKAM +7.3, ULTA +5.9).
+- Week: Mon TOL AMC (est.); Tue AZO BMO, SNPS/CASY/LULU AMC; Wed CHWY BMO, AVGO/ADBE/MTN AMC; Thu CIEN/BIRK BMO, COST/RH AMC; Fri light. ORCL date unconfirmed (12/9, 12/10 or 12/14).
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Fri $126.76 (+0.6%, range $126.44-128.64). Minor news only (tariff refunds to shoppers, 4 TX Sam's Clubs, Mexico AI stores); no weekend catalyst. Ex-div 12/11. Thesis INTACT. ~$4.69 (3.7%) above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. LLY — Health Care leader, Innovation Day Mon 12/7 catalyst; NO pre-event chase. Entry only on post-event reaction: last trade holds >$1,400 post-09:45 ET Mon/Tue (prefer retest $1,385-1,410; skip >$1,470), stop ~$1,325 (-7%) / 10% GTC trail, target ~$1,620 (2:1), 3sh ≈ $4.27k (8.8%), regime check: CONDITIONAL PASS (BEAR ≤10%, 0/1 slot week of 12/7, 2nd position allowed). Skip if sell-the-news breaks $1,385 or pre-FOMC VIX >25.
+2. XOM — WATCH: close >$166.2 w/ oil bid (Hormuz tanker strikes → likely Mon test); stop <$155.6 (-6.4%), target ~$187 (2:1+). regime check: FAIL until breakout confirmed (slot priority LLY; XOM takes slot only if LLY fails and breakout confirmed post-09:45).
+3. GE — WATCH: pullback ~$333 or close >$345, stop <$324 (-3-6%), target ~$375. Industrials 5d leadership unconfirmed. regime check: FAIL (1 slot).
+- No tech/AI/semis (NVDA 10-Q delay, ORCL/OpenAI stall).
+
+### Risk Factors
+- BEAR 18th session; SPY -3.4% vs 50DMA, ~$10.7 from Chop flip; VIX ~21.8, 25 trigger in reach.
+- FOMC Wed ~92-94% priced hike into negative NFP + 10Y ~5% — dot-plot hawkish surprise risk; CPI Thu.
+- Hormuz tanker explosions (unverified count) — Mon oil/energy gap up, equity gap down risk.
+- NVDA 10-Q delay / ORCL-OpenAI → AI contagion, index drag.
+- LLY sell-the-news; 1sh ≈ 2.9% granularity.
+- WMT: 3.7% above cut; ex-div 12/11; per weekly adj, exit if no bounce by Wed to free slot.
+- Data: VIX/sector prints conflict across sources; Alpaca IEX SPY quote stale (bid $704.72). DST cron drift unresolved (market-open fires pre-bell).
+
+### Decision
+HOLD (weekend — market closed). Mon plan: re-stamp regime; CONDITIONAL TRADE LLY 3sh (≤10%) only on post-Innovation Day hold >$1,400 post-09:45 ET (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7). XOM >$166.2 / GE watch only. WMT: hold, cut ≤$122.07. No AI/semis. Patience > activity.
