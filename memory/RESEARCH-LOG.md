@@ -5875,3 +5875,9 @@ HOLD (weekend — market closed). Mon plan: re-stamp regime; CONDITIONAL TRADE L
 
 ### Decision
 HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) only on post-Innovation Day hold >$1,400 / close >$1,443.5 (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7). Fallback XOM 29sh on confirmed hold >$166.2 post-09:45 ET if LLY not taken. WMT: hold, cut ≤$122.07; reassess Wed. No AI/semis. Patience > activity.
+
+### Market-Open Check — 08:46 ET
+- Fired PRE-BELL (DST cron drift) — no live regular-session prices; no orders. Equity $48,740.79, WMT 37sh $128.10 (pre-mkt, -2.4%), trail $119.87 intact. 0/1 BEAR slot used. SPY $725.2 pre-mkt (BEAR holds, < ~$738.8 flip).
+- NO CONFIRMED SETUP — LLY: IEX quote stale (Fri bid $1,345.2) vs trigger $1,400 hold; entry window post-13:00 ET Innovation Day — unconfirmed, carry to midday.
+- NO CONFIRMED SETUP — XOM: IEX quote stale (Fri $153.42/$170.84 wide) vs trigger $166.2; requires post-09:45 ET hold — unconfirmed, carry to midday.
+- NO CONFIRMED SETUP — JNJ: stale quote vs trigger $212.8; regime FAIL (1 slot) — watch only.
