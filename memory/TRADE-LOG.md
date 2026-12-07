@@ -2104,3 +2104,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Sunday — market closed, no trades. State identical to Sat (Fri final close). Held WMT; GTC trail unchanged $119.87 off $133.19 HWM; ~$4.69 (3.7%) above -7% manual cut ($122.07). Day P&L vs logged 12/5 equity $48,691.21. Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Mon 12/7: re-stamp regime (Chop flip needs SPY ≥ ~$738.8); LLY Innovation Day reaction (no pre-event chase), XOM >$165.5 watch, post-09:45 ET, ≤10% BEAR; cut WMT if ≤$122.07. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 7 — EOD Snapshot (Day 193, Monday)
+
+**Portfolio:** $48,655.69 | **Cash:** $44,001.09 (90.4%) | **Day P&L:** -$35.52 (-0.07%) | **Phase P&L:** -$1,344.31 (-2.69%)
+**Regime:** BEAR (SPY -3.3% vs 50DMA $753.89, below 200DMA, VIX ~21.85 — per Dec 7 pre-market; 19th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $125.81 | -0.8% | -$201.72 (-4.2%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT -0.8% to new swing low, rotation-driven, no company news; thesis intact but weakening. ~$3.74 (3.0%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. Market-open fired pre-bell (DST drift) — no confirmed LLY (post-Innovation Day >$1,400) or XOM (>$166.2) setup; no midday entry logged. SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 12/6 equity $48,691.21 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: LLY post-event hold >$1,400 / close >$1,443.5 (3sh, ≤10%, skip >$1,470) or XOM >$166.2 post-09:45 ET; FOMC Wed — avoid late-week entry risk; cut WMT if ≤$122.07, reassess Wed. Fix DST cron drift. Patience > activity.
+
+---
