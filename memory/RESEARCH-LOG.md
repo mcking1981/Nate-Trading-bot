@@ -5928,3 +5928,11 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) only on post-Innovation Day hol
 
 ### Decision
 HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) on post-09:45 ET hold >$1,400 (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7); skip Wed pre-FOMC. XOM/JNJ watch only. WMT: hold, cut ≤$122.07 without hesitation; exit Wed if no bounce. No AI/semis/homebuilders. Patience > activity.
+
+### Market-Open Check — 08:46 ET
+- Fired PRE-BELL (DST cron drift) — Alpaca IEX quotes stale (Mon 16:00 close books, wide spreads). Equity $48,641.63, cash $44,001.09, 1 pos.
+- LLY: NO CONFIRMED SETUP — no live quote (stale bid/ask $1,355.94/$1,501.50; Mon close $1,428.54) vs trigger hold >$1,400 post-09:45 ET; zone unconfirmable pre-bell. Carry to midday (3sh, ≤10%, skip >$1,470; Tue only, not Wed pre-FOMC).
+- XOM: NO CONFIRMED SETUP — stale ($156.16/$172.68; Mon close $162.15) vs trigger $166.2 → below; watch only (regime FAIL).
+- JNJ: NO CONFIRMED SETUP — stale ($251.75/$284.33), no trigger level; watch only (regime FAIL).
+- WMT: hold; pos last $125.42 (-4.4%), $3.35 above -7% cut $122.07; GTC trail $119.87 intact.
+- Week of 12/7: 0/1 BEAR slot used. No orders.
