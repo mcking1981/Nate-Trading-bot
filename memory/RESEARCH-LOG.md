@@ -5881,3 +5881,50 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) only on post-Innovation Day hol
 - NO CONFIRMED SETUP — LLY: IEX quote stale (Fri bid $1,345.2) vs trigger $1,400 hold; entry window post-13:00 ET Innovation Day — unconfirmed, carry to midday.
 - NO CONFIRMED SETUP — XOM: IEX quote stale (Fri $153.42/$170.84 wide) vs trigger $166.2; requires post-09:45 ET hold — unconfirmed, carry to midday.
 - NO CONFIRMED SETUP — JNJ: stale quote vs trigger $212.8; regime FAIL (1 slot) — watch only.
+
+## 2026-12-08 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -4.3% (Mon close $721.14 coinglass, -0.95%; ES +0.48% pre-mkt → ~$724.6 ≈ -3.9%; canonical 50DMA $753.89 portfolio-terminal/Yahoo SMA; 200DMA $734.65 — SPY below both) | VIX: ~22.27 (Yahoo 08:47 UTC; Mon close 23.26)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.86k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band. Chop flip needs SPY ≥ ~$738.8 — ~$17 away. 20th session. Week of 12/7: 0/1 slot used.)*
+
+### Account Snapshot
+- Equity: $48,632.01 | Cash: $44,001.09 (90.5%) | Buying power: $188,970.94 | Daytrade count: n/a | 1 position (WMT 37sh, last $125.16, -4.6%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- ES +0.48% (7,266, 08:59 UTC) — pre-FOMC bounce after Mon S&P -0.8% / NDX -1.7%. VIX 22.27 (-4.3%), still >50d avg 19.9.
+- Oil: Brent ~$89.6-90.1 / WTI ~$81.3 — 4th straight down day, lowest since late Nov; Hormuz tanker headlines outweighed by oversupply, OPEC+ 2027 quotas, Saudi Asia discounts.
+- DXY ~105.0 (12/7). 10Y ~5.00-5.01% (12/7 close; Dec high 5.08%).
+- Today: FOMC day 1, no major data. Wed 12/9 14:00 FOMC + SEP (range 3.75-4.00%, hike ~85% priced); Thu 12/10 CPI 08:30; PPI ~12/16, retail sales ~12/17.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +38-41, XLP +19-22, XLV +16-20, XLB +8-16; laggards XLC, XLY. vs 50DMA: XLP +6.5, XLV +3.7, XLE -4.2, XLK -12.2.
+- Last 5d: conflicting (Comm Svcs +2.1/Energy +0.5 vs HC +2.3/Industrials +2.5). Mon: Energy, Staples up; Tech, Discretionary down.
+- Strongest: Health Care, then Staples. Energy fading (below 50DMA, oil down 4 days).
+- LLY: Mon close $1,428.54 (+0.3%). Innovation Day: retatrutide Ph3 beat Zepbound, $30B buyback, +15% div — muted, "priced in". Holds >$1,400; no close >$1,443.5 yet. Support $1,385.
+- XOM: Mon close $162.15 (-0.1%), HOD $164.90 — failed $166.2 test. Floor $155.6. Ex-div ~12/10.
+- JNJ: Enterprise Business Review today; quotes conflicting (~$228?) — verify live.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO: AZO (EPS est ~$35.2-35.4, rev ~$4.94B; weak beat history 3/8), CNM, OLLI, UNFI, WLY, GIII — results not out at scan.
+- Mon AMC: TOL MISS — EPS $4.11 vs ~$4.85 ($119.5M impairments), rev beat $3.55B; margin 25.3% (from 27.1%), contracts/backlog down, soft FY27 guide; -7.4% AH ($133.98). Homebuilders bearish (rates).
+- Tue AMC: SNPS, CASY, LULU, GME. Wed AMC: AVGO, ADBE. Thu AMC: COST.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Mon close $125.72 (-0.8%, new swing low); Alpaca last $125.16. No company news/downgrade; MS Buy $135 PT (Walmart+ record), holiday share gains, record Cyber Monday. Weakness = valuation (~39x fwd) + rotation. Thesis INTACT on fundamentals. ~$3.09 (2.5%) above -7% cut ($122.07); trail $119.87. Ex-div 12/11 ($0.248).
+
+### Trade Ideas
+1. LLY — Health Care leader, post-Innovation Day (retatrutide Ph3 + $30B buyback) catalyst; held >$1,400 Mon. Entry: hold >$1,400 post-09:45 ET with close-strength toward >$1,443.5 confirmation; skip >$1,470. Entry ~$1,430, stop ~$1,330 (-7%) / 10% GTC trail, target ~$1,630 (2:1), 3sh ≈ $4.29k (8.8%), regime check: CONDITIONAL PASS (BEAR ≤10%, 0/1 slot, 2nd position allowed). Prefer Tue entry over Wed (FOMC 14:00); skip if breaks $1,385 or VIX >25.
+2. XOM — WATCH: failed $166.2 Mon, oil down 4 days → no breakout bias. Hold >$166.2 post-09:45, stop <$155.6, target ~$187. regime check: FAIL (slot priority LLY; energy fading).
+3. JNJ — WATCH: Enterprise Business Review today; live quote unverified. regime check: FAIL (1 slot).
+- No tech/AI/semis (AVGO/ADBE Wed binary); no homebuilders (TOL miss).
+
+### Risk Factors
+- BEAR 20th session; SPY -4.3% vs 50DMA (widening), below 200DMA; VIX ~22, 25 trigger in reach.
+- FOMC Wed hike into -6K NFP + 10Y ~5% → hawkish SEP risk; CPI Thu. Any entry carries 2 binary events within 48h.
+- WMT only 2.5% above cut; 6th weak session; ex-div 12/11 markdown ~$0.25 brings it closer. Weekly adj: exit by Wed if no bounce.
+- LLY sell-the-news muted; 1sh ≈ 2.9% granularity.
+- Oil/energy rolling over despite Hormuz headlines.
+- Data: Alpaca IEX quotes stale pre-mkt; 5d sector data conflicting. DST cron drift unresolved (market-open fires pre-bell).
+
+### Decision
+HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) on post-09:45 ET hold >$1,400 (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7); skip Wed pre-FOMC. XOM/JNJ watch only. WMT: hold, cut ≤$122.07 without hesitation; exit Wed if no bounce. No AI/semis/homebuilders. Patience > activity.
