@@ -2115,3 +2115,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. WMT -0.8% to new swing low, rotation-driven, no company news; thesis intact but weakening. ~$3.74 (3.0%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. Market-open fired pre-bell (DST drift) — no confirmed LLY (post-Innovation Day >$1,400) or XOM (>$166.2) setup; no midday entry logged. SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:07 ET (pre-close quotes). Day P&L vs logged 12/6 equity $48,691.21 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: LLY post-event hold >$1,400 / close >$1,443.5 (3sh, ≤10%, skip >$1,470) or XOM >$166.2 post-09:45 ET; FOMC Wed — avoid late-week entry risk; cut WMT if ≤$122.07, reassess Wed. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 8 — EOD Snapshot (Day 194, Tuesday)
+
+**Portfolio:** $48,665.31 | **Cash:** $44,001.09 (90.4%) | **Day P&L:** +$9.62 (+0.02%) | **Phase P&L:** -$1,334.69 (-2.67%)
+**Regime:** BEAR (SPY -4.3% vs 50DMA $753.89, below 200DMA $734.65, VIX ~22.27 — per Dec 8 pre-market; 20th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $126.06 | +0.3% | -$192.29 (-4.0%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT +0.3% bounce off Mon swing low, no company news; thesis intact. ~$3.99 (3.2%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. Market-open fired pre-bell (DST drift); no midday run logged — LLY >$1,400 conditional entry never confirmed, not executed. SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:06 ET (pre-close quotes). Day P&L vs logged 12/7 equity $48,655.69 (Alpaca last_equity $48,652.73). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: FOMC 14:00 — no Wed entry pre-FOMC (LLY slot defers to Thu post-CPI); WMT exit Wed if no bounce per weekly adj, cut if ≤$122.07; ex-div 12/11. Fix DST cron drift. Patience > activity.
+
+---
