@@ -5992,3 +5992,9 @@ HOLD. No new entry Wed (FOMC 14:00). CONDITIONAL TRADE LLY 3sh (≤10%) Thu post
 - NO CONFIRMED SETUP — XOM ~$162 mid vs $166.2 trigger: below, carry watch (regime FAIL).
 - WMT $126.35 (-3.7%), $4.28 above -7% cut $122.07; GTC trail $119.87 live. Hold.
 - Equity $48,676.04 | Cash $44,001.09. No orders placed.
+
+### Midday Scan — 11:09 ET
+- WMT $124.61 (-1.3% day, -5.1% unrealized), new swing low < Mon $125.81 while SPY ~flat ($725.1). No company-specific negative news (Tavily: Pay-by-Bank w/ Fiserv, PhonePe profitable). Thesis weakening (staples lagging), not broken. $2.54 (2.0%) above -7% cut $122.07; GTC trail $119.87 live. HOLD.
+- No losers ≤-7%, no winners ≥+15% to tighten. 1/2 BEAR positions — within cap.
+- LLY ~$1,412 (>$1,407.5 support) — no entry Wed (FOMC 14:00); Thu post-CPI plan stands.
+- No action. No orders placed.
