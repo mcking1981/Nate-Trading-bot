@@ -5936,3 +5936,51 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) on post-09:45 ET hold >$1,400 (
 - JNJ: NO CONFIRMED SETUP — stale ($251.75/$284.33), no trigger level; watch only (regime FAIL).
 - WMT: hold; pos last $125.42 (-4.4%), $3.35 above -7% cut $122.07; GTC trail $119.87 intact.
 - Week of 12/7: 0/1 BEAR slot used. No orders.
+
+## 2026-12-09 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -3.9% (Tue close ~$724.36 coinglass; ES -0.57% pre-mkt → ~$720.3 ≈ -4.5%; canonical 50DMA $753.89 Thastock/Yahoo SMA; 200DMA $734.65 — SPY below both) | VIX: ~22.70 (Yahoo 08:47 UTC, +4.0%; +23.5% 5d)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.87k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band. Chop flip needs SPY ≥ ~$738.8 — ~$14 away. 21st session. Week of 12/7: 0/1 slot used.)*
+
+### Account Snapshot
+- Equity: $48,685.35 | Cash: $44,001.09 (90.4%) | Buying power: $189,120.29 | Daytrade count: n/a | 1 position (WMT 37sh, last $126.60, -3.5%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- ES -0.57% (7,220, 09:32 UTC); NQ ~-1.0% — tech leading pre-FOMC selling. VIX 22.70 (+4%).
+- Oil: Brent ~$90.5 / WTI ~$82, soft on US inventory build — 5th weak session.
+- DXY ~104.8 (near 52w high 105.31, untimestamped). 10Y 5.01% (12/8 close, flat).
+- Today: FOMC 14:00 + presser 14:30, SEP/dots (range 3.75-4.00%, 25bp hike >94% priced — odds stale late-Nov; risk = hawkish 2027 dots). Existing home sales. Thu 12/10 CPI 08:30.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +40.7, XLP +21.6, XLV +20.5, XLB +16.5; laggards XLC -7.9, XLY +1.1.
+- Last 5d: conflicting (XLK +3-7.5% bounce, XLI +2.4-5.9, XLV +1.5-3.9; XLP -0.8). XLK bounce only — -15% 1m, -12% vs 50DMA.
+- Strongest: Health Care (top-3 YTD, 6m, positive all 5d sources), then Staples (+6.5% vs 50DMA, 5d mixed).
+- LLY: Tue close $1,424.10 (-0.3%) — holds >$1,400, no close >$1,443.5. Support $1,407.5 / $1,377.8. Pivot-top sell signal flagged (11/13).
+- JNJ: Tue close $267.84 (verified, replaces stale ~$210-228). Support $267.5/$258.4, resistance $271.9; short-term trend negative.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO: CHWY (±10.5% implied), CPB, PLAB, IESC — not out at scan.
+- Tue AMC: LULU EPS beat but rev -9%, comps -13% → ~-6% AH ($90.39). GME rev miss ($746M vs $771.6M) -3 to -5% AH. SNPS record Q4 $2.612B beat, raised Q1 guide (AH n/a). CASY beat ($5.95 vs $5.78), raised FY27 EBITDA (AH n/a).
+- Tue BMO: AZO beat ($37.51 vs ~$35.1) but -3.8 to -6.6% on capex/cost.
+- Wed AMC: AVGO (EPS $3.83 / rev $34.9B), ADBE (EPS $6.33 / rev $6.83B). Thu AMC: COST.
+- Read: consumer discretionary weak; semis binary on AVGO.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Tue close $126.31 (+0.5%), AH $126.14; Alpaca last $126.60. 2nd straight bounce off Mon swing low. No new catalyst (EVP 3,220sh sale 12/4, in-store sales headline). Ex-div $0.248 Fri 12/11. Thesis INTACT. ~$4.53 (3.6%) above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. LLY — Health Care leader, post-Innovation Day (retatrutide Ph3 + $30B buyback) catalyst; held >$1,400 Mon/Tue. NO Wed entry (FOMC 14:00). Thu post-CPI (≥09:45 ET): hold >$1,407.5 with close-strength / close >$1,443.5; skip >$1,470. Entry ~$1,430, stop ~$1,330 (-7%) / 10% GTC trail, target ~$1,630 (2:1), 3sh ≈ $4.29k (8.8%), regime check: CONDITIONAL PASS (BEAR ≤10%, 0/1 slot, 2nd position allowed). Skip if breaks $1,377.8 or VIX >25.
+2. JNJ — WATCH: close >$271.9 breakout, stop ~$249 (-7%) / below $258.4, target ~$316 (2:1), 18sh ≈ $4.87k (10%). regime check: FAIL (1 slot, LLY priority; short-term trend negative).
+3. XOM — WATCH only: failed $166.2, oil 5 days soft, energy below 50DMA. regime check: FAIL.
+- No tech/AI/semis (AVGO/ADBE AMC binary; NQ leading lower); no consumer discretionary (LULU/GME/AZO weak).
+
+### Risk Factors
+- BEAR 21st session; SPY -3.9 to -4.5% vs 50DMA, below 200DMA; VIX ~22.7 rising, 25 trigger in reach.
+- FOMC 14:00 hike + hawkish 2027 dots risk; CPI Thu 08:30; AVGO/ADBE AMC — 3 binaries within 24h.
+- DXY near 52w high, 10Y ~5% — pressure on equities.
+- WMT 3.6% above cut; ex-div 12/11 ~$0.25 markdown. Weekly-adj Wed exit trigger ("no bounce") NOT met — bounced Mon→Tue.
+- LLY pivot-top signal; 1sh ≈ 2.9% granularity.
+- Data: FOMC odds stale (late Nov); DXY untimestamped; 5d sector data conflicting. DST cron drift unresolved (market-open fires pre-bell).
+
+### Decision
+HOLD. No new entry Wed (FOMC 14:00). CONDITIONAL TRADE LLY 3sh (≤10%) Thu post-CPI ≥09:45 ET on hold >$1,407.5 / close >$1,443.5 (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7). JNJ/XOM watch only. WMT: hold (bounce = Wed-exit trigger not met), cut ≤$122.07 without hesitation. No AI/semis/consumer disc. Patience > activity.
