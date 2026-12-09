@@ -5984,3 +5984,11 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) on post-09:45 ET hold >$1,400 (
 
 ### Decision
 HOLD. No new entry Wed (FOMC 14:00). CONDITIONAL TRADE LLY 3sh (≤10%) Thu post-CPI ≥09:45 ET on hold >$1,407.5 / close >$1,443.5 (skip >$1,470), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7). JNJ/XOM watch only. WMT: hold (bounce = Wed-exit trigger not met), cut ≤$122.07 without hesitation. No AI/semis/consumer disc. Patience > activity.
+
+### Market-Open Check — 08:45 ET
+- Pre-bell run (DST drift) — quotes = 12/8 close prints, wide spreads; regime BEAR, 0/1 slot used, 1/2 positions.
+- NO CONFIRMED SETUP — LLY ~$1,429 mid vs $1,407.5 hold / $1,443.5 close trigger: in-zone but plan = NO Wed entry (FOMC 14:00); deferred Thu post-CPI ≥09:45 ET.
+- NO CONFIRMED SETUP — JNJ ~$266 mid vs $271.9 trigger: below, carry watch (regime FAIL).
+- NO CONFIRMED SETUP — XOM ~$162 mid vs $166.2 trigger: below, carry watch (regime FAIL).
+- WMT $126.35 (-3.7%), $4.28 above -7% cut $122.07; GTC trail $119.87 live. Hold.
+- Equity $48,676.04 | Cash $44,001.09. No orders placed.
