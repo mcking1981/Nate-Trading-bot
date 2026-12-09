@@ -2126,3 +2126,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. WMT +0.3% bounce off Mon swing low, no company news; thesis intact. ~$3.99 (3.2%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. Market-open fired pre-bell (DST drift); no midday run logged — LLY >$1,400 conditional entry never confirmed, not executed. SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:06 ET (pre-close quotes). Day P&L vs logged 12/7 equity $48,655.69 (Alpaca last_equity $48,652.73). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: FOMC 14:00 — no Wed entry pre-FOMC (LLY slot defers to Thu post-CPI); WMT exit Wed if no bounce per weekly adj, cut if ≤$122.07; ex-div 12/11. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 9 — EOD Snapshot (Day 195, Wednesday)
+
+**Portfolio:** $48,641.78 | **Cash:** $44,001.09 (90.5%) | **Day P&L:** -$23.53 (-0.05%) | **Phase P&L:** -$1,358.22 (-2.72%)
+**Regime:** BEAR (SPY -3.9% close / ~-4.5% pre-mkt vs 50DMA $753.89, below 200DMA $734.65, VIX ~22.70 — per Dec 9 pre-market; 21st session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $125.42 | -0.7% | -$215.82 (-4.4%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. FOMC day — no Wed entry per plan. WMT -0.7%, intraday new swing low ($124.61 at midday) below Mon $125.81, staples lagging, no company news; thesis weakening, not broken. ~$3.35 (2.7%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LLY held >$1,407.5 support (~$1,412 midday). SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:06 ET (pre-close quotes, pre/around FOMC presser). Day P&L vs logged 12/8 equity $48,665.31 (Alpaca last_equity $48,674.56). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: CPI 08:30, AVGO/ADBE AMC reaction; LLY 3sh (≤10%) post-09:45 ET on hold >$1,407.5 / close >$1,443.5 (skip >$1,470, skip if <$1,377.8 or VIX >25); cut WMT if ≤$122.07; ex-div 12/11. Fix DST cron drift. Patience > activity.
+
+---
