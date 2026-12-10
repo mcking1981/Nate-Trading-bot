@@ -5998,3 +5998,49 @@ HOLD. No new entry Wed (FOMC 14:00). CONDITIONAL TRADE LLY 3sh (≤10%) Thu post
 - No losers ≤-7%, no winners ≥+15% to tighten. 1/2 BEAR positions — within cap.
 - LLY ~$1,412 (>$1,407.5 support) — no entry Wed (FOMC 14:00); Thu post-CPI plan stands.
 - No action. No orders placed.
+
+## 2026-12-10 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -3.8% (Wed close $724.75 coinglass; perp/overnight ~$719.7 ≈ -4.5%; canonical 50DMA ~$753.9 Yahoo/Thastock SMA (WSN $752.06); 200DMA ~$734.7 — SPY below both) | VIX: ~20.7 (12/9 close, -5%; Yahoo 20.24 intraday)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.87k), max 1 new trade/week, 30% target deployed. SPY trigger BEAR; VIX in Chop band. Chop flip needs SPY ≥ ~$738.8 — ~$14 away. 22nd session. Week of 12/7: 0/1 slot used.)*
+
+### Account Snapshot
+- Equity: $48,659.39 | Cash: $44,001.09 (90.4%) | Buying power: $189,047.60 | Daytrade count: n/a | 1 position (WMT 37sh, last $125.90, -4.1%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- FOMC 12/9: +25bp to 4.00-4.25% (2nd 2026 hike, as priced); dots show ≥2 more 2027 hikes. S&P flat; banks/retail sold; 10Y fell 9bp to 4.92% (Fed read as limiting).
+- Futures: conflicting (Bloomberg +0.4% post-Fed vs TradingEcon/Barron's lower; SPY perp -0.7% 02:40 UTC) — unconfirmed.
+- VIX 20.73 (-5%), falling from 21.83. Oil: WTI ~$82.2 / Brent ~$90.1, soft on +2.4M bbl build. DXY ~105.0-105.2 (stale 12/4-6).
+- Today 08:30: Nov CPI — cons headline -0.1% MoM / 3.7% YoY, core +0.2% / ~2.9%. Jobless claims ~203K. COST AMC.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +38-49, XLP +18.7, XLV +15.9; laggards XLC -14.3, XLY -5.2.
+- Last 5d: XLK +7.3, XLI +5.7, XLE +3.2 (undated, low confidence). XLK still well below 50DMA — bounce only.
+- Strongest durable: Health Care, Staples.
+- LLY: Wed close $1,407.69 (-1.15%) — sitting ON $1,407.5 support; resistance $1,443.5 / ~$1,453; $1,377.8 invalidation.
+- JNJ: Wed close $266.50 (from $275.6 11/27), below $271.9 breakout — no setup.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- AVGO beat/raise: EPS $3.91 vs $3.83, rev $35.44B vs $34.89B; Q1 guide ~$38.7B vs $37.0B; AI semi guide $26.0B; FY27 AI $115B reaffirmed (not raised); div +11%. AH ~+2%.
+- ADBE beat, weak guide: FY27 rev ~3% organic, ARR growth → ~3%. AH -6.2% (~$195), near 52w low $190.
+- CHWY (12/9 BMO): beat, raised FY guide + buyback, +20-25% pre-mkt.
+- BMO today: CIEN (±14.5% implied), BIRK, UEC, LOVE, VRA — not out at scan. AMC: COST, RH, PL, SFIX.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: no negative catalyst. Pay-by-Bank w/ Fiserv; PhonePe profitable pre-IPO filing (mild +). Wed range $125.30-$126.78, Alpaca prev close $126.22, last $125.90. Ex-div $0.248 Fri 12/11. Thesis INTACT (weakening). ~$3.83 (3.0%) above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. LLY — Health Care leader, post-Innovation Day (retatrutide Ph3 + $30B buyback); Wed close on $1,407.5 support. Thu post-CPI ≥09:45 ET: hold >$1,407.5 with intraday strength (reclaim ~$1,420) or close >$1,443.5; skip >$1,470. Entry ~$1,415, stop ~$1,316 (-7%) / 10% GTC trail at fill, target ~$1,613 (2:1), 3sh ≈ $4.25k (8.7%), regime check: CONDITIONAL PASS (BEAR ≤10%, 0/1 slot, 2nd position allowed). SKIP if <$1,400 at 09:45, breaks $1,377.8, or VIX >25.
+2. JNJ — WATCH: close >$271.9, stop ~$249 (-7%), target ~$317 (2:1), 18sh ≈ $4.8k (≤10%). regime check: FAIL (1 slot, LLY priority, below trigger).
+3. WMT add — NO (already held, losing; no averaging down).
+- No AVGO chase (semis below 50DMA, $115B not raised, BEAR); no ADBE/software; no consumer disc.
+
+### Risk Factors
+- BEAR 22nd session; SPY -3.8 to -4.5% vs 50DMA, below 200DMA. VIX easing (~20.7) but CPI binary 08:30.
+- Hawkish dots (≥2 more 2027 hikes); 10Y ~4.9%, DXY ~105 — equity headwind.
+- LLY sits exactly on support (-1.15% Wed) — breakdown risk; 1sh ≈ 2.9% granularity.
+- WMT 3.0% above cut; ex-div Fri ~$0.25 markdown → ~2.8%. 7th weak/flat session.
+- Data: futures direction conflicting; DXY stale; 5d sector data undated. DST cron drift unresolved (market-open fires pre-bell → LLY trigger may again go unconfirmed).
+
+### Decision
+HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) post-CPI ≥09:45 ET only if holding >$1,407.5 with strength / close >$1,443.5 (skip >$1,470, skip <$1,400), 10% GTC trail at fill — uses 1/1 BEAR slot (week of 12/7, expires Fri). JNJ watch only. WMT: hold, cut ≤$122.07 without hesitation. No semis/software/consumer disc. Patience > activity.
