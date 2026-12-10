@@ -2137,3 +2137,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. FOMC day — no Wed entry per plan. WMT -0.7%, intraday new swing low ($124.61 at midday) below Mon $125.81, staples lagging, no company news; thesis weakening, not broken. ~$3.35 (2.7%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LLY held >$1,407.5 support (~$1,412 midday). SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:06 ET (pre-close quotes, pre/around FOMC presser). Day P&L vs logged 12/8 equity $48,665.31 (Alpaca last_equity $48,674.56). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: CPI 08:30, AVGO/ADBE AMC reaction; LLY 3sh (≤10%) post-09:45 ET on hold >$1,407.5 / close >$1,443.5 (skip >$1,470, skip if <$1,377.8 or VIX >25); cut WMT if ≤$122.07; ex-div 12/11. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 10 — EOD Snapshot (Day 196, Thursday)
+
+**Portfolio:** $48,610.18 | **Cash:** $44,001.09 (90.5%) | **Day P&L:** -$31.60 (-0.06%) | **Phase P&L:** -$1,389.82 (-2.78%)
+**Regime:** BEAR (SPY -3.8% close / ~-5.5% midday vs 50DMA ~$753.9, below 200DMA $734.7, VIX ~20.7 — per Dec 10 pre-market; 22nd session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $124.57 | -1.3% | -$247.42 (-5.1%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. Post-CPI risk-off. LLY broke $1,407.5 support (~$1,389 midday, <$1,400 skip line) — skipped per plan. WMT -1.3% to new swing low $124.57, no company news; only ~$2.50 (2.0%) above -7% manual cut ($122.07) — thesis eroding. GTC trail unchanged $119.87 off $133.19 HWM. SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:06 ET (pre-close quotes). Day P&L vs logged 12/9 equity $48,641.78 (Alpaca last_equity $48,671.23). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: WMT ex-div 12/11 (mechanical gap down) — cut if ≤$122.07; LLY slot only on reclaim >$1,407.5 / no entry if <$1,377.8; slot expires Fri. Fix DST cron drift. Patience > activity.
+
+---
