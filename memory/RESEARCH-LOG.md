@@ -6051,3 +6051,10 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) post-CPI ≥09:45 ET only if ho
 - NO CONFIRMED SETUP — JNJ ~$267 mid vs $271.9 trigger: below, carry watch (regime FAIL).
 - WMT $125.04 (-4.7%), $2.97 above -7% cut $122.07; GTC trail $119.87 live. Hold.
 - Equity $48,627.57 | Cash $44,001.09. No orders placed.
+
+### Midday Scan — 11:09 ET
+- WMT $124.18 (-1.6% day, -5.4% unrealized), new swing low < Wed $124.61; moving in line w/ SPY (~$712.3, -1.7% vs $724.75) — market-driven, no company news. Thesis weakening, not broken. $2.11 (1.7%) above -7% cut $122.07; GTC trail $119.87 live. HOLD.
+- No losers ≤-7%, no winners ≥+15% to tighten. 1/2 BEAR positions — within cap.
+- LLY ~$1,389 (<$1,400 skip line, below $1,407.5 support) — SKIP per plan; $1,377.8 invalidation close. No entry. 0/1 BEAR slot used.
+- SPY ~-5.5% vs 50DMA $753.9 — BEAR deepening. Tavily: post-CPI risk-off (data low quality/undated).
+- No action. No orders placed.
