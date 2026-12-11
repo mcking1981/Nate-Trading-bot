@@ -1009,3 +1009,58 @@ No rule changes this week — performance within thresholds. CHECK A: this week 
 - Fix market-open cron to fire ≥09:45 ET — non-negotiable; standardize 50DMA to one source for regime stamping
 
 ### Overall Grade: C-
+
+---
+
+## Week ending 2026-12-11
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $48,691.21 (Fri 12/4 final close = Alpaca last_equity 12/5) |
+| Ending portfolio | $48,618.32 (Fri 12/11 ~15:38 ET, Alpaca equity; pre-close) |
+| Week return | -$72.89 (-0.15%) |
+| S&P 500 week | ~-2.9% (SPX 7,297.07 Dec 4 close -> 7,046.57 Thu close (-3.43% WTD) + Fri ~+0.5-0.65% ≈ ~7,080; SPY $728.08 -> ~$706.80 live = -2.92%; official 12/11 close not yet available) |
+| Bot vs S&P | ~+2.8% |
+| Dominant regime | BEAR (5/5 stamps Mon-Fri; SPY -3.3% to -6.7% vs 50DMA ~$753.9, below 200DMA; VIX 20.7-26.2, both triggers BEAR Fri) |
+| Trades | 0 new, 0 closed (W:0 / L:0 / open:1) |
+| Win rate | N/A (no closed trades) |
+| Best trade | N/A (no closed trades) |
+| Worst trade | WMT -4.93% (open, unrealized) |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+| — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| WMT | $131.26 (37sh, 11/24) | $124.79 | -$239.28 (-4.93%) | $119.87 (10% GTC trail, HWM $133.19); manual -7% cut ~$122.07 |
+
+### What Worked
+- ~90% cash through a ~-2.9% S&P week (Thu -2.91% on CPI/hawkish Fed/AI-capex scare) — beat S&P by ~+2.8%, first outperforming week since 11/20
+- Max drawdown ~-0.17% ($48,691.21 -> Thu low $48,610.18)
+- Skip rules worked: LLY broke $1,407.5 support Thu + VIX >25 Fri — no entry into a falling tape; no pre-FOMC Wed entry
+- GTC trail live all week; -7% cut level respected (not hit); ex-div markdown correctly ignored
+
+### What Didn't Work
+- WMT -1.5% on week (-3.4% -> -4.9%), new swing lows Mon/Wed/Thu; staples not acting defensive — now only ~2.2% above -7% cut
+- 11/24 WMT thesis (defensive in BEAR) still net loser 3 weeks in; Wed "exit if no bounce" adjustment not executed
+- DST cron drift unfixed — market-open fired pre-bell again most sessions (6th week flagged); midday skipped Tue
+- Outperformance is from being in cash, not from stock selection — 0/1 BEAR slot used, 2nd straight week
+
+### Key Lessons
+- In a deepening BEAR (both triggers), cash is the position — skip rules protected capital better than any entry would have
+- Conditional "exit by Wed if no bounce" plans need to be executed or explicitly re-justified, not silently carried
+- Last week's S&P figure (+1.49%) was wrong: SPX actually -0.01% (7,297.49 -> 7,297.07) — bot vs S&P last week was ~-0.46%, not -1.96%; use official close series (FRED/capitalinsight) before stamping
+
+### Rule Changes This Week
+No rule changes this week — performance within thresholds. CHECK A: not triggered — this week outperformed S&P (~+2.8%); last week corrected to ~-0.46% underperformance (<2%). CHECK B: not triggered — this week beat S&P by >2% with max drawdown ~0.17% (<5%), but last week (12/4) underperformed; streak requires both weeks >2% outperform. Triggers next week if bot again beats S&P by >2% with DD <5% (BEAR cap already at 10% matrix max — ceiling, so no change possible anyway). CHECK C: no trades closed (0 losses) — no sector cooldowns; Avoid Sectors block empty, nothing expired to remove.
+
+### Adjustments for Next Week
+- WMT: hard cut at ≤$122.07 (-7%); if no reclaim of ~$126 by Wed 12/16, exit to free slot (thesis not working 3 weeks)
+- BEAR slot (≤10%, ~$4.86k): XOM >$166.2 / CVX >$215 only with VIX <25, post-09:45 ET live confirm; quad witching Fri 12/18 — avoid Thu/Fri entries
+- Fix market-open cron to fire ≥09:45 ET; verify S&P weekly figure from official closes before stamping
+
+### Overall Grade: C+
