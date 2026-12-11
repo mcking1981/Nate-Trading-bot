@@ -6106,3 +6106,11 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) post-CPI ≥09:45 ET only if ho
 
 ### Decision
 HOLD. No new entry — VIX >25 triggers LLY skip rule and LLY below support; week-of-12/7 BEAR slot expires unused (patience > forcing a trade into a -2.9% tape). WMT: hold, cut ≤$122.07 without hesitation (ex-div markdown is not a sell signal; price is). XOM/CVX watch only for week of 12/14 — need VIX <25 + confirmed trigger. No tech/semis/software/consumer disc. Patience > activity.
+
+### Market-Open Check — 08:45 ET
+- Pre-bell run (DST drift) — IEX quotes = 12/10 close prints, wide/stale spreads; regime BEAR (VIX 26.2 >25), 0/1 slot used (expires today), 1/2 positions.
+- NO CONFIRMED SETUP — LLY stale mid ~$1,371 (bid $1,300.67/ask $1,440.86; Thu ~$1,388.8) vs $1,407.5 reclaim: below + VIX >25 skip rule. Slot expires unused.
+- NO CONFIRMED SETUP — XOM ~$155-161 vs $166.2 trigger: below, carry to wk 12/14.
+- NO CONFIRMED SETUP — CVX ~$212 stale mid vs $215 trigger: below/unverified, carry to wk 12/14.
+- WMT $124.70 (-5.0%) pre-ex-div, $2.63 (2.1%) above -7% cut $122.07; GTC trail $119.87 live. Hold.
+- Equity $48,614.99 | Cash $44,001.09. No orders placed.
