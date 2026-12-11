@@ -6058,3 +6058,51 @@ HOLD at open. CONDITIONAL TRADE LLY 3sh (≤10%) post-CPI ≥09:45 ET only if ho
 - LLY ~$1,389 (<$1,400 skip line, below $1,407.5 support) — SKIP per plan; $1,377.8 invalidation close. No entry. 0/1 BEAR slot used.
 - SPY ~-5.5% vs 50DMA $753.9 — BEAR deepening. Tavily: post-CPI risk-off (data low quality/undated).
 - No action. No orders placed.
+
+## 2026-12-11 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -6.7% (Thu close $703.50, -2.93%, coinglass; overnight ~$701.1; canonical 50DMA ~$753.9 Thastock SMA (WSN $750.10, PT $752.90); 200DMA ~$734.7 — SPY below both) | VIX: 26.23 (12/10 close, +5.50; conf-zone/CNBC)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.86k), max 1 new trade/week, 30% target deployed. BEAR on BOTH triggers (SPY <-2% AND VIX >25). Chop flip needs SPY ≥ ~$738.8 AND VIX ≤25 — ~$35 away. 23rd session. Week of 12/7: 0/1 slot used, expires today.)*
+
+### Account Snapshot
+- Equity: $48,619.43 | Cash: $44,001.09 (90.5%) | Buying power: $188,935.71 | Daytrade count: n/a | 1 position (WMT 37sh, pre-mkt $124.82, -4.9%), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- Thu 12/10: S&P -2.91% (7,046.57), Dow -3.13%, Nasdaq -3.03%. Nov CPI in line (-0.1% m/m, 3.7% y/y, core +0.2%) — selloff on AI-buildout fears (Nscale halted AI data center, funding), NVDA -5.5% (10-Q fines/export risk), AMD -6.9%, INTC -6.5%, plus hawkish Fed.
+- VIX 26.23 (+5.5). DXY ~105.5 (+0.8%, highest since 3/2025). 10Y ~4.96%.
+- Oil: WTI ~$84, Brent ~$92-101 (stale 12/8, sources conflict).
+- Futures: UNCONFIRMED (sources stale) — check live at open.
+- Today: no tier-1 data. Fed speakers Goolsbee/Barkin; Russell recon → heavy close. Next: PPI Tue 12/15, retail sales Wed 12/16, quad witching Fri 12/18.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (thru 12/9): XLE +43.3, XLV +20.2, XLP +19.9, XLB +15.7; XLC last -4.6.
+- Last 5d (undated, low confidence): Tech +3.2, Industrials +2.5, HC +2.3; Financials -3.2. 12/10: all 11 sectors down ≥1%.
+- Strongest durable: Health Care, Energy. Avoid tech/semis (led selloff, below 50DMA).
+- LLY: 12/10 ~$1,388.8 (single source) — broke $1,407.5 support, $11 above $1,377.8 invalidation; next support ~$1,347; pivot-top signal still active.
+- XOM: $161.01 (-1.4%), $5.2 below $166.2 trigger. CVX ~$214 near $215 resistance (levels possibly stale).
+- JNJ: $257.19 (-3.5%) — $271.9 breakout setup BROKEN, drop from watch.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO today: light — JOUT, RFL, MTEK (small caps, unconfirmed). No large caps.
+- COST (AMC 12/10) beat: sales $74.36B (+12.7%), comps +11% (+7.7% ex gas/FX), EPS $5.66 vs ~$4.91-4.94 (incl ~$0.73 one-offs), online +19.6%; AH ~+0.9%. Value-retail spend intact → mild + for WMT.
+- RH miss + guide cut (mortgage rates), AH -12.5%. PL beat, weak FY rev guide, AH -15-17%. SFIX beat, AH +13%.
+- CIEN (12/10 BMO): rev beat, EPS miss, FY27 guide raised to $8.6B, $5B buyback; ~-6-8%.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: 12/10 close $124.62 (-1.3%, range $123.50-125.69), pre-mkt ~$124.52-124.82. Ex-div $0.248 today (mechanical). No company-specific negatives; Lowe's appliances on WMT marketplace (+); food inflation fastest since 2023 (mixed). COST print supports value retail. Thesis INTACT (weakening, market-driven). ~$2.5-2.75 (2.0-2.2%) above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. LLY — Health Care leader, but broke $1,407.5 support 12/10 (~$1,388.8) and VIX 26.2 >25 → plan SKIP condition hit. Reference only: reclaim >$1,407.5 with VIX <25, stop ~$1,347 / 10% trail, target ~$1,525 (2:1), 3sh ≈ $4.2k (8.6%). regime check: FAIL (VIX >25 skip rule; below support). Week-of-12/7 slot expires unused.
+2. XOM — WATCH: close >$166.2, stop ~$154.6 (-7%), target ~$189.4 (2:1), 30sh ≈ $4.99k → size 29sh ≈ $4.82k (≤10%). regime check: FAIL (below trigger; VIX >25). Carry to week of 12/14.
+3. CVX — WATCH: close >$215, stop ~$200 (-7%), target ~$245 (2:1), 22sh ≈ $4.73k (≤10%). regime check: FAIL (levels unverified, VIX >25). Verify levels Mon.
+- No JNJ (setup broken). No WMT add (losing, no averaging down). No tech/semis/consumer disc (RH/AI-capex damage). No COST chase.
+
+### Risk Factors
+- BEAR deepening: SPY -6.7% vs 50DMA, -4.2% vs 200DMA; VIX >25 (first time since late Nov). AI-capex funding scare = new narrative risk.
+- DXY 105.5 multi-month high, 10Y ~4.96%, hawkish Fed (≥2 more 2027 hikes) — equity headwind.
+- WMT 2.0-2.2% above -7% cut; ex-div ~$0.25 markdown today eats ~0.2% of cushion. Market beta now driving it (8th weak session). Risk of hitting cut on another -2% tape.
+- Russell recon Fri → closing-auction volatility. Quad witching 12/18.
+- Data: futures direction unconfirmed; oil prints stale/conflicting; LLY close single-source; 5d sector data undated. DST cron drift unresolved.
+
+### Decision
+HOLD. No new entry — VIX >25 triggers LLY skip rule and LLY below support; week-of-12/7 BEAR slot expires unused (patience > forcing a trade into a -2.9% tape). WMT: hold, cut ≤$122.07 without hesitation (ex-div markdown is not a sell signal; price is). XOM/CVX watch only for week of 12/14 — need VIX <25 + confirmed trigger. No tech/semis/software/consumer disc. Patience > activity.
