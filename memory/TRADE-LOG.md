@@ -2148,3 +2148,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Post-CPI risk-off. LLY broke $1,407.5 support (~$1,389 midday, <$1,400 skip line) — skipped per plan. WMT -1.3% to new swing low $124.57, no company news; only ~$2.50 (2.0%) above -7% manual cut ($122.07) — thesis eroding. GTC trail unchanged $119.87 off $133.19 HWM. SPY < ~$738.8 Chop flip — BEAR holds. Snapshot ~15:06 ET (pre-close quotes). Day P&L vs logged 12/9 equity $48,641.78 (Alpaca last_equity $48,671.23). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used. Tomorrow: WMT ex-div 12/11 (mechanical gap down) — cut if ≤$122.07; LLY slot only on reclaim >$1,407.5 / no entry if <$1,377.8; slot expires Fri. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 11 — EOD Snapshot (Day 197, Friday)
+
+**Portfolio:** $48,619.80 | **Cash:** $44,001.09 (90.5%) | **Day P&L:** +$9.62 (+0.02%) | **Phase P&L:** -$1,380.20 (-2.76%)
+**Regime:** BEAR (SPY -6.7% vs 50DMA ~$753.9, below 200DMA $734.7, VIX 26.23 — BOTH triggers, per Dec 11 pre-market; 23rd session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $124.83 | +0.2% | -$237.80 (-4.9%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT +0.2% through ex-div ($0.248), bounce off Thu swing low, no company news; COST beat supportive of value retail; thesis intact (weakening, market-driven). ~$2.76 (2.2%) above -7% manual cut ($122.07); GTC trail unchanged $119.87 off $133.19 HWM. LLY below $1,407.5 + VIX >25 skip rule — skipped; XOM/CVX below triggers. SPY ~$708 midday, BEAR holds. Snapshot ~15:07 ET (pre-close quotes; Russell recon close may move). Day P&L vs logged 12/10 equity $48,610.18 (Alpaca last_equity $48,612.03). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used (final, expired). Mon 12/14: re-stamp regime; new week slot — XOM >$166.2 / CVX >$215 only with VIX <25, post-09:45 ET, ≤10% BEAR; cut WMT if ≤$122.07. PPI Tue, retail sales Wed, quad witching Fri 12/18. Fix DST cron drift. Patience > activity.
+
+---
