@@ -6114,3 +6114,9 @@ HOLD. No new entry — VIX >25 triggers LLY skip rule and LLY below support; wee
 - NO CONFIRMED SETUP — CVX ~$212 stale mid vs $215 trigger: below/unverified, carry to wk 12/14.
 - WMT $124.70 (-5.0%) pre-ex-div, $2.63 (2.1%) above -7% cut $122.07; GTC trail $119.87 live. Hold.
 - Equity $48,614.99 | Cash $44,001.09. No orders placed.
+
+### Midday Scan — 11:09 ET
+- WMT $125.12 (+0.4% day vs $124.62, -4.7% unrealized) — holding through ex-div ($0.248), bounce off Thu low. $3.05 (2.4%) above -7% cut $122.07; GTC trail $119.87 live (HWM $133.19). Thesis intact (weakening, market-driven). HOLD.
+- No losers ≤-7%, no winners ≥+15% to tighten. 1/2 BEAR positions — within cap. No thesis break.
+- SPY ~$708.3 (+0.7% vs $703.50) — still ~-6.0% vs 50DMA $753.9, BEAR holds. Week-of-12/7 slot expires unused.
+- No action. No orders placed. Equity $48,630.53.
