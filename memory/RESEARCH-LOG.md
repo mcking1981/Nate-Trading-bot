@@ -6120,3 +6120,52 @@ HOLD. No new entry — VIX >25 triggers LLY skip rule and LLY below support; wee
 - No losers ≤-7%, no winners ≥+15% to tighten. 1/2 BEAR positions — within cap. No thesis break.
 - SPY ~$708.3 (+0.7% vs $703.50) — still ~-6.0% vs 50DMA $753.9, BEAR holds. Week-of-12/7 slot expires unused.
 - No action. No orders placed. Equity $48,630.53.
+
+## 2026-12-12 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -6.4% (SPY Fri close $705.29, +0.25%, massive/Yahoo; canonical 50DMA ~$753.9; WSN now $750.10 → -6.0%; 200DMA EMA ~$732.9 — SPY below both) | VIX: 23.25 (12/11 close, -11.4%; Yahoo)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.86k), max 1 new trade/week, 30% target deployed. BEAR on SPY trigger; VIX back in Chop band (<25). Chop flip needs SPY ≥ ~$738.8 — ~$33.5 away. 24th session. SATURDAY — market closed; weekend prep for Mon 12/14, re-stamp Mon pre-market. Week of 12/14: 0/1 slot.)*
+
+### Account Snapshot
+- Equity: $48,595.38 | Cash: $44,001.09 (90.5%) | Buying power: $188,868.37 | Daytrade count: n/a | 1 position (WMT 37sh, Fri close $124.17, -5.4%, -$262.22), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- Fri 12/11: S&P 7,066.17 (+0.28%), Nasdaq +1.09%, Dow -0.31%, R2K -0.26%, SOX +4.24% — relief bounce after Thu -2.9%. Futures open Sun 18:00 ET.
+- VIX 23.25 (-11.4%). DXY 105.44 (-0.23%). 10Y 4.88% (-5bp), 2Y 4.74%. Fed hiked 25bp to 4.00-4.25% 12/9; ≥2 more hikes expected.
+- Oil: Brent $84.77 (-6%), WTI $77.20 (-5.75%) — lowest since Aug. Drivers: House vote limiting Iran war powers, Israel PM change (Eisenkot), 2027 glut forecasts (MS ~2.8M bpd surplus). Intraday prints conflict — use settlements.
+- Weekend: no surprise found. Iran: Hormuz reopen offer if US complies (unconfirmed); tanker attacks off UAE continue.
+- Week: Tue 12/15 PPI; Wed 12/16 retail sales + IP + VIX expiry; Thu housing starts/claims; Fri 12/18 quad witching. No FOMC (next Jan 26-27).
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (thru 12/9-12/10): XLE +41-43 (but -11.75% off 10/30 peak, pre-Fri), XLV +17-20, XLP +18-20 (shallowest DD -3%); laggards XLC -6.1, XLY -3.6. SPY +4-6.
+- Last 5d (12/3-12/10): Comm Svcs best (-0.1), Tech worst (-6.0). Fri: Tech +1.25 led, Energy -4.81 last. No full-week table.
+- Strongest: Health Care + Staples. Energy trend DAMAGED.
+- XOM: $152.61 — broke $156.64 support; $166.2 trigger void. Reconsider only on close >$156.64 then >$164.9.
+- CVX: $198.47 (-5.5%) — broke $199.96 support; $215 trigger void.
+- LLY: $1,374.86 — below $1,407.5 reclaim and $1,377.8 invalidation close. Support ~$1,347; ATH close $1,443.5.
+- JNJ: $258.16 — holding 200DMA $252.4; resistance 50DMA $267.5.
+- PG: ~$173.15 (mixed 12/10-12/11 data), 52w high $178.24.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Saturday — none. Fri: JOUT miss (-22.6%). No major US reports.
+- Wk recap (date fix: AVGO/ADBE reported Wed 12/9 AMC, LULU Tue 12/8 AMC): AVGO beat (rev $35.44B +97%, AI $22.3B, FY27 AI $125B) +11.2% wk; ADBE in-line, FY27 guide ~4% light, -5.4% wk; LULU comps -13%, weak guide, 8-yr low; SNPS beat; AZO beat but -7%; COST beat (incl $0.73 one-offs) ~flat; RH miss/cut ~-19%.
+- Wk of 12/14: Mon ORCL AMC (±16%); Tue LEN/HEI/NDSN AMC; Wed JBL BMO (±11%), MLKN AMC; Thu ACN/CTAS/GIS/FDS/KMX BMO, MU (±13.6%)/NKE (±9.5%)/KBH AMC; Fri PAYX/CCL/CAG.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: Fri close $124.17 (Alpaca; range ~$124.08-126.54), ex-div $0.248. BofA: WMT/COST "may not be safe havens." 38/44 Buy, median PT $140. Below 20EMA $126.65, near lower BB $123.33; supports 50DMA ~$121.95 / 200DMA ~$119.00. Minor: pre-planned insider sale, 10-Q GAAP EPS $0.62 vs $0.77. Thesis INTACT but weakening (7 of 10 sessions down). Only ~$2.10 (1.7%) above -7% cut ($122.07) — <1 ATR (~$2.70). Trail $119.87.
+
+### Trade Ideas
+1. JNJ — WATCH: Health Care leader holding 200DMA; entry on close >$267.5 (50DMA reclaim), stop ~$248.8 (-7%), target ~$305 (2:1), 18sh ≈ $4.82k (≤10%). regime check: FAIL (below trigger). Re-add to watch.
+2. LLY — WATCH: close >$1,407.5 reclaim with VIX <25, stop ~$1,309 (-7%), target ~$1,604 (2:1), 3sh ≈ $4.22k (8.7%). regime check: FAIL (below reclaim and $1,377.8 invalidation close; support $1,347).
+3. PG — WATCH only (Staples leader, shallow DD); levels unverified — verify Mon before any setup.
+- XOM/CVX DROPPED from triggers — supports broken on -6% oil; re-evaluate only on XOM >$156.64 / CVX >$199.96 reclaim. No tech/semis chase (SOX +4.2% bounce in BEAR). No consumer disc (LULU/RH). No WMT add.
+
+### Risk Factors
+- BEAR intact: SPY -6.4% vs 50DMA, below 200DMA; Fri bounce unconfirmed. VIX 23.25 still elevated.
+- WMT 1.7% above -7% cut — one ATR down day triggers exit; BofA "not a safe haven" note may weigh. Weekly adj: exit if no reclaim ~$126 by Wed 12/16.
+- Oil collapse (-6%) broke energy thesis — Iran de-escalation headline risk both ways (reversal if talks fail).
+- Hawkish Fed (≥2 more hikes), DXY ~105.4. PPI Tue / retail sales Wed; ORCL Mon AMC (±16%) + MU Thu AMC = AI-capex sentiment risk. Quad witching Fri 12/18 — avoid Thu/Fri entries.
+- Data: YTD sector tables pre-Fri; PG levels mixed-date; Alpaca weekend quotes are wide AH bid/ask. DST cron drift unresolved.
+
+### Decision
+HOLD (weekend — no trading). Mon 12/14: re-stamp regime. BEAR slot (≤10%, ~$4.86k) only on confirmed JNJ >$267.5 or LLY >$1,407.5 close with VIX <25, post-09:45 ET live confirm; no Thu/Fri entries (quad witching). XOM/CVX off trigger list. WMT: cut ≤$122.07 without hesitation; exit by Wed 12/16 if no ~$126 reclaim. Patience > activity.
