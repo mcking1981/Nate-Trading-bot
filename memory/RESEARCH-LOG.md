@@ -6169,3 +6169,51 @@ HOLD. No new entry — VIX >25 triggers LLY skip rule and LLY below support; wee
 
 ### Decision
 HOLD (weekend — no trading). Mon 12/14: re-stamp regime. BEAR slot (≤10%, ~$4.86k) only on confirmed JNJ >$267.5 or LLY >$1,407.5 close with VIX <25, post-09:45 ET live confirm; no Thu/Fri entries (quad witching). XOM/CVX off trigger list. WMT: cut ≤$122.07 without hesitation; exit by Wed 12/16 if no ~$126 reclaim. Patience > activity.
+
+## 2026-12-13 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: -6.4% (SPY Fri close $705.29; canonical 50DMA ~$753.9; alt 50DMA $750.09–752.90 → -6.0/-6.3%; 200DMA ~$732.8–735.3 — SPY below both) | VIX: 23.25 (12/11 close; no newer print)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.86k), max 1 new trade/week, 30% target deployed. BEAR on SPY trigger; VIX in Chop band (<25). Chop flip needs SPY ≥ ~$738.8. 25th session. SUNDAY — market closed; data unchanged vs 12/12; re-stamp Mon 12/14 pre-market. Week of 12/14: 0/1 slot.)*
+
+### Account Snapshot
+- Equity: $48,595.38 | Cash: $44,001.09 (90.5%) | Buying power: $188,868.37 | Daytrade count: n/a | 1 position (WMT 37sh, $124.17, -5.4%, -$262.22), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- No new data since Fri 12/11 close; ES futures open Sun 18:00 ET. Last ES 7,082.75 (+0.20%). S&P 7,066.17.
+- VIX 23.25 (range 12/11 22.68–27.95). DXY ~105.3–105.5 (+2.3% 1M). 10Y 4.88%, 2Y 4.74%, 30Y 5.26%.
+- Oil: Brent $84.77 / WTI $77.20 settles (Brent -7.5% wk, lowest since Aug 7) on Iran de-escalation hopes — no deal confirmed. Ignore stale "live" quotes.
+- Weekend surprises: none found. Context: Iran to bar ships visiting Israeli ports from Hormuz from 1/1/27.
+- Week: Tue PPI; Wed retail sales + IP; Thu claims; Fri 12/18 quad witching. Wed 12/23 GDP + PCE.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (thru 12/10): XLE +40.9, XLP +18.0, XLV +17.5, XLB +11.1, XLRE +10.1, XLK +7.5, SPY +4.0; laggards XLC -6.1, XLY -3.6.
+- 5d (12/3–12/10, median stock): Comm Svcs -0.1, RE -1.8, Energy -1.9, Staples -2.2, HC -4.7, Tech -6.0.
+- Strongest: Staples (-3.0% off 11/27 peak), then Health Care (-5.3% off 11/4 peak). Energy -10% off peak, damaged.
+- PG (verified): Fri $173.06; 20EMA $172.37, 50DMA $164.48 (corrects prior ~$173), 200DMA $151.19, 52w high $178.24.
+- KO: $96.08 (12/9), support $93.03, breakout >$100.56.
+- JNJ: agent prices stale (12/9 $266.58, pre -3.5% drop); use logged ~$258.16. 200DMA $250.1 (corrects $252.4); 50DMA $266.5–267.5.
+- LLY: agent price stale (12/8); use logged ~$1,374.86. 50DMA ~$1,320; $1,407.5 = ~20DMA; 52w high $1,475.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Sunday — none. Fri 12/11: nothing notable (JOUT, UROY). COST ~-1.6% Fri post-beat (low-quality source).
+- Mon 12/14: BMO micro-caps only; ORCL AMC (EPS est $1.93, rev $21.75B, implied ±14–17%) — AI-capex sentiment risk.
+- Wk: HEI Tue AMC (±7.4%); LEN moved to Wed 12/16 AMC (6/8 misses); NKE Thu AMC (±8–10%); MU Thu AMC (±14–15%); ACN/KMX/GIS/FDS/CTAS Thu BMO; CCL/DRI Fri. JBL Wed BMO unconfirmed.
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: ~$124.28 (24h session) ≈ Fri close $124.17. No weekend catalyst. Guggenheim Buy, $140 PT. Minor: early-Dec insider sale, Flipkart CEO change. Thesis INTACT but weak (not trading defensively, -1.2% wk). ~$2.10 (1.7%) above -7% cut ($122.07); trail $119.87.
+
+### Trade Ideas
+1. PG — WATCH (Staples leader, shallowest DD): entry close >$178.24 (52w-high breakout), stop ~$165.8 (-7%, above 50DMA $164.48), target ~$203 (2:1), 27sh ≈ $4.81k (≤10%). regime check: FAIL (below trigger).
+2. JNJ — WATCH: close >$267.5 (50DMA reclaim), stop ~$248.8 (-7%, below 200DMA $250.1), target ~$305 (2:1), 18sh ≈ $4.82k (≤10%). regime check: FAIL (below trigger).
+3. LLY — WATCH: close >$1,407.5 with VIX <25, stop ~$1,309 (-7%), target ~$1,604 (2:1), 3sh ≈ $4.22k (8.7%). regime check: FAIL (below reclaim).
+- KO reference only (>$100.56 breakout). XOM/CVX off list. No tech/semis pre-ORCL/MU. No consumer disc. No WMT add. Max 1 entry this week; no Thu/Fri (quad witching).
+
+### Risk Factors
+- BEAR intact: SPY -6.4% vs 50DMA, below 200DMA. VIX 23.25 elevated; >25 = skip rule.
+- WMT 1.7% above -7% cut — <1 ATR; Mon gap risk. Weekly adj: exit by Wed 12/16 if no ~$126 reclaim.
+- ORCL Mon AMC (±16%) + MU Thu AMC — AI-capex scare could re-ignite selloff. PPI Tue / retail sales Wed.
+- Hawkish Fed, DXY ~105.4, 10Y 4.88%. Iran headline risk both ways on oil.
+- Data: all prints ≤12/11; agent JNJ/LLY prices stale; futures direction unknown until Sun 18:00 ET. DST cron drift unresolved.
+
+### Decision
+HOLD (weekend — no trading). Mon 12/14: re-stamp regime with futures/VIX. BEAR slot (≤10%, ~$4.86k) only on confirmed PG >$178.24, JNJ >$267.5, or LLY >$1,407.5 close with VIX <25, post-09:45 ET live confirm; no Thu/Fri entries. WMT: cut ≤$122.07 without hesitation; exit by Wed 12/16 if no ~$126 reclaim. Patience > activity.
