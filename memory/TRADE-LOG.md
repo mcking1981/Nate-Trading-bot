@@ -2170,3 +2170,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Saturday — market closed, no trades. Alpaca API unreachable this run (proxy connection reset ×5); figures from Alpaca pull in today's 12/12 pre-market (weekend, unchanged). Held WMT; Fri final close $124.17 (vs $124.83 pre-close quote; -0.3% Fri vs Thu $124.57). GTC trail unchanged $119.87 off $133.19 HWM; only ~$2.10 (1.7%) above -7% manual cut ($122.07), <1 ATR. Day P&L vs logged 12/11 pre-close snapshot equity $48,619.80 (true Fri move vs last_equity $48,612.03 ≈ -$16.65). Phase P&L uses $50,000 start. Week of 12/7: 0 of 1 BEAR new trades used (final). Mon 12/14: re-stamp regime; BEAR slot (≤10%) only on JNJ close >$267.5 or LLY close >$1,407.5 with VIX <25, post-09:45 ET; XOM/CVX off triggers; no Thu/Fri entries (quad witching). Cut WMT ≤$122.07; exit by Wed 12/16 if no ~$126 reclaim. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 13 — EOD Snapshot (Day 199, Sunday)
+
+**Portfolio:** $48,595.38 | **Cash:** $44,001.09 (90.5%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,404.62 (-2.81%)
+**Regime:** BEAR (SPY $705.29 Fri close, -6.4% vs 50DMA ~$753.9, below 200DMA, VIX 23.25 — per Dec 13 pre-market; 25th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $124.17 | 0.0% | -$262.22 (-5.4%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** Sunday — market closed, no trades. Alpaca pull live this run (equity = last_equity $48,595.38; unchanged vs 12/12 logged). Held WMT at Fri close $124.17; GTC trail unchanged $119.87 off $133.19 HWM; ~$2.10 (1.7%) above -7% manual cut ($122.07). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used. Mon 12/14: re-stamp regime; BEAR slot (≤10%) only on JNJ close >$267.5 or LLY close >$1,407.5 with VIX <25, post-09:45 ET; ORCL AMC Mon (AI-capex risk); no Thu/Fri entries (quad witching). Cut WMT ≤$122.07; exit by Wed 12/16 if no ~$126 reclaim. Fix DST cron drift. Patience > activity.
+
+---
