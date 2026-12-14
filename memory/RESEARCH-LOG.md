@@ -6268,3 +6268,6 @@ HOLD. BEAR slot (≤10%, ~$4.86k) only on confirmed PG >$178.24, JNJ >$267.5, or
 
 ### Market-Open Check — 08:47 ET
 NO CONFIRMED SETUP — fired pre-bell (DST cron drift); Alpaca quotes stale IEX 12/11 21:00Z, last close used. PG $173.06 vs trigger $178.24 (below, -2.9%); JNJ $258.48 vs $267.5 (below, -3.4%); LLY $1,374.86 vs $1,407.5 (below, -2.3%). All carry to watchlist; triggers need close + post-09:45 ET confirm anyway. BEAR 0/1 slot used. WMT $124.41 (+0.2%), $2.34 above -7% cut $122.07; GTC trail $119.87 intact. Equity $48,604.26. HOLD.
+
+### Midday Scan — 11:09 ET
+NO ACTION. WMT $122.50 (-1.3% day, -6.67% unrealized, -$324.01) — new swing low, only $0.43 (0.35%) above -7% manual cut $122.07. Relative weakness: SPY ~$708.3 (+0.4% vs Fri $705.29) while WMT falls. No company news found (Tavily HTTP 432 — quota/plan error; WebSearch fallback: nothing dated today). Thesis weakening, not broken — no cut pre -7%. GTC 10% trail unchanged $119.87 (HWM $133.19); can't add hard stop at $122.07 (within 3% of price, shares held by trail). Daily-summary run: cut WMT if ≤$122.07; exit Wed 12/16 if no ~$126 reclaim per weekly adj. No tightening (no winners). 1 position ≤ BEAR cap 2. BEAR 0/1 slot. Fix Tavily 432 + DST cron drift.
