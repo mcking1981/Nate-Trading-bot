@@ -6265,3 +6265,6 @@ HOLD (weekend — no trading). Mon 12/14: re-stamp regime with futures/VIX. BEAR
 
 ### Decision
 HOLD. BEAR slot (≤10%, ~$4.86k) only on confirmed PG >$178.24, JNJ >$267.5, or LLY >$1,407.5 close with VIX <25, post-09:45 ET live confirm — none near trigger today; no Thu/Fri entries. WMT: cut ≤$122.07 without hesitation; exit by Wed 12/16 if no ~$126 reclaim. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+NO CONFIRMED SETUP — fired pre-bell (DST cron drift); Alpaca quotes stale IEX 12/11 21:00Z, last close used. PG $173.06 vs trigger $178.24 (below, -2.9%); JNJ $258.48 vs $267.5 (below, -3.4%); LLY $1,374.86 vs $1,407.5 (below, -2.3%). All carry to watchlist; triggers need close + post-09:45 ET confirm anyway. BEAR 0/1 slot used. WMT $124.41 (+0.2%), $2.34 above -7% cut $122.07; GTC trail $119.87 intact. Equity $48,604.26. HOLD.
