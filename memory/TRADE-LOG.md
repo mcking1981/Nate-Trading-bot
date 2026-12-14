@@ -2181,3 +2181,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Sunday — market closed, no trades. Alpaca pull live this run (equity = last_equity $48,595.38; unchanged vs 12/12 logged). Held WMT at Fri close $124.17; GTC trail unchanged $119.87 off $133.19 HWM; ~$2.10 (1.7%) above -7% manual cut ($122.07). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used. Mon 12/14: re-stamp regime; BEAR slot (≤10%) only on JNJ close >$267.5 or LLY close >$1,407.5 with VIX <25, post-09:45 ET; ORCL AMC Mon (AI-capex risk); no Thu/Fri entries (quad witching). Cut WMT ≤$122.07; exit by Wed 12/16 if no ~$126 reclaim. Fix DST cron drift. Patience > activity.
 
 ---
+
+### Dec 14 — EOD Snapshot (Day 200, Monday)
+
+**Portfolio:** $48,524.34 | **Cash:** $44,001.09 (90.7%) | **Day P&L:** -$71.04 (-0.15%) | **Phase P&L:** -$1,475.66 (-2.95%)
+**Regime:** BEAR (SPY -6.4% vs 50DMA ~$753.9, below 200DMA, VIX 23.25 — per Dec 14 pre-market; 26th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| WMT | 37 | $131.26 | $122.25 | -1.5% | -$333.26 (-6.9%) | $119.87 (10% GTC trail, HWM $133.19) |
+**Notes:** No trades. WMT -1.5% to new swing low $122.25 on relative weakness (SPY ~+0.4% midday), no company news — only $0.18 (0.15%) above -7% manual cut ($122.07); not triggered at snapshot. GTC trail unchanged $119.87 off $133.19 HWM. PG/JNJ/LLY all below triggers — no entry. Snapshot ~15:06 ET (pre-close quote; WMT may close through cut). Day P&L vs logged 12/13 equity $48,595.38 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used. Tomorrow: cut WMT at open/first check if ≤$122.07 (likely); exit by Wed 12/16 regardless if no ~$126 reclaim. ORCL AMC tonight, PPI Tue 08:30. BEAR slot only on PG >$178.24 / JNJ >$267.5 / LLY >$1,407.5 close, VIX <25; no Thu/Fri entries. Fix Tavily 432 + DST cron drift. Patience > activity.
+
+---
