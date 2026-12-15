@@ -6271,3 +6271,50 @@ NO CONFIRMED SETUP — fired pre-bell (DST cron drift); Alpaca quotes stale IEX 
 
 ### Midday Scan — 11:09 ET
 NO ACTION. WMT $122.50 (-1.3% day, -6.67% unrealized, -$324.01) — new swing low, only $0.43 (0.35%) above -7% manual cut $122.07. Relative weakness: SPY ~$708.3 (+0.4% vs Fri $705.29) while WMT falls. No company news found (Tavily HTTP 432 — quota/plan error; WebSearch fallback: nothing dated today). Thesis weakening, not broken — no cut pre -7%. GTC 10% trail unchanged $119.87 (HWM $133.19); can't add hard stop at $122.07 (within 3% of price, shares held by trail). Daily-summary run: cut WMT if ≤$122.07; exit Wed 12/16 if no ~$126 reclaim per weekly adj. No tightening (no winners). 1 position ≤ BEAR cap 2. BEAR 0/1 slot. Fix Tavily 432 + DST cron drift.
+
+## 2026-12-15 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-7.1% (Alpaca 12/14 close-quote mid ~$700.4, wide IEX spread; canonical 50DMA ~$753.9; below 200DMA ~$733.3) | VIX: 23.25 (12/11 close, last confirmed; 12/10 ~26.2; no 12/14 print)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.85k), max 1 new trade/week, 30% target deployed. BEAR on SPY trigger. Chop flip needs SPY ≥ ~$738.8. 27th session. Week of 12/14: 0/1 slot.)*
+
+### Account Snapshot
+- Equity: $48,549.13 | Cash: $44,001.09 (90.6%) | Buying power: $188,738.87 | Daytrade count: n/a | 1 position (WMT 37sh, $122.92, -6.35%, -$308.47; Mon close $122.60), 1 open order (WMT 10% GTC trail, stop $119.87, HWM $133.19)
+
+### Macro (Sub-agent 1 synthesis)
+- ALL STALE (search index has no 12/14–12/15 prints; Tavily HTTP 432 → WebSearch fallback).
+- Fri 12/11: SPX 7,066.17 (+0.3%), -3.2% wk, ~-9.6% off 10/6 high. Dow 48,993.88, Nasdaq 23,587.96.
+- Oil (12/11 settle): Brent $84.77, WTI $77.20 — Iran de-escalation drivers. No overnight Iran/Hormuz news found.
+- DXY 105.49, 10Y 4.881% (12/11). Fed hiked 12/9 to 4.00–4.25%; ~80% odds Jan hike.
+- Futures: not found. Today: PPI 08:30 (unconfirmed; Oct PPI +6.5% y/y). Wed retail sales; Fri 12/18 quad witching.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/11): XLE +28.9, XLV +15.4, XLP +14.9, XLK +8.2, XLB +8.1, XLRE +7.9; laggards XLC -5.1, XLU -3.2, XLY -2.6.
+- 5d (12/7–12/11): XLC +2.2 (only up), XLRE -0.7, XLV -1.7, XLP -2.6; worst XLK -6.6, XLE -6.4, XLU -6.4.
+- Strongest: Health Care, then Staples. XLC = YTD laggard bounce, avoid.
+- ABBV $290.78 (12/11): +31% YTD, 4% below 52w high $302.98.
+- LLY $1,374.17; JNJ $258.48; PG ~$173.73 (12/10, unconfirmed). Alpaca 12/14 close mids: PG ~$174.1, JNJ ~$261.3, LLY ~$1,371 (wide spreads).
+- WELL $251.90, 52w high $258.23 (REIT ref).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- ORCL (Mon AMC) BEAT: rev ~$22.1B (+38%, est $21.33B), adj EPS $2.04 (est $1.89), OCI $10B (+146%). RPO $638B (first q/q drop from $664B, chip-rule contract voids). FCF ~-$24.4B, capex ~$31B; CFO margin-pressure warning. AH: +6% peak, faded to ~+0.6–1.3% (unconfirmed). Guide not found. Not an AI-capex shock.
+- PLAY (Mon AMC): weak — SSS -2.9%, EBITDA $46.1M vs $58.9M. Reaction n/a.
+- Tue BMO: names unconfirmed. Tue AMC: HEI (confirmed). Wk: NDSN, LEN, MU, NKE AMC (days unconfirmed).
+
+### Holdings News (Sub-agent 4 synthesis)
+- WMT: no news/analyst action 12/14–12/15; Mon new low = staples drift, no catalyst. Thesis not broken but not working (3 wks). $122.92 is $0.85 (0.7%) above -7% cut ($122.07); trail $119.87. No pre-mkt print.
+
+### Trade Ideas
+1. PG — WATCH (Staples leader): close >$178.24 (52w-high breakout), stop ~$165.8 (-7%, above 50DMA $164.48), target ~$203 (2:1), 27sh ≈ $4.81k (≤10%). regime check: FAIL (below trigger).
+2. JNJ — WATCH (HC): close >$267.5 (50DMA reclaim), stop ~$248.8 (-7%), target ~$305 (2:1), 18sh ≈ $4.82k (≤10%). regime check: FAIL (below trigger).
+3. LLY — WATCH: close >$1,407.5 with VIX <25, stop ~$1,309 (-7%), target ~$1,604 (2:1), 3sh ≈ $4.22k (8.7%). regime check: FAIL (below reclaim).
+4. ABBV — WATCH (HC leader, new): close >$303 (52w-high breakout), stop ~$281.8 (-7%), target ~$345.4 (2:1), 16sh ≈ $4.85k (≤10%). regime check: FAIL (below trigger).
+- WELL >$258.3 reference only. No tech/semis pre-MU. No energy, no consumer disc, no WMT add. Max 1 entry this week; no Thu/Fri (quad witching) → effectively Tue/Wed only.
+
+### Risk Factors
+- BEAR intact: SPY ~-7% vs 50DMA, below 200DMA. VIX ~23–26 (stale); >25 = skip rule.
+- WMT 0.7% above -7% cut — likely triggers today; Wed 12/16 exit deadline if no ~$126 reclaim.
+- PPI 08:30 (Oct +6.5% y/y) — hot print + hawkish Fed (Jan hike ~80%) = more downside. MU Thu AMC.
+- Data: all macro/sector prints ≤12/11; Alpaca quotes are wide 12/14 close IEX. Tavily 432 unresolved; DST cron drift unresolved.
+
+### Decision
+HOLD. No triggers near (PG -2.5%, JNJ -2.3%, LLY -2.6%, ABBV -4% from triggers). BEAR slot (≤10%, ~$4.85k) only on confirmed close + post-09:45 ET live confirm, VIX <25; no Thu/Fri entries. WMT: cut ≤$122.07 without hesitation; else exit Wed 12/16 if no ~$126 reclaim. Patience > activity.
