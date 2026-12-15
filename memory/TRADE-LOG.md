@@ -2209,3 +2209,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 | Thesis Note | Staples-defensive thesis never worked (3 wks, rotation drift, no catalyst). Rule is mechanical — no discretion at -7%. Account now flat, 100% cash ($48,502.88). Staples: 1 failed trade (sector exit needs 2). BEAR 0/1 weekly slot still unused. |
 
 ---
+
+### Dec 15 — EOD Snapshot (Day 201, Tuesday)
+
+**Portfolio:** $48,502.88 | **Cash:** $48,502.88 (100.0%) | **Day P&L:** -$21.46 (-0.04%) | **Phase P&L:** -$1,497.12 (-2.99%)
+**Regime:** BEAR (SPY ~-7.1% vs 50DMA ~$753.9, below 200DMA ~$733.3, VIX 23.25 — per Dec 15 pre-market; 27th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** Trade #13: WMT cut at -7% rule at midday — sold 37 @ $121.67, realized -$354.72 (-7.30%); trail GTC canceled. Account flat, 100% cash, no open orders. Staples: 1 failed trade (sector exit needs 2). PG/JNJ/LLY/ABBV all below triggers at open — no entry. Snapshot ~15:06 ET. Day P&L vs logged 12/14 equity $48,524.34 (Alpaca last_equity $48,537.29). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used (exits don't count). Tomorrow (Wed): retail sales 08:30; BEAR slot (≤10%) only on PG >$178.24 / JNJ >$267.5 / LLY >$1,407.5 / ABBV >$303 close + post-09:45 ET confirm, VIX <25; Wed is last entry day (no Thu/Fri — quad witching). 100% cash is far below 75-85% target but BEAR regime + no setup → patience. Fix Tavily 432 + DST cron drift. Patience > activity.
+
+---
