@@ -2192,3 +2192,20 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. WMT -1.5% to new swing low $122.25 on relative weakness (SPY ~+0.4% midday), no company news — only $0.18 (0.15%) above -7% manual cut ($122.07); not triggered at snapshot. GTC trail unchanged $119.87 off $133.19 HWM. PG/JNJ/LLY all below triggers — no entry. Snapshot ~15:06 ET (pre-close quote; WMT may close through cut). Day P&L vs logged 12/13 equity $48,595.38 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used. Tomorrow: cut WMT at open/first check if ≤$122.07 (likely); exit by Wed 12/16 regardless if no ~$126 reclaim. ORCL AMC tonight, PPI Tue 08:30. BEAR slot only on PG >$178.24 / JNJ >$267.5 / LLY >$1,407.5 close, VIX <25; no Thu/Fri entries. Fix Tavily 432 + DST cron drift. Patience > activity.
 
 ---
+
+### Dec 15 — Trade #13 (Manual -7% Cut)
+
+| Field | Value |
+|---|---|
+| Date | 2026-12-15 |
+| Ticker | WMT |
+| Side | SELL (close position) |
+| Shares | 37 |
+| Entry Price | $131.26 (avg $131.257) |
+| Trigger | Unrealized -7.29% at midday live pull (current $121.69, below -7% manual cut $122.07 per Strategy Hard Rule) — 4th straight new swing low, no company news |
+| Action | Canceled 10% trailing GTC stop (order 511e770a, stop $119.87, HWM $133.19) at 16:09 UTC; submitted market sell-to-close 37 sh (order 22a3ee87) |
+| Fill Status | **FILLED** — order 22a3ee87 filled 2026-12-15 16:09:21 UTC, 37/37 sh @ $121.67 avg |
+| Realized P&L | **-$354.72 (-7.30%)** — (121.67 - 131.257) × 37 sh. Cut at -7% per rule. |
+| Thesis Note | Staples-defensive thesis never worked (3 wks, rotation drift, no catalyst). Rule is mechanical — no discretion at -7%. Account now flat, 100% cash ($48,502.88). Staples: 1 failed trade (sector exit needs 2). BEAR 0/1 weekly slot still unused. |
+
+---
