@@ -6318,3 +6318,6 @@ NO ACTION. WMT $122.50 (-1.3% day, -6.67% unrealized, -$324.01) — new swing lo
 
 ### Decision
 HOLD. No triggers near (PG -2.5%, JNJ -2.3%, LLY -2.6%, ABBV -4% from triggers). BEAR slot (≤10%, ~$4.85k) only on confirmed close + post-09:45 ET live confirm, VIX <25; no Thu/Fri entries. WMT: cut ≤$122.07 without hesitation; else exit Wed 12/16 if no ~$126 reclaim. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+NO CONFIRMED SETUP — fired pre-bell (DST cron drift); Alpaca quotes stale IEX 12/14 21:00Z (wide spreads), mids used. PG ~$174.1 vs trigger $178.24 (below, -2.3%); JNJ ~$261.3 vs $267.5 (below, -2.3%); LLY ~$1,371.3 vs $1,407.5 (below, -2.6%); ABBV ~$291.1 vs $303 (below, -3.9%). All carry to watchlist; triggers need close + post-09:45 ET confirm anyway. BEAR 0/1 slot used. WMT $122.62 (pre-mkt mark), $0.55 (0.45%) above -7% cut $122.07 — not triggered pre-bell; midday cuts if ≤$122.07. GTC trail $119.87 intact. SPY ~$701.8 pre-mkt (BEAR holds). Equity $48,538.03. HOLD.
