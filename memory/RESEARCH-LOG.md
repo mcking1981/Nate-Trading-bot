@@ -6380,3 +6380,6 @@ HOLD. 100% cash. VIX >25 skip rule + all watchlist names 3.5–8% below triggers
 - NO CONFIRMED SETUP — LLY bid $1,295.8 vs trigger $1,407.5: below (~-8%), hold watch.
 - NO CONFIRMED SETUP — ABBV ~$282.6 mid vs trigger $303: below (~-6.7%), hold watch.
 - No trade. Week of 12/14: 0/1 BEAR slot; Wed last entry day (close-confirm + VIX <25 required — unlikely). Patience > activity.
+
+### Midday Scan — 11:09 ET
+NO ACTION. 0 positions, 0 open orders, 100% cash — equity $48,502.77. No losers to cut, no winners to tighten, no thesis to check; 0/2 BEAR cap. SPY ~$688.9 (~-8.6% vs 50DMA $753.9) — BEAR holds. Watchlist (IEX mids): PG ~$172.3 (trigger $178.24), JNJ ~$254.7 ($267.5), LLY ~$1,332 ($1,407.5), ABBV ~$283.6 ($303) — all well below triggers; close-confirm + VIX <25 needed for Wed slot (unlikely). Patience > activity.
