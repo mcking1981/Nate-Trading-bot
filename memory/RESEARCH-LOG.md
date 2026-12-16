@@ -6324,3 +6324,51 @@ NO CONFIRMED SETUP — fired pre-bell (DST cron drift); Alpaca quotes stale IEX 
 
 ### Midday Scan — 11:09 ET
 CUT WMT: -7.29% live ($121.69 < $122.07 cut). Canceled 10% trail, sold 37 @ $121.67, realized -$354.72 (-7.30%). Account flat, cash $48,502.88. No tighten candidates, no regime-cap breach (0/2 BEAR), no other theses open. BEAR 0/1 weekly slot unused; watchlist (PG/JNJ/LLY/ABBV) needs close + next-session post-09:45 ET confirm — midday doesn't open trades. Patience > activity.
+
+## 2026-12-16 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-8.7% (SPY ~$688 est. from SPX 6,893.46 12/15 close; Alpaca IEX 12/15 close mid ~$694, wide spread; canonical 50DMA ~$753.9; below 200DMA ~$733.3) | VIX: 25.42 (12/15 3:59pm, >25; 12/14 close 24.61)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.85k), max 1 new trade/week, 30% target deployed. BEAR on BOTH triggers (SPY + VIX >25). 28th session. Week of 12/14: 0/1 slot.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders
+
+### Macro (Sub-agent 1 synthesis)
+- 12/15: SPX 6,893.46 (-1.30%), lowest close since 4/13; Dow -1.62% (now negative YTD); Nasdaq -0.87%. Energy worst sector.
+- PPI (Nov, 12/15): headline -0.1% m/m (in line), +5.7% y/y (vs 6.0%); CORE HOT +0.4% vs +0.2%. Jan hike odds 82.7%.
+- Oil: WTI settled $76.08 12/15 (lowest since 8/5); 12/16 early Brent ~$83.58, WTI ~$76.4 (+0.5%, API draw).
+- Futures 12/16: ES ~+0.8%, NQ ~+1.1% (ORCL/NVDA lead) — mixed earlier reports, leaning up.
+- DXY ~106 (21-mo high, 12/15); 10Y 4.843% flat (4.875% post-PPI high).
+- Today: retail sales 08:30 (cons 0.0%, prior 0.2%), flash PMIs, IP, EIA crude. 12/17: MU AMC, BoE/ECB. Fri 12/18 quad witching.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (stale ~12/9): XLE ~+40, XLV +23.5, XLP +21.2, XLK +18.7; XLC last -5.7.
+- 12/14: Utilities led (+0.8%); HC -0.6% (BMY -9.9%); Energy -0.9%. 12/15: Energy worst (oil 4-mo low). No full-week data.
+- RS ranking (StockCharts 12/7): Health Care #1, Staples #2, Tech 11/11.
+- Watchlist (Alpaca 12/15 IEX close mids, wide spreads): PG ~$172.0, JNJ ~$253.0, LLY bid ~$1,295.8, ABBV ~$282.6 — all slid further from triggers. BofA cut ABBV PT (unconfirmed date).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- 12/15 AMC: WOR beat (adj EPS $0.90 vs $0.71, sales +16%) AH +11–12%; NDSN beat ($3.52, FY27 guide above cons) AH +1.2%; HEI record qtr (EPS $1.77, sales +21%) AH -3.5% sell-the-news.
+- ORCL closed 12/15 ~$108.32 (+9.9%, vol +169%) on beat + raised guide.
+- Wed BMO (results unconfirmed at write): JBL (EPS est ~$3.64–4.05, UBS sees beat/raise), TTC (~$0.97), ABM (~$1.24).
+- Wed AMC: LEN (guide $1.30–1.65, missed last qtr), MLKN. Thu AMC: MU (~$38.3 EPS, $62B rev; guide matters), NKE.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+1. PG — WATCH (Staples): close >$178.24 (52w-high breakout), stop ~$165.8 (-7%), target ~$203 (2:1), 27sh ≈ $4.81k (≤10%). regime check: FAIL (~-3.5% below trigger; VIX >25).
+2. JNJ — WATCH (HC): close >$267.5 (50DMA reclaim), stop ~$248.8 (-7%), target ~$305 (2:1), 18sh ≈ $4.82k. regime check: FAIL (~-5.4% below; VIX >25).
+3. LLY — WATCH: close >$1,407.5 with VIX <25, stop ~$1,309, target ~$1,604 (2:1), 3sh ≈ $4.22k. regime check: FAIL (~-8% below; VIX >25).
+4. ABBV — WATCH: close >$303, stop ~$281.8, target ~$345.4 (2:1), 16sh ≈ $4.85k. regime check: FAIL (~-6.7% below; VIX >25).
+- WOR (+12% AH) — small-cap industrial gap, not a BEAR slot candidate; reference only. No tech/semis pre-MU. No energy (oil 4-mo low). No consumer disc. Today is last entry day this week (no Thu/Fri — quad witching).
+
+### Risk Factors
+- BEAR deepening: SPX lowest since April, Dow negative YTD, SPY ~-8.7% vs 50DMA. VIX ~25.4 → >25 skip rule active.
+- Hawkish: core PPI hot, Jan hike ~83%, DXY 21-mo high, 10Y ~4.85%.
+- Retail sales 08:30 today; MU Thu AMC (AI-capex sentiment); quad witching Fri.
+- Futures bounce (+0.8%) may be a dead-cat — don't chase.
+- Data: Alpaca IEX quotes wide; VIX 12/15 official close unconfirmed. Tavily 432 unresolved (WebSearch fallback); DST cron drift unresolved.
+
+### Decision
+HOLD. 100% cash. VIX >25 skip rule + all watchlist names 3.5–8% below triggers → no BEAR slot today; week of 12/14 closes 0/1 (no Thu/Fri entries). Re-stamp regime Mon 12/21. Patience > activity.
