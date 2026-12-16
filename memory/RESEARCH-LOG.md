@@ -6372,3 +6372,11 @@ CUT WMT: -7.29% live ($121.69 < $122.07 cut). Canceled 10% trail, sold 37 @ $121
 
 ### Decision
 HOLD. 100% cash. VIX >25 skip rule + all watchlist names 3.5–8% below triggers → no BEAR slot today; week of 12/14 closes 0/1 (no Thu/Fri entries). Re-stamp regime Mon 12/21. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- Ran PRE-BELL (DST cron drift; market not open) — Alpaca quotes stale 12/15 21:00Z IEX, wide spreads. Equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime BEAR (VIX >25 skip rule active).
+- NO CONFIRMED SETUP — PG ~$172.0 mid vs trigger $178.24: below (~-3.5%), hold watch.
+- NO CONFIRMED SETUP — JNJ ~$253.0 mid vs trigger $267.5: below (~-5.4%), hold watch.
+- NO CONFIRMED SETUP — LLY bid $1,295.8 vs trigger $1,407.5: below (~-8%), hold watch.
+- NO CONFIRMED SETUP — ABBV ~$282.6 mid vs trigger $303: below (~-6.7%), hold watch.
+- No trade. Week of 12/14: 0/1 BEAR slot; Wed last entry day (close-confirm + VIX <25 required — unlikely). Patience > activity.
