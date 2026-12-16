@@ -2220,3 +2220,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Trade #13: WMT cut at -7% rule at midday — sold 37 @ $121.67, realized -$354.72 (-7.30%); trail GTC canceled. Account flat, 100% cash, no open orders. Staples: 1 failed trade (sector exit needs 2). PG/JNJ/LLY/ABBV all below triggers at open — no entry. Snapshot ~15:06 ET. Day P&L vs logged 12/14 equity $48,524.34 (Alpaca last_equity $48,537.29). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used (exits don't count). Tomorrow (Wed): retail sales 08:30; BEAR slot (≤10%) only on PG >$178.24 / JNJ >$267.5 / LLY >$1,407.5 / ABBV >$303 close + post-09:45 ET confirm, VIX <25; Wed is last entry day (no Thu/Fri — quad witching). 100% cash is far below 75-85% target but BEAR regime + no setup → patience. Fix Tavily 432 + DST cron drift. Patience > activity.
 
 ---
+
+### Dec 16 — EOD Snapshot (Day 202, Wednesday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** -$0.11 (-0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** BEAR (SPY ~-8.6% vs 50DMA ~$753.9, below 200DMA ~$733.3, VIX 25.42 >25 — BOTH triggers, per Dec 16 pre-market; 28th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. VIX >25 skip rule active; PG ~$172.3 / JNJ ~$254.7 / LLY ~$1,332 / ABBV ~$283.6 (midday IEX) all 3.5–8% below triggers — no BEAR slot. Day P&L vs logged 12/15 equity $48,502.88 (Alpaca last_equity $48,502.77; -$0.11 is fee/rounding drift). Phase P&L uses $50,000 start. Week of 12/14: 0 of 1 BEAR new trades used (final — no Thu/Fri entries, quad witching 12/18). Thu/Fri: monitor only; MU AMC Thu. Mon 12/21: re-stamp regime; new BEAR slot (≤10%) only on PG >$178.24 / JNJ >$267.5 / LLY >$1,407.5 / ABBV >$303 close with VIX <25. Fix Tavily 432 + DST cron drift. Patience > activity.
+
+---
