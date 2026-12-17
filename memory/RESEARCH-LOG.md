@@ -6383,3 +6383,50 @@ HOLD. 100% cash. VIX >25 skip rule + all watchlist names 3.5–8% below triggers
 
 ### Midday Scan — 11:09 ET
 NO ACTION. 0 positions, 0 open orders, 100% cash — equity $48,502.77. No losers to cut, no winners to tighten, no thesis to check; 0/2 BEAR cap. SPY ~$688.9 (~-8.6% vs 50DMA $753.9) — BEAR holds. Watchlist (IEX mids): PG ~$172.3 (trigger $178.24), JNJ ~$254.7 ($267.5), LLY ~$1,332 ($1,407.5), ABBV ~$283.6 ($303) — all well below triggers; close-confirm + VIX <25 needed for Wed slot (unlikely). Patience > activity.
+
+## 2026-12-17 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-7.7% (SPY ~$696 est. from SPX 6,974.08 12/16 close; Alpaca IEX 12/16 close mid ~$692, wide spread; canonical 50DMA ~$753.9; below 200DMA ~$733.3) | VIX: ~23.77 (12/16 close per aggregators, -6.4%; unconfirmed vs Cboe/FRED)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.85k), max 1 new trade/week, 30% target deployed. BEAR on SPY trigger; VIX back <25 → skip rule off. 29th session. Week of 12/14: 0/1 slot — no Thu/Fri entries (quad witching 12/18) → week closes 0/1.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders
+
+### Macro (Sub-agent 1 synthesis)
+- 12/16: SPX 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Dow 47,916.42 (+0.43%) — chip-led rebound (AMD +9.3%, MU +7.9%).
+- Futures 12/17: SPX CFD ~7,029 (+~1%), NDX +1.5% — tilt UP (proxy, no ES quote).
+- Oil: WTI ~$79.3 (+1.2%) after +3.9% 12/16 to ~$78.4 — bounce off 4-mo low. Brent unconfirmed.
+- DXY ~105.9 (12/14, near 21-mo high); EUR/USD +0.3% → USD slightly softer. 10Y ~4.85% (12/14), yields up 12/16.
+- Retail sales Nov (12/16): headline 0.0% in line; control +0.7% vs +0.4% — solid.
+- Today: jobless claims + Philly Fed 08:30, BoE + ECB decisions. BoJ Fri. Fed at 4.00–4.25% (hiked 12/9).
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (stale): XLE ~+40% (12/9), XLV ~+23% (11/13), S&P ~+5.6%; XLK -22% in 2 mo to 12/10.
+- Week to 12/11: only Comm Svcs up; XLV -1.7%, XLP -2.6% most resilient; XLK -6.6%. 12/16: semis led rebound.
+- RS rank (StockCharts 11/30): XLV, XLP, XLE.
+- Watchlist (Alpaca IEX 12/16 close, wide spreads): JNJ mid ~$253.3, LLY mid ~$1,335, ABBV mid ~$282.7, PG bid $165.32 (no ask) — all well below triggers. PG 52w-high close $177.08 (12/8).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- 12/16 BMO: JBL big beat (EPS $4.96 vs $4.05, rev $12.55B +51%, FY27 raised) → +15–22%.
+- 12/16 AMC: LEN big miss (EPS $0.79 vs ~$1.43, rev -18%, orders -20%, GM 12.2%) → AH ~-9%; homebuilders negative.
+- 12/17 BMO (results unconfirmed at write): ACN (~$3.94 EPS), FDS (~$5.01), CTAS (~$1.37).
+- 12/17 AMC: MU (~$38.3 EPS, ~$61.8B rev, 14 straight beats), NKE (~$0.38, ~8.4% implied move).
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+1. PG — WATCH (Staples): close >$178.24, stop ~$165.8 (-7%), target ~$203 (2:1), 27sh ≈ $4.81k (≤10%). regime check: FAIL (below trigger; Thu/Fri no-entry).
+2. JNJ — WATCH (HC): close >$267.5, stop ~$248.8 (-7%), target ~$305 (2:1), 18sh ≈ $4.82k. regime check: FAIL (~-5.4% below).
+3. LLY — WATCH: close >$1,407.5, stop ~$1,309, target ~$1,604 (2:1), 3sh ≈ $4.22k. regime check: FAIL (~-5% below).
+4. ABBV — WATCH: close >$303, stop ~$281.8, target ~$345.4 (2:1), 16sh ≈ $4.85k. regime check: FAIL (~-6.7% below).
+- JBL (+15–22% gap on beat/raise) — reference only; tech/EMS, no chase in BEAR. No homebuilders (LEN miss). No semis pre-MU print.
+
+### Risk Factors
+- BEAR intact: SPY ~-7.7% vs 50DMA, below 200DMA. 1-day chip bounce ≠ trend change.
+- MU AMC tonight = AI-capex sentiment swing; NKE AMC. Quad witching Fri 12/18 — volatile pin risk.
+- Hawkish backdrop: Fed hiked 12/9, DXY near 21-mo high, 10Y ~4.85%. BoE/ECB today, BoJ Fri.
+- Data: VIX 12/16 close from aggregators only; Alpaca IEX quotes wide (PG ask 0). Tavily 432 unresolved (WebSearch fallback); DST cron drift unresolved.
+
+### Decision
+HOLD. 100% cash. No Thu/Fri entries (quad witching) + all watchlist names ~5%+ below triggers → week of 12/14 closes 0/1. Mon 12/21: re-stamp regime; BEAR slot on confirmed trigger close + VIX <25. Patience > activity.
