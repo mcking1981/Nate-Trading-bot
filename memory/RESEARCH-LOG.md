@@ -6430,3 +6430,6 @@ NO ACTION. 0 positions, 0 open orders, 100% cash — equity $48,502.77. No loser
 
 ### Decision
 HOLD. 100% cash. No Thu/Fri entries (quad witching) + all watchlist names ~5%+ below triggers → week of 12/14 closes 0/1. Mon 12/21: re-stamp regime; BEAR slot on confirmed trigger close + VIX <25. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- NO CONFIRMED SETUP — PG ~$165.32 (bid only) vs trigger $178.24, below (-7.2%) | JNJ mid ~$253.3 vs $267.5, below (-5.3%) | LLY mid ~$1,335 vs $1,407.5, below (-5.2%) | ABBV mid ~$282.7 vs $303, below (-6.7%). All carried forward. Also blocked: Thu no-entry (quad witching 12/18), BEAR 0/1 slot reserved. Note: fired 08:47 ET pre-bell (DST cron drift) — Alpaca IEX quotes are 12/16 close, not live. Account: $48,502.77, 100% cash, 0 positions, 0 orders. HOLD.
