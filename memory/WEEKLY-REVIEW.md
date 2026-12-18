@@ -1064,3 +1064,59 @@ No rule changes this week — performance within thresholds. CHECK A: not trigge
 - Fix market-open cron to fire ≥09:45 ET; verify S&P weekly figure from official closes before stamping
 
 ### Overall Grade: C+
+
+---
+
+## Week ending 2026-12-18
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $48,595.38 (Fri 12/11 final close = Alpaca last_equity, per 12/12-12/13 logs) |
+| Ending portfolio | $48,502.77 (Fri 12/18, Alpaca equity; 100% cash) |
+| Week return | -$92.61 (-0.19%) |
+| S&P 500 week | ~+3.23% (SPX 7,066.17 Fri 12/11 close -> ~7,294.20 Fri 12/18 (Yahoo/TradingEconomics, +1.4% day; prior close 7,196.60); official close unconfirmed) |
+| Bot vs S&P | ~-3.4% |
+| Dominant regime | BEAR (5/5 stamps Mon-Fri; SPY -4.8% to -8.7% vs 50DMA ~$753.9, below 200DMA; VIX 20.4-25.4, both triggers Wed) |
+| Trades | 1 closed (W:0 / L:1 / open:0); 0 new entries |
+| Win rate | 0% (0/1) |
+| Best trade | WMT -7.30% (only trade) |
+| Worst trade | WMT -7.30% |
+| Profit factor | 0.00 (no gross profit; gross loss $354.72) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|
+| WMT | $131.26 (37sh, 11/24) | $121.67 (12/15) | -$354.72 (-7.30%) | Manual -7% cut at midday; GTC trail canceled; staples-defensive thesis failed over 3 wks |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| — | — | — | — | Flat, 100% cash, 0 open orders |
+
+### What Worked
+- -7% cut executed mechanically on WMT (fill $121.67 vs $122.07 line) — no hope-holding, no stop moved down
+- Max drawdown ~-0.19% ($48,595.38 -> $48,502.77) through SPX low ~6,893 Tue (VIX 25.4)
+- Skip rules honored: VIX >25 Wed, no Thu/Fri entries into quad witching — no chasing the +3.2% Thu squeeze
+- Regime stamped every session; BEAR caps respected
+
+### What Didn't Work
+- Underperformed S&P by ~-3.4% — 100% cash through a V-shaped rally (SPX ~6,893 Tue -> ~7,294 Fri, +5.8%)
+- WMT realized -7.3%: staples were the wrong defensive — lagged in both selloff and rebound; Wed exit plan from 12/4 never acted on before the cut
+- 0/1 BEAR entry slot used — 3rd straight week; all triggers (PG/JNJ/LLY/ABBV) were defensives that lagged the rebound
+- Tavily 432 errors + DST cron drift still unfixed (7th week) — S&P weekly figure needed WebSearch fallback
+
+### Key Lessons
+- Watchlist entirely in defensives means no exposure when BEAR snaps back; keep 1-2 high-beta leaders with reclaim triggers on the list
+- Cash outperforms only on down weeks — net over the last 2 weeks (12/11 ~+3.0%, 12/18 ~-3.4%) is roughly flat vs S&P, phase still -2.99%
+- Last week's S&P corrected: SPX 7,297.07 -> 7,066.17 = -3.16% (bot -0.20% on final close) → bot vs S&P ~+2.96%, not ~+2.8%
+
+### Rule Changes This Week
+No rule changes this week — performance within thresholds. CHECK A: not triggered — this week underperformed S&P by ~3.4% (>2%), but last week (12/11) outperformed by ~+2.96%; streak requires both weeks >2% under. Triggers next week if bot again lags S&P by >2% (BEAR cap already at 10% floor — no change possible; would apply to CHOP 15%→12% if CHOP dominant). CHECK B: not applicable (underperformed). CHECK C: Staples 1 losing trade (WMT) — needs 2 consecutive; no cooldown. Avoid Sectors block empty, nothing expired to remove.
+
+### Adjustments for Next Week
+- Mon 12/21 re-stamp: SPY ~$728 est. vs 50DMA ~$753.9 (~-3.4%), VIX ~20 → BEAR→CHOP flip needs SPY ≥ ~$738.8; if CHOP, use 2 slots ≤15% / 60% deployed target
+- Add 1-2 momentum/high-beta reclaim setups (e.g. semis/AI leaders reclaiming 50DMA on volume) alongside defensive triggers; post-09:45 ET live confirm only
+- Holiday-thin week (Christmas Fri closed, Thu half-day): enter Mon-Wed only; fix Tavily 432 + market-open cron ≥09:45 ET
+
+### Overall Grade: D+
