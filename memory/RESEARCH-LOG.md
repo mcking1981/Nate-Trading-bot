@@ -6478,3 +6478,6 @@ HOLD. 100% cash. No Thu/Fri entries (quad witching) + all watchlist names ~5%+ b
 
 ### Decision
 HOLD. 100% cash. Fri no-entry (quad witching) + all watchlist names ≥6% below triggers → week of 12/14 closes 0/1. Mon 12/21: re-stamp regime (watch BEAR→CHOP flip); HC watchlist first. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+NO CONFIRMED SETUP — pre-bell run (DST cron drift); last IEX trades 12/17 close: JNJ $252.99 vs trigger $267.5 (below, -5.4%); LLY $1,325.65 vs $1,407.5 (below, -5.8%); ABBV $284.91 vs $303 (below, -6.0%); PG $171.92 vs $178.24 (below, -3.5%). BEAR + Fri quad-witching no-entry. Acct $48,502.77, 100% cash, 0 pos, 0 orders. HOLD.
