@@ -2242,3 +2242,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Thu no-entry rule (quad witching 12/18) — PG/JNJ/LLY/ABBV all well below triggers anyway. Snapshot ~15:06 ET. Day P&L vs logged 12/16 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/14: closes 0 of 1 BEAR new trades. Fri: monitor only; MU/NKE AMC tonight, BoJ Fri. Mon 12/21: re-stamp regime; BEAR slot (≤10%) only on PG >$178.24 / JNJ >$267.5 / LLY >$1,407.5 / ABBV >$303 close with VIX <25. Fix Tavily 432 + DST cron drift. Patience > activity.
 
 ---
+
+### Dec 18 — EOD Snapshot (Day 204, Friday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** BEAR (SPY ~-4.8% vs 50DMA ~$753.9, below 200DMA ~$733.3, VIX ~20.4 <25 — per Dec 18 pre-market; 30th session)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Fri no-entry rule (quad witching + S&P rebalance) — JNJ/LLY/ABBV/PG all 3.5–6% below triggers anyway. Day P&L vs logged 12/17 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/14 final: 1 trade (WMT -7% cut, exit), 0 of 1 BEAR new-entry slots used. BEAR narrowing (SPY gap ~-4.8% after 12/17 +3.2% rally) — watch BEAR→CHOP flip. Mon 12/21: re-stamp regime; BEAR slot (≤10%) only on JNJ >$267.5 / LLY >$1,407.5 / ABBV >$303 / PG >$178.24 close with VIX <25; if CHOP, re-size per matrix. Fix Tavily 432 + DST cron drift. Patience > activity.
+
+---
