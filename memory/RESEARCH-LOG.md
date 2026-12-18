@@ -6433,3 +6433,48 @@ HOLD. 100% cash. No Thu/Fri entries (quad witching) + all watchlist names ~5%+ b
 
 ### Market-Open Check — 08:47 ET
 - NO CONFIRMED SETUP — PG ~$165.32 (bid only) vs trigger $178.24, below (-7.2%) | JNJ mid ~$253.3 vs $267.5, below (-5.3%) | LLY mid ~$1,335 vs $1,407.5, below (-5.2%) | ABBV mid ~$282.7 vs $303, below (-6.7%). All carried forward. Also blocked: Thu no-entry (quad witching 12/18), BEAR 0/1 slot reserved. Note: fired 08:47 ET pre-bell (DST cron drift) — Alpaca IEX quotes are 12/16 close, not live. Account: $48,502.77, 100% cash, 0 positions, 0 orders. HOLD.
+
+## 2026-12-18 — Pre-market Research
+
+**REGIME: BEAR** | SPY vs 50DMA: ~-4.8% (SPY ~$718 est. from SPX 7,196.60 12/17 close +3.19%; Alpaca IEX last bid $690.81 stale/wide; canonical 50DMA ~$753.9; below 200DMA ~$733.3) | VIX: ~20.4 (12/17 close, -14%; sources 20.1–20.9, outlier 23.77)
+*(Regime limits: max 2 positions, max 10%/position (≈$4.85k), max 1 new trade/week, 30% target deployed. BEAR on SPY trigger; VIX <25 → skip rule off. 30th session. Fri quad witching — no entry today; week of 12/14 closes 0/1.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders
+
+### Macro (Sub-agent 1 synthesis)
+- 12/17: SPX 7,196.60 (+3.19%), Nasdaq ~24,420 (+4.14%), Dow 48,973.79 (+2.21%) — all sectors green; NVDA +11.75% on China chip-sale comments, AMD +11.6%.
+- Futures 12/18: ES -0.35% (~7,240), NQ -0.6–0.7%, YM flat — MU guide disappointment.
+- Oil: WTI $81.51 (+4.1%), Brent $89.66 (+4%) 12/17 on Iran tanker attacks in Hormuz — geopolitical risk; 12/18 unconfirmed.
+- DXY ~106.04 (-0.5%); 10Y ~4.97–5.00% (+7–10bp) — yields pushing 5%.
+- BoJ hiked to 1.50% (7-2), 3rd hike YTD. US: Q3 current account 08:30, final UMich 10:00 (prior 55.7). Quad witching + S&P quarterly rebalance at close. Jobless claims 12/17: 181k.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (stale/conflicting): XLE ~+29% (12/11, fading), XLV ~+15%, XLU ~-3%, S&P ~+3%.
+- Week to 12/11: only Comm Svcs up; XLV least-bad defensive (-1.7%). 12/15–16: Energy worst (since reversed on Hormuz). 12/17: semis-led broad rally.
+- RS: StockCharts 12/7 XLV #1; Schwab Most Favored HC.
+- Watchlist (Alpaca IEX 12/17 close, wide spreads): PG ~$162–170, JNJ ~$252, LLY ~$1,256, ABBV ~$268 (from $292.7 12/11), XOM ~$141, CVX ~$185–205 — all well below triggers.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- 12/17 AMC: MU beat (rev $63.61B vs $62.1B, EPS $39.93 vs $38.34, FQ2 guide $68B vs whisper >$70B, +$36B buyback) → AH -2.5–7%, ~-6% pre. NKE miss (rev $11.02B -11%, EPS $0.37, China -29%) → AH -2–3%.
+- 12/17 BMO: ACN beat ($4.06), FDS beat ($5.25, $1B buyback), CTAS beat/raise (FY $5.55–5.61) ~+3%, KMX big beat ($0.76 vs $0.42) ~+7–8%.
+- 12/18 BMO (unconfirmed at write): DRI (~$2.27 EPS), CCL (~$0.22), WGO.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+1. JNJ — WATCH (HC): close >$267.5, stop ~$248.8 (-7%), target ~$305 (2:1), 18sh ≈ $4.82k. regime check: FAIL (~-6% below; Fri no-entry).
+2. LLY — WATCH (HC): close >$1,407.5, stop ~$1,309, target ~$1,604 (2:1), 3sh ≈ $4.22k. regime check: FAIL (~-11% below).
+3. ABBV — WATCH (HC): hold $260–265 support, then close >$303; stop ~$281.8, target ~$345.4, 16sh. regime check: FAIL (~-11% below).
+4. PG — WATCH (Staples): close >$178.24, stop ~$165.8, target ~$203, 27sh. regime check: FAIL (below; staples 1 failed trade).
+- XOM/CVX — DEPRIORITIZED: 15%/~10% below triggers; Hormuz spike may be transient. No semis chase post-MU. No consumer disc (NKE miss).
+
+### Risk Factors
+- BEAR intact but narrowing: SPY ~-4.8% vs 50DMA after +3.2% day; a sustained rally could flip to CHOP within days — re-stamp Mon.
+- Quad witching + S&P rebalance today — pin/vol risk. MU guide could unwind 12/17 chip rally.
+- Iran/Hormuz escalation (oil +4%); 10Y ~5%; BoJ hike → yen carry risk.
+- Data: SPY 50DMA not refreshed (canonical ~$753.9 likely drifted lower → true gap maybe ~-4%); Alpaca IEX quotes wide/stale. Tavily 432 unresolved (WebSearch fallback); DST cron drift unresolved.
+
+### Decision
+HOLD. 100% cash. Fri no-entry (quad witching) + all watchlist names ≥6% below triggers → week of 12/14 closes 0/1. Mon 12/21: re-stamp regime (watch BEAR→CHOP flip); HC watchlist first. Patience > activity.
