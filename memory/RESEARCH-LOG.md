@@ -6481,3 +6481,53 @@ HOLD. 100% cash. Fri no-entry (quad witching) + all watchlist names ≥6% below 
 
 ### Market-Open Check — 08:47 ET
 NO CONFIRMED SETUP — pre-bell run (DST cron drift); last IEX trades 12/17 close: JNJ $252.99 vs trigger $267.5 (below, -5.4%); LLY $1,325.65 vs $1,407.5 (below, -5.8%); ABBV $284.91 vs $303 (below, -6.0%); PG $171.92 vs $178.24 (below, -3.5%). BEAR + Fri quad-witching no-entry. Acct $48,502.77, 100% cash, 0 pos, 0 orders. HOLD.
+
+## 2026-12-19 — Pre-market Research
+
+**REGIME: CHOP (marginal)** | SPY vs 50DMA: -1.97% (SPY Fri close $727.39, +1.15%; 50DMA recomputed from Yahoo daily closes = $742.00 — replaces stale "canonical" ~$753.9; BEAR line ≈ $727.16, only $0.23 below close) | VIX: 17.39 (12/18 close, -14.7%; Yahoo)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. First non-BEAR stamp after 30 BEAR sessions; flip is razor-thin — Mon 12/21 pre-market re-stamp governs; SPY < ~$727 Mon = BEAR again. SATURDAY — market closed; weekend prep. Week of 12/21: 0/2 slots; holiday week — enter Mon–Wed only (Thu 1pm close, Fri closed).)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders
+
+### Macro (Sub-agent 1 synthesis)
+- Fri 12/18: SPX 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Dow 49,574.63 (+1.23%) — 2nd strong day; week SPX +3.33%, YTD +6.46%. Quad witching absorbed. ES reopens Sun 18:00 ET.
+- VIX 17.39 (-14.7%) — lowest in weeks, <20. DXY 106.29 (+0.2%, near 21-mo high). 10Y 4.98% (pinned near 5%).
+- Oil: WTI $81.25 (-0.3%), Brent $90.02 (+0.4%) — Hormuz premium holding (Yahoo closes, not exchange-settle confirmed).
+- Fed: hiked to 4.00–4.25% 12/9; Cleveland Fed 12/17: more hikes likely.
+- Wk: Mon S&P rebalance effective (LNG, ROIV added); Tue Consumer Confidence (prior 103.3); Wed 08:30 core PCE (~+0.2% m/m, 3.3% y/y) + Q3 GDP 3rd est (prior 4.3%) + durables; Thu 12/24 1pm close; Fri 12/25 closed. Claims date unconfirmed.
+- Weekend surprises: none found (recheck Iran/Hormuz Mon).
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD: XLE +31.5, XLK +16.6, XLP +14.7, XLV +14.5; laggards XLC -2.5, XLY -0.6, XLU -0.5, XLF 0.0.
+- Week 12/14–12/18: XLK +9.1, XLC +4.1, XLY +2.9, XLI +2.2, XLRE +2.1; losers XLE -2.8, XLB -1.6, XLV -0.9, XLP -0.9 — rotation OUT of defensives (whole watchlist) INTO tech.
+- Strongest momentum: Tech/semis (YTD #2 + week #1). MU -6.2% Fri ($806.37) but AMD/AVGO/NVDA green.
+- Watchlist Fri closes (stockanalysis): PG $174.28 (vs $178.24, -2.2%), JNJ $254.11 (vs $267.5, -5.0%), ABBV $285.17 (vs $303, -5.9%), LLY $1,315.00 (vs $1,407.5, -6.6%).
+- AMD $512.84, 50DMA ~$494 (reclaimed 12/17), 200DMA ~$452, RSI 58. AVGO $391.05, 50DMA ~$335, 200DMA ~$368, RSI 67 (extended). NVDA $141.22 — 19% below 50DMA ~$174, no setup. GOOGL $282.49 vs 50DMA $297.49 (low conviction).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Saturday — none. Calendar fix: PAYX is Tue 12/22 BMO (not Fri); CAG 1/6/27.
+- Fri 12/18 BMO: DRI sales +6% to $3.29B, SSS +3.6% (OG +5.2%); CCL FY rev record $27.7B, div +33%, 2027 yield guide +2.8%; WGO rev $633M (-10% y/y), GM 11.7% — reactions unconfirmed.
+- MU: beat (rev $63.6B, EPS $39.93), FQ2 guide $68B ≈ in line vs whisper → -6.2% Fri. NKE: miss (EPS $0.37 vs $0.39, China -29%) — Fri close unconfirmed.
+- Wk 12/21: Tue PAYX BMO (EPS est $1.28), KBH AMC (~$1.21); otherwise thin.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(Sized at CHOP 15% cap ≈ $7.28k; if Mon re-stamp = BEAR, revert to 10% ≈ $4.85k and 1 slot.)*
+1. AMD — WATCH (Tech/semis momentum leader; weekly-review high-beta add): 50DMA reclaim 12/17, held Fri. Entry on Mon–Wed close/live hold >$513 with 50DMA ~$494 intact, stop ~$477 (-7%, below 50DMA), target ~$585 (2:1), 14sh ≈ $7.18k. regime check: PASS if CHOP confirmed Mon; FAIL if BEAR. Beta 2.6 — post-09:45 ET live confirm only.
+2. PG — WATCH (Staples; closest to trigger, -2.2%): close >$178.24 (52w-high breakout), stop ~$165.8 (-7%), target ~$203, 41sh ≈ $7.15k. regime check: FAIL (below trigger); staples 1 failed trade (WMT) + XLP -0.9% wk — 2nd staples loss = sector exit.
+3. JNJ — WATCH: close >$267.5, stop ~$248.8, target ~$305, 28sh ≈ $7.1k. regime check: FAIL (-5.0% below; XLV losing flows).
+4. AVGO — WATCH pullback only: entry ~$368–375 (200DMA test), stop ~$343 (-7%), target ~$425. regime check: FAIL (extended, RSI 67, 17% over 50DMA — no chase).
+- LLY/ABBV reference only (≥5.9% below triggers). No NVDA (below 50/200DMA). No MU (guide letdown). No XLE (worst week). No consumer disc (NKE miss).
+
+### Risk Factors
+- Regime flip is marginal: SPY $0.23 above BEAR line; 50DMA now falling as Oct highs roll off (helps CHOP), but one red Mon = BEAR again.
+- Two-day +4.7% SPX squeeze in a hiking-Fed / 10Y ~5% / DXY 106 backdrop — rally may be short-covering + quad-witching driven.
+- Wed core PCE + GDP = hawkish-surprise risk; holiday-thin liquidity Thu/Fri (enter Mon–Wed only).
+- Iran/Hormuz: Brent $90 — oil spike risk. MU guide letdown could cap semis.
+- Data: 50DMA self-computed from Yahoo closes (single source; prior $753.9 baseline was stale — explains persistent "BEAR"); watchlist MAs from stockanalysis only; Alpaca IEX after-hours quotes wide/one-sided (SPY bid $702.63, NVDA $133.58) — don't use as closes. Tavily 432 unresolved (WebSearch fallback); DST cron drift unresolved.
+
+### Decision
+HOLD (weekend — no trading). Mon 12/21: re-stamp regime with live SPY vs 50DMA ~$742 (BEAR line ~$727). If CHOP holds: up to 2 entries ≤15% Mon–Wed, first choice AMD on post-09:45 ET hold >$513, then PG >$178.24 close. If BEAR: 1 slot ≤10%, same triggers. Patience > activity.
