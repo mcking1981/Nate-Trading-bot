@@ -2253,3 +2253,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Fri no-entry rule (quad witching + S&P rebalance) — JNJ/LLY/ABBV/PG all 3.5–6% below triggers anyway. Day P&L vs logged 12/17 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/14 final: 1 trade (WMT -7% cut, exit), 0 of 1 BEAR new-entry slots used. BEAR narrowing (SPY gap ~-4.8% after 12/17 +3.2% rally) — watch BEAR→CHOP flip. Mon 12/21: re-stamp regime; BEAR slot (≤10%) only on JNJ >$267.5 / LLY >$1,407.5 / ABBV >$303 / PG >$178.24 close with VIX <25; if CHOP, re-size per matrix. Fix Tavily 432 + DST cron drift. Patience > activity.
 
 ---
+
+### Dec 19 — EOD Snapshot (Day 205, Saturday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (marginal — SPY Fri close $727.39 -1.97% vs recomputed 50DMA $742.00, VIX 17.39 — per Dec 19 pre-market; first non-BEAR stamp after 30 BEAR sessions)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** Saturday — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/18); 0 positions, 0 open orders. Day P&L vs logged 12/18 equity $48,502.77. Phase P&L uses $50,000 start. Regime flip to CHOP is razor-thin (BEAR line ≈ $727.16, $0.23 below close); 50DMA recomputed $742.00 replaces stale ~$753.9. Week of 12/21: 0 of 2 CHOP new-trade slots (max 4 pos, ≤15%/pos ≈$7.28k, 60% deploy target) — holiday week, entries Mon–Wed only (Thu 1pm close, Fri closed). Mon 12/21: re-stamp regime governs (SPY < ~$727 = BEAR again); Wed core PCE + GDP. Fix Tavily 432 + DST cron drift. Patience > activity.
+
+---
