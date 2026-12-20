@@ -2264,3 +2264,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Saturday — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/18); 0 positions, 0 open orders. Day P&L vs logged 12/18 equity $48,502.77. Phase P&L uses $50,000 start. Regime flip to CHOP is razor-thin (BEAR line ≈ $727.16, $0.23 below close); 50DMA recomputed $742.00 replaces stale ~$753.9. Week of 12/21: 0 of 2 CHOP new-trade slots (max 4 pos, ≤15%/pos ≈$7.28k, 60% deploy target) — holiday week, entries Mon–Wed only (Thu 1pm close, Fri closed). Mon 12/21: re-stamp regime governs (SPY < ~$727 = BEAR again); Wed core PCE + GDP. Fix Tavily 432 + DST cron drift. Patience > activity.
 
 ---
+
+### Dec 20 — EOD Snapshot (Day 206, Sunday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (marginal — SPY Fri close $727.39 -1.97% vs 50DMA ~$742.00, VIX 17.39 — per Dec 20 pre-market; at alt 50DMA $742.93 gap = -2.09% = BEAR edge case)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** Sunday — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/18); 0 positions, 0 open orders. Day P&L vs logged 12/19 equity $48,502.77. Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots (max 4 pos, ≤15%/pos ≈$7.28k) — holiday week, entries Mon–Wed only (Thu 1pm close, Fri closed). Mon 12/21: pre-market re-stamp governs (SPY < ~$727 = BEAR, 1 slot ≤10%); Tue Conf Board, Wed core PCE + GDP final. Fix Tavily 432 + DST cron drift. Patience > activity.
+
+---
