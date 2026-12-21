@@ -6626,3 +6626,11 @@ HOLD (weekend — no trading). Unchanged from 12/19 plan: Mon 12/21 re-stamp; if
 
 ### Decision
 HOLD at pre-market (default). Market-open: AMD only if post-09:45 ET hold >$515.6 with SPY >$727 and no NVDA/China headline escalation — 14sh ≤15%, 10% trail GTC. Otherwise patience; reassess Tue/Wed (Wed PCE). Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- Fired PRE-BELL (13:47 UTC = 08:47 EST; DST cron drift — market opens 09:30). Alpaca live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used.
+- AMD — NO CONFIRMED SETUP: no live print (IEX last Fri bid $487.36, stale) vs trigger $515.6 post-09:45 hold — unconfirmable pre-bell; carry to midday. (Pullback zone $494–500 also unconfirmed.)
+- AVGO — NO CONFIRMED SETUP: stale IEX ($374.1/$412.8 Fri) vs pullback zone $375–385 — regime check FAIL, carry.
+- PG — NO CONFIRMED SETUP: below trigger $178.24 (Fri ~$174.28), close-based — carry.
+- JNJ — NO CONFIRMED SETUP: below trigger $267.5 (Fri ~$254.11), close-based — carry.
+- SPY pre-mkt IEX $731.23/$731.38 (> $727 BEAR line). No trades. Fix cron to 14:47 UTC in winter.
