@@ -6578,3 +6578,51 @@ HOLD (weekend — no trading). Mon 12/21: re-stamp regime with live SPY vs 50DMA
 
 ### Decision
 HOLD (weekend — no trading). Unchanged from 12/19 plan: Mon 12/21 re-stamp; if CHOP, up to 2 entries ≤15% Mon–Wed, AMD first on post-09:45 ET confirm, PG >$178.24 close second. If BEAR: 1 slot ≤10%. Patience > activity.
+
+## 2026-12-21 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: ~-1.7% (futures-implied SPY ~$729.2 = Fri close $727.39 + ES ~+0.25–0.39%; 50DMA ~$742.0 self-computed, falling; BEAR line ~$727.2) | VIX: 17.39 (Fri close; no Mon print yet)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. Week of 12/21: 0/2 slots; enter Mon–Wed only (Thu 1pm close, Fri closed). Regime still marginal — SPY close < ~$727 flips BEAR.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (balance as-of 12/18)
+
+### Macro (Sub-agent 1 synthesis)
+- Futures mildly green ~04:00 ET: ES +0.39%, NQ +0.53%, YM +0.14%. Prior wk SPX +3.3%, Nasdaq +5.5%.
+- VIX 17.39 Fri (lowest since early Nov). DXY ~106.3–106.4 (8 straight weekly gains). 10Y 4.98%, 30Y 5.375%. FedWatch ~83% odds Jan HIKE.
+- Oil: Brent ~$90.5 (+0.5%), WTI ~$80.7–81.2. Weekend: 2 ships hit by projectiles in Hormuz (Mon), drone strike Jeddah gas co (Sun), Houthi claims on Jeddah/Jazan ports; US blockade ongoing, Hormuz traffic ~-40%. Oil reaction muted so far.
+- Calendar: Mon 08:30 Chicago Fed NAI; Tue 10:00 Conf Board + Richmond Fed; Wed 08:30 core PCE (cons +0.2% m/m, 3.3–3.4% y/y), Q3 GDP final (4.3%), durables, new home sales; Thu claims, 1pm close; Fri closed.
+- Nasdaq-100 recon effective today: ANT (Anthropic), GM, HLT, KMB, MDLN added.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/18, single source): XLE +31.5, XLK +16.6, XLP +14.7, XLV +14.5, XLRE +9.7; laggards XLC -2.5, XLY -0.6, XLU -0.5, XLF 0.0.
+- Last 5 days: XLK +9.1, XLC +4.1, XLY +2.9, XLI +2.2; losers XLE -2.8, XLB -1.6, XLV -0.9, XLP -0.9. Morningstar confirms direction (Tech +6.8% wk).
+- Leader: Tech/semis. AMD Fri $512.84, 50DMA ~$494, resistance $515.6/$530; 12/17 +11.6% on unconfirmed chip-export-rule chatter. AVGO $391.05, 200DMA ~$368; $0.72 div, ex-date likely 12/21 (conflicting).
+- XLC 2nd on week but negative YTD — weak setup. Defensives (PG $174.28, JNJ $254.11, LLY ~$1,310–1,315, ABBV $285.17) none near triggers.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Mon BMO: none notable (RFIL AMC micro-cap only). No notable Fri AMC large-cap reports.
+- Weekend/news: ANT +27.5% wk ($155.07 Fri) into NDX add; NVDA +14.6% Thu–Fri but Commerce reportedly drafting China chip-diversion rule (headline risk for semis); DIS Avengers opening-day record $180M; GILD anito-cel PDUFA Wed 12/23.
+- Wk: PAYX Tue 12/22 BMO (EPS ~$1.28, rev ~$1.62B, confirmed); KBH Tue 12/22 AMC (EPS ~$1.21 vs $1.55 y/y, confirmed).
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(CHOP sizing: ≤15% ≈ $7.28k/position, 2 slots this week, Mon–Wed only.)*
+1. AMD — WATCH/CONDITIONAL (Tech/semis leader, weekly-review high-beta add): post-09:45 ET hold >$515.6 (breakout) with 50DMA ~$494 intact, OR pullback $494–500; stop ~$477 (-7%, below 50DMA), target ~$585 (2:1+), 14sh ≈ $7.2k. regime check: PASS (CHOP) — requires SPY holding >$727 at time of entry; NVDA China-rule headline = abort trigger.
+2. AVGO — WATCH pullback only: $375–385 (200DMA $368 support), stop ~$350 (-7%), target ~$445; ex-div ~-$0.72 at open. regime check: FAIL (extended, RSI ~67).
+3. PG — WATCH: close >$178.24, stop ~$165.8, target ~$203, 41sh. regime check: FAIL (-2.2% below; staples 1 failed trade, XLP losing flows).
+4. JNJ — WATCH: close >$267.5. regime check: FAIL (-5% below).
+- LLY/ABBV reference only. No energy (XLE worst wk; oil-spike headline trade not a setup). No NVDA (below 50DMA + policy risk). No ANT (index-add chase).
+
+### Risk Factors
+- Regime knife-edge: SPY ~$2 above BEAR line; a red Mon = BEAR (1 slot ≤10%).
+- Hawkish backdrop: 83% Jan-hike odds, 10Y ~5%, DXY 106 — Wed core PCE/GDP is main event risk.
+- Gulf escalation (Hormuz ships hit, Saudi port strikes) — oil spike/risk-off tail.
+- Semis policy risk: reported Commerce China chip rule; AMD rally partly on unconfirmed export chatter.
+- Holiday-thin liquidity; NDX recon flows at open may distort first 30 min.
+- Data: Tavily 432 again (9th week) — all research via WebSearch; Alpaca IEX SPY quote stale (Fri $702.63 bid) — not usable; sector table single-source. DST cron drift unresolved.
+
+### Decision
+HOLD at pre-market (default). Market-open: AMD only if post-09:45 ET hold >$515.6 with SPY >$727 and no NVDA/China headline escalation — 14sh ≤15%, 10% trail GTC. Otherwise patience; reassess Tue/Wed (Wed PCE). Patience > activity.
