@@ -2275,3 +2275,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Sunday — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/18); 0 positions, 0 open orders. Day P&L vs logged 12/19 equity $48,502.77. Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots (max 4 pos, ≤15%/pos ≈$7.28k) — holiday week, entries Mon–Wed only (Thu 1pm close, Fri closed). Mon 12/21: pre-market re-stamp governs (SPY < ~$727 = BEAR, 1 slot ≤10%); Tue Conf Board, Wed core PCE + GDP final. Fix Tavily 432 + DST cron drift. Patience > activity.
 
 ---
+
+### Dec 21 — EOD Snapshot (Day 207, Monday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (marginal — SPY ~-1.7% vs 50DMA ~$742.0, VIX 17.39 Fri close — per Dec 21 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes): SPY ~$730.6 (~+0.4% vs Fri, ~$3.5 above ~$727 BEAR line); AMD ~$495.0/$497.6, ~-3% vs Fri $512.84 — no breakout >$515.6, but now INSIDE the $494–500 pullback zone, just above 50DMA ~$494; not entered (EOD run does not trade). PG ~$173.8 below $178.24 trigger; JNJ/AVGO quotes too wide to use. Day P&L vs logged 12/20 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots used; entries Tue–Wed only (Thu 1pm close, Fri closed). Process gap: market-open run fires 08:47 ET (pre-bell) so post-09:45 ET confirms can't happen, and midday workflow has no entry step — conditional entries "carried to midday" have no run to execute them. Tomorrow: re-stamp regime; AMD pullback $494–500 only if 50DMA ~$494 holds and SPY >$727 (14sh, stop ~$477); Conf Board 10:00, Wed core PCE. Fix market-open cron to 14:47 UTC + Tavily 432. Patience > activity.
+
+---
