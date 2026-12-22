@@ -2286,3 +2286,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes): SPY ~$730.6 (~+0.4% vs Fri, ~$3.5 above ~$727 BEAR line); AMD ~$495.0/$497.6, ~-3% vs Fri $512.84 — no breakout >$515.6, but now INSIDE the $494–500 pullback zone, just above 50DMA ~$494; not entered (EOD run does not trade). PG ~$173.8 below $178.24 trigger; JNJ/AVGO quotes too wide to use. Day P&L vs logged 12/20 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots used; entries Tue–Wed only (Thu 1pm close, Fri closed). Process gap: market-open run fires 08:47 ET (pre-bell) so post-09:45 ET confirms can't happen, and midday workflow has no entry step — conditional entries "carried to midday" have no run to execute them. Tomorrow: re-stamp regime; AMD pullback $494–500 only if 50DMA ~$494 holds and SPY >$727 (14sh, stop ~$477); Conf Board 10:00, Wed core PCE. Fix market-open cron to 14:47 UTC + Tavily 432. Patience > activity.
 
 ---
+
+### Dec 22 — EOD Snapshot (Day 208, Tuesday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY -1.29% vs 50DMA $741.06 at Mon close, VIX 17.63 — per Dec 22 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes): SPY ~$727.25 (~-0.6% vs Mon $731.48), -1.86% vs 50DMA and only ~$1 above the ~$726.2 BEAR line — regime could flip on the close. AMD ~$471.1 (~-6.7% vs Mon $504.94), well below 50DMA ~$492 — pullback setup dead, skipping it was right. PG ~$174.3 below $178.24, JNJ ~$254.7 below $267.5; META/AVGO quotes too wide to use. Day P&L vs logged 12/21 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots used; Wed is last entry day (Thu 1pm close, Fri closed). Tomorrow: core PCE/GDP 08:30 ET, re-stamp regime (SPY close < ~$726 = BEAR, 1 slot ≤10%); no setup currently passes checklist → default HOLD. Fix market-open cron to 14:47 UTC (still firing pre-bell) + Tavily 432. Patience > activity.
+
+---
