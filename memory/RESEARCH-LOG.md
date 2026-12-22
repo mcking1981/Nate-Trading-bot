@@ -6634,3 +6634,53 @@ HOLD at pre-market (default). Market-open: AMD only if post-09:45 ET hold >$515.
 - PG — NO CONFIRMED SETUP: below trigger $178.24 (Fri ~$174.28), close-based — carry.
 - JNJ — NO CONFIRMED SETUP: below trigger $267.5 (Fri ~$254.11), close-based — carry.
 - SPY pre-mkt IEX $731.23/$731.38 (> $727 BEAR line). No trades. Fix cron to 14:47 UTC in winter.
+
+## 2026-12-22 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -1.29% (Mon close $731.48; 50DMA $741.06 self-computed from Yahoo closes; pre-mkt SPY ~$729.48 = -1.56%; BEAR line ~$726.2) | VIX: 17.63 (04:46 ET; Mon close 17.00)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. Week of 12/21: 0/2 slots; last entry days Tue–Wed (Thu 1pm close, Fri closed). SPY also below 200DMA — SPX 7,349 vs 7,382.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (balance as-of 12/21)
+
+### Macro (Sub-agent 1 synthesis)
+- Mon 12/21: SPX 7,349.16 (+0.66%, 4th gain), Nasdaq 25,017.28 (+0.52%), Dow 49,799.83 (+0.45%).
+- Futures ~05:00 ET: S&P -0.2%, NDX -1.0%, Dow +0.2% — chip-led weakness.
+- Oil flat: Brent ~$90.6, WTI ~$81.7. DXY ~106.0–106.2. 10Y 5.01%. Jan hike ~85% priced.
+- Today: 10:00 ET Conf Board (cons ~101.5 vs 103.3 prior); Richmond Fed (cons 4 vs 3); 20Y auction. Wed 08:30: core PCE (+0.2% m/m, 3.3–3.4% y/y), Q3 GDP final 4.3%, durables -0.7%, claims 188k.
+- Gulf: 3 ships hit since Sun (Hormuz/Sohar); Kuwait countering missiles/drones; US strike in Iraq Mon. IRGC claim of 2 tankers mined today unverified. Oil reaction muted. No Fed surprise found.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/21): XLE +35.4, XLK +17.1, XLV +15.0, XLP +12.3, XLRE +8.9; laggards XLC -2.1, XLY -1.6. (Sources differ on XLE YTD and XLP Mon.)
+- 1 wk: XLK +10.1, XLC +5.9, XLE +3.9, XLI +2.8; losers XLP -2.0, XLB -0.5, XLV -0.2.
+- XLK leader but policy-hit: House passed chip export-control package 331-0 Mon; awaiting Trump, stance unknown. Pre-mkt XLK -1.8%, NVDA ~-4%. Separate Commerce chip-location rule pending, no text.
+- AMD Mon $504.94 (-1.5%, low $494.18); pre-mkt $481.18 (-4.7%), below 50DMA $491.97. AVGO Mon $399.79 (+2.2%); pre-mkt $385.18 (-3.7%), 200DMA $368.59, RSI 69.
+- XLC: META pre-mkt $727.74 (+0.7%), 50DMA $649.78, 200DMA $628.45, RSI 67. GOOGL $290.16, below 50DMA $296.26 & 200DMA $334.15 — weak.
+- PG $173.06, JNJ $254.43 — not near triggers.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO: PAYX — not out at run (call 09:30 ET; EPS cons $1.27–1.30, rev ~$1.62B). AMC: KBH (EPS cons $1.19–1.22, rev ~$1.53–1.56B).
+- Mon AMC: RFIL only (micro-cap; adj EPS $0.20 vs $0.18). No large caps.
+- News: ABBV licensed Raynovent obesity drug ($150M upfront, up to $2.05B milestones); VKTX -21–26% intraday Mon. MLYS FDA approval.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(CHOP sizing: ≤15% ≈ $7.28k/position.)*
+1. AMD — ABORTED today: 12/21 abort trigger (China chip headline) hit; pullback $494–500 broken pre-mkt, below 50DMA. Re-arm only on close >$492 + chip-bill clarity; breakout >$515.6, stop ~$480 (-7%), target ~$587 (2:1). regime check: FAIL (setup broken).
+2. META — WATCH (XLC, 2nd on week, no chip-seller exposure): post-09:45 ET hold >$736, stop ~$684 (-7%), target ~$840 (2:1), 9sh ≈ $6.6k; or pullback $712–716, stop ~$664, target ~$814, 10sh ≈ $7.1k. No specific catalyst found; ~12% above 50DMA. regime check: PASS on size, FAIL on entry checklist until a catalyst is identified.
+3. AVGO — WATCH only: near $375–385 pullback zone but falling on chip-bill news; needs to hold 200DMA ~$368.6 and stabilize; stop ~$353 (-7% from $380), target ~$434 (2:1), 19sh ≈ $7.2k. regime check: FAIL (policy risk, no stabilization).
+4. PG >$178.24 / JNJ >$267.5 close — WATCH. regime check: FAIL (-2.9% / -4.9% below; XLP worst on week).
+- No energy (headline-driven). No ABBV (no price trigger).
+
+### Risk Factors
+- Chip export bill: signing/veto headline can gap semis either way; tech has led the whole rebound.
+- SPY pre-mkt only ~0.4% above BEAR line (~$726.2); a close below = 1 slot ≤10%.
+- Wed core PCE/GDP with 10Y >5% and Jan hike ~85% priced. Entering Tue = holding through it.
+- Gulf escalation / Brent ~$90 tail; holiday-thin liquidity.
+- Process: market-open cron fires 08:47 ET (pre-bell), midday has no entry step — post-09:45 confirms can't execute. Move to 14:47 UTC.
+- Data: Tavily 432 again (10th week) — all research via WebSearch/WebFetch; stock/sector levels mostly single-source.
+
+### Decision
+HOLD. Lead setup (AMD) broken by chip-bill news, no other idea passes the full checklist, PCE Wed. Reassess Wed after 08:30 data. Patience > activity.
