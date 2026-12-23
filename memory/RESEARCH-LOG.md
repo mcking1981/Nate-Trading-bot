@@ -6745,3 +6745,14 @@ HOLD. Lead setup (AMD) broken by chip-bill news, no other idea passes the full c
 
 ### Decision
 HOLD. No idea passes the full checklist; PCE still ahead, chip policy unresolved, long weekend. Next realistic entry window Mon 12/28. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- Fired PRE-BELL again (13:47 UTC = 08:47 EST; market opens 09:30). Alpaca live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. All IEX quotes stale (Tue 16:00 ET, one-sided/wide) — no usable live price; levels below are from today's pre-market entry. 08:30 PCE/GDP reaction not checked.
+- META — NO CONFIRMED SETUP: ~$733.51 pre-mkt vs trigger $736 post-09:45 hold — below, and above pullback zone $706–716; no dated catalyst (checklist FAIL), carry.
+- COP — NO CONFIRMED SETUP: ~$133.91 pre-mkt vs pullback zone $130–133 — just above zone; below breakout $139.6; no company catalyst (checklist FAIL), carry.
+- CVX — NO CONFIRMED SETUP: ~$206.85 pre-mkt vs trigger $215 close — below, carry.
+- AMD — NO CONFIRMED SETUP: ~$472.18 pre-mkt vs re-arm close >~$490 — below; ABORTED (chip export bill), carry re-arm only.
+- AVGO — NO CONFIRMED SETUP: ~$388.10 pre-mkt, above 200DMA ~$369 but no trigger set; chip-bill policy risk, regime check FAIL, carry.
+- PG — NO CONFIRMED SETUP: $173.94 (Tue) vs trigger $178.24 close — below, carry.
+- JNJ — NO CONFIRMED SETUP: $254.42 (Tue) vs trigger $267.5 close — below, carry.
+- No trades. Fix cron to 14:47 UTC in winter.
