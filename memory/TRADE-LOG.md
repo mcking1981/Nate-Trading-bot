@@ -2297,3 +2297,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes): SPY ~$727.25 (~-0.6% vs Mon $731.48), -1.86% vs 50DMA and only ~$1 above the ~$726.2 BEAR line — regime could flip on the close. AMD ~$471.1 (~-6.7% vs Mon $504.94), well below 50DMA ~$492 — pullback setup dead, skipping it was right. PG ~$174.3 below $178.24, JNJ ~$254.7 below $267.5; META/AVGO quotes too wide to use. Day P&L vs logged 12/21 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots used; Wed is last entry day (Thu 1pm close, Fri closed). Tomorrow: core PCE/GDP 08:30 ET, re-stamp regime (SPY close < ~$726 = BEAR, 1 slot ≤10%); no setup currently passes checklist → default HOLD. Fix market-open cron to 14:47 UTC (still firing pre-bell) + Tavily 432. Patience > activity.
 
 ---
+
+### Dec 23 — EOD Snapshot (Day 209, Wednesday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY -1.54% vs 50DMA $740.07 at Tue close, VIX 17.29 — per Dec 23 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes): SPY ~$732.9 (~+0.6% vs Tue $728.70), ~-1.0% vs 50DMA and ~$7.6 above the ~$725.3 BEAR line — CHOP holding. META ~$729.5 below $736 breakout and above $706–716 pullback zone; COP ~$135.4 between $130–133 pullback and $139.6 breakout; AMD ~$481 below ~$490 re-arm; PG ~$175.1 below $178.24; JNJ ~$257 (wide quote) below $267.5; AVGO ~$396 (wide quote), no trigger set; CVX quote too wide to use. Core PCE/GDP prints not checked this run. Day P&L vs logged 12/22 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots used — final (no Thu/Fri entries: Thu 1pm close, Fri closed). Tomorrow: monitor only. Mon 12/28: re-stamp regime, new week's slots open; next realistic entry window. Fix market-open cron to 14:47 UTC (still firing pre-bell) + Tavily 432. Patience > activity.
+
+---
