@@ -6756,3 +6756,53 @@ HOLD. No idea passes the full checklist; PCE still ahead, chip policy unresolved
 - PG — NO CONFIRMED SETUP: $173.94 (Tue) vs trigger $178.24 close — below, carry.
 - JNJ — NO CONFIRMED SETUP: $254.42 (Tue) vs trigger $267.5 close — below, carry.
 - No trades. Fix cron to 14:47 UTC in winter.
+
+## 2026-12-24 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -0.64% (Wed close $734.44; 50DMA $739.20 self-computed from Yahoo closes; 200DMA $736.72; BEAR line ~$724.4, BULL line ~$754.0) | VIX: 15.63 (~05:00 ET; Wed close 15.68)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. Week of 12/21: 0/2 slots; no entries today per weekly-review rule (1pm close; Fri closed).)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (balance as-of 12/23)
+
+### Macro (Sub-agent 1 synthesis)
+- Wed 12/23: SPX 7,378.44 (+0.8%), Nasdaq 25,028.96 (+1.1%), Dow 50,106.46 (+0.7%). All 11 sectors green.
+- Futures: S&P +0.12% (~01:04 ET), ~+0.2% later; no ~05:00 ET quote found.
+- Wed data: core PCE +0.2% m/m (in line), 3.4% y/y (top of 3.3–3.4% cons); Q3 GDP final 4.3% (in line); durables -1.6% (cons ~-0.5%); claims 181k (cons ~190k).
+- Oil: Brent ~$90.3, WTI ~$81.2 (Wed 20:04 ET; other sources show Brent ~$88 — conflict). DXY 106.33. 10Y 5.01–5.03%. Jan hike odds ~85%.
+- US says China truce extended to July 10 (Beijing had not immediately confirmed). Chip export bill still unsigned; decision due ~Jan 1–2.
+- Gulf: UKMTO — 2 tankers struck off Oman, casualties; IRGC claims 3 tankers mined near Hormuz + US MQ-9 downed (unverified). Trump: no "immediate plan" on Iran.
+- Today: claims already out Wed; no other US data found (EIA natgas 10:30 unconfirmed). 1pm ET close.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/23, price-only, self-computed): XLE +37.6, XLV +16.1, XLK +15.9, XLP +13.8, XLRE +10.6; laggards XLY -0.9, XLC -0.9, XLF +1.4. SPY +7.7.
+- 5 days: XLE +7.6, XLC +7.2, XLK +6.6, XLI +5.3; laggards XLP +0.7, XLV +1.9. Wed: XLK +1.3, XLI +1.3; XLE +0.2.
+- XLC above both DMAs; XLK rebounding but still below both.
+- Wed close | 50DMA | 200DMA: META 730.22 | 648.91 | 629.26; AVGO 399.65 | 337.07 | 369.09; AMD 487.62 | 487.24 | 456.70; COP 135.37 | 138.58 | 126.46; CVX 208.50 | 214.59 | 198.98; PG 175.13 | 168.29 | 151.78; JNJ 256.17 | 267.14 | 252.99.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- BMO: none found. Wed AMC: no large caps (BLIN micro-cap miss). GSHD (time unconfirmed): rev $110.1M vs $108.1M, adj EPS $0.51 (-$0.07 miss).
+- News: Imperial board "minded to recommend" Altria/JT £30.2B bid (no firm offer); rare-earth miners lower pre-mkt on truce.
+- Week of 12/28: no large caps found.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(No entries today. Watchlist for Mon 12/28; CHOP sizing ≤15% ≈ $7.28k/position; re-stamp regime first.)*
+1. AVGO — WATCH (XLK): post-09:45 ET hold >$403 (20-day high), stop ~$375 (-7%), target ~$459 (2:1), 18sh ≈ $7.25k. Catalyst: Erste upgrade 12/23 + truce extension. regime check: PASS on size, FAIL today — not triggered; RSI 67, ~19% above 50DMA, chip-bill decision pending.
+2. META — WATCH (XLC): post-09:45 ET hold >$737 (20-day high), stop ~$685 (-7%), target ~$840 (2:1), 9sh ≈ $6.6k; or pullback $706–716, stop ~$661, target ~$811, 10sh ≈ $7.1k. regime check: PASS on size, FAIL today — not triggered; Class C stock dividend (charter 1/19, record date unset) is a weak catalyst; earnings 1/27 est.
+3. AMD — WATCH (XLK): closed $0.38 above 50DMA but below $490 re-arm. Re-arm on close >$490 + chip-bill clarity; stop ~$456 (-7%), target ~$558 (2:1), 14sh ≈ $6.9k. Catalyst: CES 1/5 (unconfirmed time). regime check: FAIL (not re-armed).
+4. COP — WATCH (XLE): breakout >$139.6, stop ~$130 (-7%), target ~$159 (2:1), 52sh ≈ $7.3k; or pullback $130–133. regime check: FAIL on checklist — below 50DMA, headline-driven oil.
+5. CVX close >$215 / PG close >$178.24 / JNJ close >$267.5 — WATCH. regime check: FAIL (-3.0% / -1.7% / -4.2% below).
+
+### Risk Factors
+- Chip bill sign/veto due ~Jan 1–2: gap risk either way for AVGO/AMD.
+- Gulf tanker strikes over a 3-day market closure; oil tail.
+- 10Y >5%, Jan hike ~85% priced; SPY still below 50DMA and 200DMA.
+- Half-day, thin liquidity; breakouts today unreliable.
+- Process: market-open cron fires 08:47 ET (pre-bell), midday has no entry step — post-09:45 confirms can't execute, so Mon setups can't trade until moved to 14:47 UTC.
+- Data: Tavily 432 again — all research via WebSearch/WebFetch; IEX SPY quote one-sided ($706.60/$750.38), not usable.
+
+### Decision
+HOLD. Half-day before 3-day closure, no trigger hit, no-entry rule applies. Next entry window Mon 12/28. Patience > activity.
