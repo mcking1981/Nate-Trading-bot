@@ -2308,3 +2308,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes): SPY ~$732.9 (~+0.6% vs Tue $728.70), ~-1.0% vs 50DMA and ~$7.6 above the ~$725.3 BEAR line — CHOP holding. META ~$729.5 below $736 breakout and above $706–716 pullback zone; COP ~$135.4 between $130–133 pullback and $139.6 breakout; AMD ~$481 below ~$490 re-arm; PG ~$175.1 below $178.24; JNJ ~$257 (wide quote) below $267.5; AVGO ~$396 (wide quote), no trigger set; CVX quote too wide to use. Core PCE/GDP prints not checked this run. Day P&L vs logged 12/22 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21: 0 of 2 CHOP new-trade slots used — final (no Thu/Fri entries: Thu 1pm close, Fri closed). Tomorrow: monitor only. Mon 12/28: re-stamp regime, new week's slots open; next realistic entry window. Fix market-open cron to 14:47 UTC (still firing pre-bell) + Tavily 432. Patience > activity.
 
 ---
+
+### Dec 24 — EOD Snapshot (Day 210, Thursday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY -0.64% vs 50DMA $739.20 at Wed close, VIX 15.63 — per Dec 24 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Half-day (1pm ET close); snapshot ~15:07 ET, after close. All IEX quotes one-sided/wide at 13:00 ET (SPY $714.53/$758.79) — no usable closes, so today's SPY move and watchlist triggers NOT checked. Day P&L vs logged 12/23 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/21 final: 0 of 2 CHOP new-trade slots used. Fri 12/25: market closed. Mon 12/28: re-stamp regime off Thu closes, new week's slots open; watch AVGO >$403, META >$737 (or $706–716 pullback), AMD close >$490, COP >$139.6, CVX >$215, PG >$178.24, JNJ >$267.5. Blocker: market-open cron still fires 08:47 ET (pre-bell), so post-09:45 confirms can't execute — move to 14:47 UTC before Mon. Fix Tavily 432. Patience > activity.
+
+---
