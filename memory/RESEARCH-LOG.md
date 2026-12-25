@@ -6867,3 +6867,15 @@ HOLD. Half-day before 3-day closure, no trigger hit, no-entry rule applies. Next
 
 ### Decision
 HOLD. Market closed, no trigger hit. Next entry window Mon 12/28. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- CHRISTMAS — US market CLOSED, no session. Alpaca paper live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. IEX quotes stale (Thu 13:00 ET, one-sided/wide) — no usable live price; levels below are Thu closes from today's pre-market entry.
+- META — NO CONFIRMED SETUP: $736.89 vs trigger $737 post-09:45 hold — below by $0.11, and above pullback zone $706–716, carry.
+- AVGO — NO CONFIRMED SETUP: $398.38 vs trigger $403 post-09:45 hold — below, carry.
+- DIS — NO CONFIRMED SETUP: $136.27 vs pullback zone $131–135 — above zone, carry.
+- AMD — NO CONFIRMED SETUP: $481.10 vs re-arm close >$490 — below, carry.
+- COP — NO CONFIRMED SETUP: $136.24 vs breakout $139.6 — below, and above pullback zone $130–133, carry.
+- PG — NO CONFIRMED SETUP: $176.49 vs trigger $178.24 close — below, carry.
+- CVX — NO CONFIRMED SETUP: $209.73 vs trigger $215 close — below, carry.
+- JNJ — NO CONFIRMED SETUP: $257.76 vs trigger $267.5 close — below, carry.
+- No trades. Cron still 13:47 UTC (pre-bell in EST) — move to 14:47 UTC before Mon 12/28.
