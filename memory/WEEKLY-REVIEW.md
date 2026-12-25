@@ -1120,3 +1120,60 @@ No rule changes this week — performance within thresholds. CHECK A: not trigge
 - Holiday-thin week (Christmas Fri closed, Thu half-day): enter Mon-Wed only; fix Tavily 432 + market-open cron ≥09:45 ET
 
 ### Overall Grade: D+
+
+
+---
+
+## Week ending 2026-12-25
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $48,502.77 (Mon 12/21 = Fri 12/18 close) |
+| Ending portfolio | $48,502.77 (Fri 12/25, Alpaca equity; 100% cash; market closed, last session Thu 12/24) |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week | +1.78% (SPX 7,301.33 Fri 12/18 -> 7,430.93 Thu 12/24, Yahoo closes; 12/18 matches FRED) |
+| Bot vs S&P | -1.78% |
+| Dominant regime | CHOP (5/5 stamps Mon-Fri; SPY -1.7% to +0.2% vs 50DMA ~$739-742; VIX 17.6 -> 14.8) |
+| Trades | 0 new, 0 closed (W:0 / L:0 / open:0) |
+| Win rate | N/A (no closed trades) |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|
+| — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| — | — | — | — | Flat, 100% cash, 0 open orders |
+
+### What Worked
+- AMD skipped: Mon traded in the $494–500 pullback zone, Tue low $463 (below planned ~$477 stop) on chip export bill — avoided ~-5% loss
+- 50DMA recomputed from daily closes ($742 vs stale ~$753.9) — regime moved BEAR->CHOP on real data
+- High-beta/momentum names (META, AVGO, AMD) added to watchlist per last week's adjustment
+- Holiday rule honored: no Thu/Fri entries; zero drawdown
+
+### What Didn't Work
+- 0% deployed vs 60% CHOP target; 0/2 slots used — lagged S&P by 1.78%, 2nd straight lagging week
+- No run could enter: market-open fired 08:47 ET (pre-bell) every session, midday has no entry step (8th week flagged)
+- META rallied $712.46 -> $736.89 (+3.4%) without us: Wed high $737.00 failed to hold >$736; Thu high $744.64 cleared $737 but was a no-entry day
+- Tavily 432 on every run — all research on WebSearch/Yahoo fallback
+
+### Key Lessons
+- Process, not just patience, is keeping the bot in cash: post-09:45 confirm triggers are unexecutable on the current schedule
+- Breakout-only triggers at 20-day highs miss steady grinds; pair with reachable pullback levels
+- Last week's S&P corrected: SPX 12/18 close 7,301.33 (not ~7,294.20) = +3.33% -> bot vs S&P -3.52%, not ~-3.4%
+
+### Rule Changes This Week
+No rule changes this week — performance within thresholds. CHECK A: not triggered — last week lagged by 3.52% (>2%), this week by 1.78% (<2%); both must exceed 2%. CHECK B: not applicable (underperformed). CHECK C: no trades closed; Staples still 1 loss (WMT), needs 2 consecutive. Avoid Sectors block empty, nothing expired to remove.
+
+### Adjustments for Next Week
+- Mon 12/28 re-stamp (BEAR line ~$723.8, BULL line ~$753.4); if CHOP, 2 slots ≤15% (~$7.28k): META >$737 hold or DIS $131–135 pullback (not both), AVGO >$403 hold
+- Owner action: move market-open cron 13:47 -> 14:47 UTC — until then conditional entries cannot execute
+- Chip bill signing + Wed FOMC minutes = gap risk; Fri 1/1 closed — enter Mon-Wed only
+
+### Overall Grade: D+
