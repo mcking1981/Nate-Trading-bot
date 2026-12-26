@@ -2330,3 +2330,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Christmas — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/24); 0 positions, 0 open orders. Day P&L vs logged 12/24 equity $48,502.77. Phase P&L uses $50,000 start. Week of 12/21 final: 0 of 2 CHOP new-trade slots used. Mon 12/28: re-stamp regime (BEAR line ~$723.8, BULL line ~$753.4), new week 0/2 slots; closest triggers on Thu closes: META $736.89 vs >$737 hold, AVGO $398.38 vs >$403 hold, DIS $136.27 vs $131–135 pullback (META or DIS, not both). Blocker: market-open cron still fires 08:47 ET (pre-bell), so post-09:45 confirms can't execute — move to 14:47 UTC before Mon. Fix Tavily 432. Patience > activity.
 
 ---
+
+### Dec 26 — EOD Snapshot (Day 212, Saturday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY +0.22% vs 50DMA $738.61 at Thu close $740.23, VIX 14.82 — per Dec 26 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** Saturday — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/25); 0 positions, 0 open orders. Day P&L vs logged 12/25 equity $48,502.77. Phase P&L uses $50,000 start. Week of 12/21 final: 0 of 2 CHOP new-trade slots used. Mon 12/28: re-stamp regime (BEAR line ~$723.8, BULL line ~$753.4), new week 0/2 slots; first choice DIS (pullback $131–135 or hold >$136.64), then META >$737 (one XLC name only), AVGO >$403. Weekend gap risk: Gulf/oil, chip bill + Beijing response. Blocker: per logs market-open cron fires 08:47 ET (pre-bell), so post-09:45 confirms can't execute — move to 14:47 UTC before Mon. Fix Tavily 432. Patience > activity.
+
+---
