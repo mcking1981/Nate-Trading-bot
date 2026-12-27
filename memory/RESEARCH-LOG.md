@@ -6931,3 +6931,54 @@ HOLD. Market closed, no trigger hit. Next entry window Mon 12/28. Patience > act
 
 ### Decision
 HOLD. Weekend — market closed, no trigger hit. Next entry window Mon 12/28. Patience > activity.
+
+## 2026-12-27 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: +0.22% (Thu close $740.23; 50DMA $738.61, 200DMA $737.04, self-computed from Yahoo closes; BEAR line ~$723.8, BULL line ~$753.4) | VIX: 14.82 (Thu close)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. SUNDAY — market closed; levels are Thu 12/24 closes, unchanged from 12/26 entry. Mon 12/28 re-stamp governs; new week 0/2 slots.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (balance as-of 12/25)
+
+### Macro (Sub-agent 1 synthesis)
+- Last session Thu 12/24: SPY +0.79%, ES last $7,490.25; futures reopen today 18:00 ET.
+- Oil settles Thu: WTI $80.93, Brent $90.80. Sat on-chain quotes ~$81.24 / $91.05 (thin, unofficial). DXY ~106.1. 10Y 5.03%.
+- Gulf NEW: UKMTO — projectile hit tanker 69nm NE of Jubail Sat 22:45 GMT (fire, crew safe), second hit in 2 days. Iran navy + IRGC claim 2 tankers mined each on Sun (unverified, may overlap). Iran security chief vows revenge on US.
+- Chip export bill: Trump pledged Thu to sign; signing NOT confirmed (last check 12/26). Beijing threatens "resolute countermeasures"; no action found.
+- Jan 26–27 hike odds ~80–83% (12/23 or later, secondary source). No weekend Fed news found.
+- Wk 12/28 (ET): Mon goods trade 08:30 (cons ~-$146–148B), Dallas Fed 10:30, 2Y/5Y auctions 13:00; Tue Case-Shiller 09:00, 7Y auction 13:00; Wed Chicago PMI 09:45 (cons ~56, prior 57.4), FOMC minutes 14:00; Thu claims 08:30 (cons 185–190k); Fri closed.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/24, price-only, self-computed): XLE +38.9, XLV +17.2, XLK +16.4, XLP +14.6, XLRE +11.9; laggards XLY -0.3, XLC +0.3, XLU +2.3. SPY +8.6.
+- 5 days: XLC +6.2, XLE +5.8, XLI +3.7, XLF +3.4; laggards XLP +1.1, XLK +1.3. SPY +2.9.
+- Strongest: XLC (above both DMAs). Second: XLE (2% below 50DMA).
+- Thu close | 50DMA | 200DMA: META 736.89 | 648.90 | 629.67; DIS 136.27 | 121.81 | 106.95; XOM 160.16 | 166.05 | 157.69; AVGO 398.38 | 338.11 | 369.38; AMD 481.10 | 485.44 | 458.08; COP 136.24 | 138.45 | 126.56.
+- News: DIS — Doomsday 2nd weekend est. $122M, ~$642M domestic (~67% drop from $365M opening = mixed). GOOGL — Baird 2027 "best idea" 12/25. Nothing new on META, COP, XOM, CVX, PG, JNJ.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Sunday — none. 12/24–27: no large-cap reports, pre-announcements or large-cap M&A found.
+- Wk 12/28: no confirmed large caps. Wk 1/4 (company-announced): RPM Tue 1/5 BMO; CAG, CALM, MSM Wed 1/6 BMO; STZ, JEF Wed AMC; SNX, LW, AYI, CMC Thu 1/7 BMO.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(No entries today — market closed. Watchlist for Mon 12/28; ≤15% ≈ $7.28k/position; re-stamp regime first. Max one XLC name.)*
+1. DIS — WATCH, first choice (XLC): 3 PT raises 12/23, Doomsday box office (mixed). Pullback $131–135, stop ~$123.7 (-7%), target ~$151.6 from $133 (2:1), 54sh ≈ $7.2k; or post-09:45 ET hold >$136.64, stop ~$127.1 (-7%), target ~$155.7 (2:1), 53sh ≈ $7.2k. regime check: PASS on size, FAIL today — not triggered; if it gaps down on the 67% drop, wait for $131 to hold.
+2. META — WATCH (XLC): post-09:45 ET hold >$737, stop ~$685 (-7%), target ~$840 (2:1), 9sh ≈ $6.6k; or pullback $706–716, stop ~$661, target ~$811, 10sh ≈ $7.1k (preferred). regime check: PASS on size, FAIL today — not triggered; no new catalyst, targets above 52w high ~$779.8.
+3. AVGO — WATCH (XLK): post-09:45 ET hold >$403, stop ~$375 (-7%), target ~$459 (2:1), 18sh ≈ $7.25k. Catalyst: Erste upgrade. regime check: PASS on size, FAIL today — not triggered (-1.1%); chip bill + Beijing risk.
+4. AMD — WATCH (XLK): re-arm on close >$490 + chip-bill clarity. regime check: FAIL (-1.8%, below 50DMA).
+5. COP — WATCH (XLE): breakout >$139.6, stop ~$130 (-7%), target ~$159 (2:1), 52sh ≈ $7.3k; or pullback $130–133. regime check: FAIL — below 50DMA, no company catalyst; do not chase a Gulf gap-up.
+6. XOM — WATCH (XLE): reclaim >$166.05 (50DMA), stop ~$154.4 (-7%), target ~$189 (2:1), 43sh ≈ $7.1k. regime check: FAIL (-3.5% below trigger).
+7. PG close >$178.24 / CVX close >$215 / JNJ close >$267.5 — WATCH. regime check: FAIL (-1.0% / -2.5% / -3.6% below).
+
+### Risk Factors
+- Gulf escalating over weekend: oil/ES gap risk at 18:00 ET reopen tonight.
+- Chip bill signing + Beijing retaliation: gap risk for AVGO/AMD.
+- 10Y >5%, Jan hike ~80%+ priced; Wed FOMC minutes = hawkish-surprise risk.
+- XLC names extended; holiday-thin week, enter Mon–Wed only.
+- Process: per logs market-open cron fires 08:47 ET (pre-bell), midday has no entry step — Mon post-09:45 confirms can't execute until moved to 14:47 UTC.
+- Data: Tavily 432 again — all research via WebSearch/WebFetch/Yahoo.
+
+### Decision
+HOLD. Sunday — market closed, no trigger hit. Next entry window Mon 12/28. Patience > activity.
