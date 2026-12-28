@@ -6982,3 +6982,56 @@ HOLD. Weekend — market closed, no trigger hit. Next entry window Mon 12/28. Pa
 
 ### Decision
 HOLD. Sunday — market closed, no trigger hit. Next entry window Mon 12/28. Patience > activity.
+
+
+## 2026-12-28 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -0.32% (pre-mkt $736.23 at 05:00 ET; Thu close $740.23 = +0.22%; 50DMA $738.61, 200DMA $737.04, self-computed from Yahoo closes; BEAR line ~$723.8, BULL line ~$753.4) | VIX: 17.19 (04:47 ET; Thu close 14.82)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. New week 0/2 slots used.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (balance as-of 12/25)
+
+### Macro (Sub-agent 1 synthesis)
+- Futures ~04:52 ET: ES 7,456 (-0.5%), NQ 27,980.5 (-1.0%). Drivers: US strikes on Cuba, chip bill, OpenAI miss.
+- Oil: WTI ~$81.2 (+0.3%); Brent $90.59 (-0.2%, Reuters 02:28 ET; Yahoo front-month shows $88.55, likely contract roll). DXY 106.38. 10Y 5.02%.
+- Chip export bill: Trump will let it become law UNSIGNED (~Jan 1). China weighing rare-earth curbs; reports conflict on whether rules were already tightened.
+- Gulf: Iran claims 4 tankers mined Sat (unverified); threat level "severe". Vance proposed direct talks, no Tehran reply.
+- Jan hike odds ~85%; no new Fed news.
+- Today (ET): goods trade 08:30 (cons -$145.8B, prior -$149.7B), Dallas Fed 10:30, 2Y/5Y auctions 13:00. Tue: Case-Shiller, confidence, 7Y. Wed: Chicago PMI 09:45, FOMC minutes 14:00. Thu: claims. Fri closed.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/24, price-only): XLE +38.9, XLV +17.2, XLK +16.4, XLP +14.6, XLRE +11.9; laggards XLY -0.3, XLC +0.3, XLU +2.3. SPY +8.6.
+- 5 days: XLC +6.2, XLE +5.8, XLI +3.7, XLF +3.4; laggards XLP +1.1, XLK +1.3. SPY +2.9.
+- Pre-mkt rotation: XLK -1.7%; XLP +0.8%, XLE +0.7%, XLV +0.5%.
+- Strongest: XLC (above both DMAs). Second: XLE (2.1% below 50DMA at Thu close).
+- Pre-mkt | 50DMA | 200DMA: DIS 135.94 | 121.81 | 106.95; META 727.75 | 648.90 | 629.67; AVGO 392.88 | 338.11 | 369.38; AMD 468.21 | 485.44 | 458.08; COP 137.10 | 138.45 | 126.56; XOM 161.91 | 166.05 | 157.69; CVX 211.38 | 214.35 | 199.07; PG 177.38 | 168.69 | 151.89; JNJ 259.74 | 267.22 | 253.06.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- No large caps today; only unconfirmed small/micro caps. No confirmed notable reports this week.
+- Since Thu close: no public-company results found. OpenAI reportedly missed internal Q4 targets (FT, secondhand): CRWV -5.6%, NBIS -5.1%, ORCL -3.6% pre-mkt.
+- Defense up on Cuba strikes: LMT +1.6%, NOC +1.5%, RTX +1.4%. No new large-cap M&A found.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(≤15% ≈ $7.28k/position; live confirm post-09:45 ET only. Max one XLC name.)*
+1. DIS — first choice (XLC): PT raises (Needham $160, Goldman $155), Doomsday led again (~$118M reported holiday weekend). Pullback $131–135, stop ~$123.7 (-7%), target ~$151.6 from $133 (2:1), 54sh ≈ $7.2k; or hold >$136.64, stop ~$127.1 (-7%), target ~$155.7 (2:1), 53sh ≈ $7.2k. regime check: PASS on size; NOT TRIGGERED — $135.94 sits between the two.
+2. PG — WATCH (XLP): BofA Buy, PT raised to $205. Close >$178.24, stop ~$165.8 (-7%), target ~$203.2 (2:1), 40sh ≈ $7.1k. regime check: PASS on size; NOT TRIGGERED (-0.5%); XLP is a 5-day laggard, Staples already 1 loss (WMT).
+3. META — WATCH (XLC): pullback $706–716, stop ~$661, target ~$811 from $711 (2:1), 10sh ≈ $7.1k (preferred); or hold >$737, stop ~$685, target ~$840, 9sh ≈ $6.6k. regime check: PASS on size; NOT TRIGGERED, no new catalyst.
+4. XOM — WATCH (XLE): reclaim >$166.05, stop ~$154.4 (-7%), target ~$189 (2:1), 43sh ≈ $7.1k. regime check: NOT TRIGGERED (-2.5%).
+5. COP — WATCH (XLE): breakout >$139.6, stop ~$130 (-7%), target ~$159 (2:1), 52sh ≈ $7.3k; or pullback $130–133. regime check: NOT TRIGGERED — below 50DMA, no company catalyst.
+6. AVGO — STAND ASIDE (XLK): >$403 hold trigger -2.5% away; chip bill, OpenAI/AI-spend worry, Barclays lease-backstop note. AMD — FAIL, below 50DMA, chip bill; re-arm close >$490.
+7. CVX close >$215 / JNJ close >$267.5 — WATCH, not triggered (-1.7% / -2.9%).
+
+### Risk Factors
+- SPY slipping back below 50DMA and 200DMA pre-mkt; VIX +2.4 pts.
+- China retaliation (rare earths) before ~Jan 1 chip-bill effective date.
+- Cuba strikes + Gulf tanker attacks: two live geopolitical fronts; talks headline can hit oil either way.
+- 10Y >5%; Wed FOMC minutes = hawkish risk. Thin week, enter Mon–Wed only.
+- Process: per logs market-open cron fires 08:47 ET (pre-bell), midday has no entry step — post-09:45 confirms can't execute until moved to 14:47 UTC.
+- Data: Tavily 432 again — all research via WebSearch/WebFetch/Yahoo.
+
+### Decision
+HOLD. No trigger hit, risk-off open. DIS is the only near-term candidate, on live post-09:45 ET confirm. Patience > activity.
