@@ -2352,3 +2352,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** Sunday — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/25); 0 positions, 0 open orders. Day P&L vs logged 12/26 equity $48,502.77. Phase P&L uses $50,000 start. Week of 12/21 final: 0 of 2 CHOP new-trade slots used. Mon 12/28: re-stamp regime (BEAR line ~$723.8, BULL line ~$753.4), new week 0/2 slots; first choice DIS (pullback $131–135 or hold >$136.64), then META >$737 (one XLC name only), AVGO >$403. Gap risk at 18:00 ET futures reopen (not checked, run is pre-reopen): Gulf tanker attacks/oil, chip bill + Beijing response. Blocker: per logs market-open cron fires 08:47 ET (pre-bell), so post-09:45 confirms can't execute — move to 14:47 UTC before Mon. Fix Tavily 432. Patience > activity.
 
 ---
+
+### Dec 28 — EOD Snapshot (Day 214, Monday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY -0.32% vs 50DMA $738.61 pre-mkt, VIX 17.19 — per Dec 28 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:06 ET (pre-close IEX quotes, not closes): SPY ~$738.5 (~-0.2% vs Thu $740.23), roughly on its 50DMA — CHOP holding. No trigger hit at snapshot: AVGO ~$401.1 vs >$403 hold (closest); META ~$729.6 between $706–716 pullback and >$737; PG ~$175.7 below $178.24; AMD ~$477.5 below $490; COP ~$137.3 below $139.6; XOM ~$161.1 below $166.05; JNJ ~$260.1 below $267.5. DIS and CVX quotes too wide to use (DIS $135.65 at 09:48 ET, just above $131–135 pullback). Day P&L vs logged 12/27 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/28: 0 of 2 CHOP new-trade slots used; entries Tue–Wed only (Fri closed). Tomorrow: re-stamp regime; DIS pullback $131–135 or hold >$136.64 first, then META >$737 (one XLC name only); Case-Shiller, confidence, 7Y. Market-open run fired pre-bell again but held to 09:48 ET and did a live check; still move cron to 14:47 UTC. Fix Tavily 432. Patience > activity.
+
+---
