@@ -7048,3 +7048,16 @@ HOLD. No trigger hit, risk-off open. DIS is the only near-term candidate, on liv
 - CVX — NO CONFIRMED SETUP: $211.38 vs $215 close — below, carry.
 - JNJ — NO CONFIRMED SETUP: $259.74 vs $267.5 close — below, carry.
 - No trades pre-bell. Same run re-checks live after 09:45 ET.
+
+### Market-Open Check — 09:48 ET (live, post-bell; same run held past 09:45)
+- Alpaca paper: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. SPY $735.58. Prices = Yahoo 1-min last (IEX quotes too wide on most names, incl. DIS $128.73/$136.50).
+- DIS — NO CONFIRMED SETUP: $135.65 (range $135.28–136.02) vs pullback $131–135 / hold >$136.64 — between, missed zone by $0.28 at the low, carry.
+- PG — NO CONFIRMED SETUP: $176.24 vs $178.24 close — below, carry.
+- META — NO CONFIRMED SETUP: $725.73 vs $737 hold — below, and above pullback $706–716, carry.
+- XOM — NO CONFIRMED SETUP: $161.09 vs $166.05 — below, carry.
+- COP — NO CONFIRMED SETUP: $137.58 vs $139.6 — below, and above pullback $130–133, carry.
+- AVGO — NO CONFIRMED SETUP: $396.44 vs $403 hold — below, stand aside.
+- AMD — NO CONFIRMED SETUP: $469.76 vs $490 close — below, carry.
+- CVX — NO CONFIRMED SETUP: $211.67 vs $215 close — below, carry.
+- JNJ — NO CONFIRMED SETUP: $258.71 vs $267.5 close — below, carry.
+- No trades. HOLD. Cron still 13:47 UTC — move to 14:47 UTC (EST).
