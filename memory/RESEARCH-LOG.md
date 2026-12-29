@@ -7061,3 +7061,56 @@ HOLD. No trigger hit, risk-off open. DIS is the only near-term candidate, on liv
 - CVX — NO CONFIRMED SETUP: $211.67 vs $215 close — below, carry.
 - JNJ — NO CONFIRMED SETUP: $258.71 vs $267.5 close — below, carry.
 - No trades. HOLD. Cron still 13:47 UTC — move to 14:47 UTC (EST).
+
+## 2026-12-29 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -0.04% (pre-mkt $737.66 at 05:03 ET; Mon close $738.58 = +0.09%; 50DMA $737.95, 200DMA $737.40, self-computed from Yahoo closes; BEAR line ~$723.2, BULL line ~$752.7) | VIX: 15.85 (04:49 ET; Mon close 15.43)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. Week 0/2 slots used; Tue–Wed are the last entry days.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (balance as-of 12/28)
+
+### Macro (Sub-agent 1 synthesis)
+- Futures ~04:54 ET: ES 7,470.5 (-0.1%), NQ 28,112.5 (-0.3%). Drivers: geopolitics, weak tech.
+- Oil: WTI $80.91 (+1.3%). Brent sources conflict: Yahoo $88.90 (likely contract roll) vs ~$91 Trading Economics. DXY 106.42. 10Y 5.04% Mon close (TE shows 5.10%, unresolved).
+- Gulf: UKMTO says 2 tankers hit off Oman Mon, 1 injured. Vance talks offer still unanswered (Reuters, secondhand).
+- Cuba: US struck Havana site ~02:00 ET Mon; Cuba cut ties. No new strikes or retaliation reported as of 03:30 ET Tue.
+- Chip export bill: becomes law Jan 1 unsigned. China weighing rare-earth ban (Reuters 12/23); no action found since.
+- Mon data: Nov goods deficit $162.7B vs $146.0B est (worse). Dallas Fed -1.9 vs 6.8 prior. Jan hike odds >80% (secondary source).
+- Today (ET): Case-Shiller + FHFA HPI 09:00, $44B 7Y auction (time unconfirmed). Consumer confidence NOT today (released 12/22, 92.2) — corrects prior entries. Wed: Chicago PMI 09:45 (cons 56.1), FOMC minutes 14:00. Thu: claims 08:30 (cons 189–190k). Fri closed.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/28, price-only, self-computed): XLE +39.3, XLV +17.2, XLK +16.2, XLP +14.9, XLRE +12.0; laggards XLY -0.8, XLC -0.6, XLF/XLU +2.2. SPY +8.3.
+- 5 days: XLE +3.8, XLC +2.6, XLI +2.2, XLRE +2.0; laggards XLK -0.6, XLP +0.2. SPY +1.5.
+- Strongest: XLE 5d (still 1.6% below 50DMA); XLC (8.4% above 50DMA, -0.9% Mon).
+- Mon close | 50DMA | 200DMA: DIS 135.30 | 122.31 | 107.13; AVGO 404.12 | 339.31 | 369.72; META 729.11 | 648.75 | 630.12; AMD 484.13 | 483.88 | 459.51; COP 137.63 | 138.37 | 126.65; XOM 161.40 | 165.78 | 157.73; CVX 213.21 | 214.23 | 199.15; PG 175.35 | 169.05 | 152.02; JNJ 259.13 | 267.33 | 253.15; GE 359.23 | 325.65 | 325.22.
+- Pre-mkt: DIS 134.85 (04:31 ET), AVGO 403.10, META 726.63, XOM 161.80, COP 138.00 (04:05 ET).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Pre-market today / after-hours Mon: no large-cap reports found; unconfirmed micro-caps only.
+- No large-cap pre-announcements or M&A found (coverage thin). No large caps found for rest of week.
+- MU fell Mon: Pentagon moving to drop CXMT from 1260H list + chip bill.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(≤15% ≈ $7.28k/position; live confirm post-09:45 ET only. Max one XLC name.)*
+1. DIS — CONDITIONAL BUY (XLC): catalyst 12/23 PT raises (Needham $160, Goldman $155, Guggenheim $145) + Doomsday ~$1.54B worldwide. Pullback zone $131–135 now in play ($134.85 pre-mkt). Enter if live price post-09:45 ET is inside $131–135 and SPY >$723.2: 53sh ≈ $7.15k at $134.85, -7% cut ~$125.4, 10% GTC trail, target ~$153.7 (2:1). Alt: hold >$136.64, 53sh, cut ~$127.1, target ~$155.7. Below $131 = skip. regime check: PASS. Negatives: 2nd weekend -68%, extended, target above 52w high $136.64.
+2. AVGO — STAND ASIDE (XLK): closed $404.12, over $403 trigger ($403.10 pre-mkt), but fails "sector in momentum" (XLK -0.6% 5d, below 50DMA). Chip law Jan 1, Barclays lease-backstop note, CEO sale ~$17.2M; vs Erste upgrade 12/23. Do NOT enter on trigger alone. Re-arm: XLK >$168.6 (50DMA) with AVGO >$403. regime check: PASS on size, FAIL checklist.
+3. META — WATCH (XLC, only if DIS not taken): pullback $706–716, cut ~$661, target ~$811 from $711 (2:1), 10sh ≈ $7.1k; or hold >$737, cut ~$685, target ~$840, 9sh ≈ $6.6k. regime check: NOT TRIGGERED; no positive catalyst (Dutch glasses-sales halt).
+4. COP — WATCH (XLE): breakout >$139.6, cut ~$130, target ~$159 (2:1), 52sh ≈ $7.3k; or pullback $130–133. regime check: NOT TRIGGERED (-1.1%); below 50DMA, no company catalyst.
+5. CVX close >$215 / XOM reclaim >$165.8 (50DMA) — WATCH (XLE). NOT TRIGGERED (-0.8% / -2.4%); oil-driven only.
+6. GE — NEW WATCH (XLI): breakout >$361.61, cut ~$336.3 (-7%), target ~$412 (2:1), 20sh ≈ $7.2k. regime check: NOT TRIGGERED (-0.7%); EVA engine order 12/23 unverified, GE9X fix reportedly failed; target above 52w high $388.84. Needs a verified catalyst first — do not enter today.
+7. PG close >$178.24 / JNJ close >$267.5 / AMD close >$490 — WATCH, not triggered (-1.6% / -3.1% / -1.2%).
+
+### Risk Factors
+- SPY sitting on both 50DMA and 200DMA — direction unresolved.
+- Jan 1 chip law + possible China rare-earth retaliation over the holiday close.
+- Cuba + Gulf: two live geopolitical fronts; oil can gap either way.
+- 10Y >5%; Wed FOMC minutes = hawkish risk one day after any entry today.
+- Process: market-open cron fires 08:47 ET (pre-bell); DIS can only fill if that run holds past 09:45 ET (as on 12/28) or cron moves to 14:47 UTC.
+- Data: Tavily 432 again — all research via WebSearch/WebFetch/Yahoo.
+
+### Decision
+TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >$136.64). All else HOLD. No confirm = no trade. Patience > activity.
