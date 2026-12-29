@@ -7114,3 +7114,12 @@ HOLD. No trigger hit, risk-off open. DIS is the only near-term candidate, on liv
 
 ### Decision
 TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >$136.64). All else HOLD. No confirm = no trade. Patience > activity.
+
+### Market-Open Check — 08:48 ET
+- Fired PRE-BELL again (13:47 UTC = 08:47 EST; open 09:30). Alpaca paper live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. SPY pre-mkt bid/ask $738.12/$738.19. Other IEX quotes stale (Mon close, one-sided/wide); levels below are from today's pre-market entry, not live.
+- DIS — NO CONFIRMED SETUP: $134.85 pre-mkt vs pullback $131–135 / hold >$136.64 — in zone pre-mkt, needs live confirm post-09:45 ET.
+- AVGO — NO ENTRY: $403.10 vs $403 — at trigger, but fails sector-momentum check; stand aside.
+- META — NO CONFIRMED SETUP: $726.63 vs $737 hold / $706–716 pullback — between, carry.
+- COP — NO CONFIRMED SETUP: $138.00 vs $139.6 / $130–133 pullback — between, carry.
+- CVX $213.21 (Mon close) vs $215 close; XOM $161.80 vs $165.8; GE $359.23 (Mon close) vs $361.61; PG $175.35 vs $178.24; JNJ $259.13 vs $267.5; AMD $484.13 vs $490 (Mon closes) — NO CONFIRMED SETUP, all below, carry.
+- No trades pre-bell. Same run re-checks live after 09:45 ET.
