@@ -7198,3 +7198,13 @@ TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >
 - DIS — NO CONFIRMED SETUP: $135.18 pre-mkt vs pullback $131–135 / hold >$136.64 — between, needs live confirm post-09:45 ET.
 - CVX $214.33 vs $215; COP $139.56 (Tue close) vs $139.6; META $717.50 vs $706–716 / >$737; AVGO $401.90 vs $403; GE $354.10 vs $361.61; XOM $162.10 vs $165.5; PG $175.31 vs $178.24; JNJ $259.80 vs $267.5; AMD $479.00 vs $490 — NO CONFIRMED SETUP, none in zone, carry. VLO — no entry today per plan.
 - Action: NONE. Holding for a live check after 09:45 ET.
+
+### Market-Open Check — 09:45 ET (live, post-bell; same run held past 09:45)
+- Alpaca paper: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. SPY $736.79, XLC $115.74, XLK $167.11. Prices = Yahoo 1-min last (IEX DIS quote too wide, $128.47/$135.93).
+- DIS — NO CONFIRMED SETUP: $135.87 (range $135.28–136.12) vs pullback $131–135 / hold >$136.64 — between, missed zone by $0.28 at the low; XLC $115.74 also below $115.79 condition. Carry.
+- CVX — NO CONFIRMED SETUP: $213.37 vs $215 — below, no catalyst, carry.
+- COP — NO CONFIRMED SETUP: $138.84 (high $139.35) vs $139.6 — below, and above pullback $130–133; no catalyst, carry.
+- META — NO CONFIRMED SETUP: $716.38 (low $712.00) vs pullback $706–716 / >$737 — $0.38 above zone after trading inside it earlier; no positive catalyst = checklist fail either way, carry.
+- AVGO — NO CONFIRMED SETUP: $399.73 vs $403 — below; XLK below $168.3 re-arm, stand aside.
+- GE $354.92 vs $361.61; XOM $161.86 vs $165.5; PG $175.40 vs $178.24; JNJ $260.37 vs $267.5; AMD $482.83 vs $490 — NO CONFIRMED SETUP, all below, carry. VLO $372.94 (-1.3%) — no trigger set, no entry today per plan.
+- Action: NONE. No trades, no Telegram.
