@@ -2374,3 +2374,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:07 ET (pre-close IEX quotes, not closes): SPY ~$736.1 (~-0.3% vs Mon $738.58), ~-0.3% vs 50DMA — CHOP holding, ~$13 above ~$723.2 BEAR line. COP ~$139.75 is just over its $139.6 breakout (+1.5% vs Mon) and back above its 50DMA $138.37, but has no company catalyst (checklist item) — not entered (EOD run does not trade). CVX ~$215.0 is right at its $215 close trigger. DIS $135.60/$136.60 (between $131–135 pullback and >$136.64). No trigger: AVGO ~$399.3 vs $403 (XLK ~$166.2 below $168.6 re-arm); META ~$722.0 between $706–716 and $737; XOM ~$163.2 below $165.8; AMD ~$477.4 below $490; JNJ ~$259.5 below $267.5. GE and PG quotes too wide to use. Day P&L vs logged 12/28 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/28: 0 of 2 CHOP new-trade slots used; Wed is last entry day (Fri closed). Tomorrow: re-stamp regime; DIS $131–135 or hold >$136.64 first; COP only if it holds >$139.6 and a catalyst is verified; Chicago PMI 09:45, FOMC minutes 14:00 ET. Market-open run fired pre-bell again but held to 09:46 ET and did a live check; still move cron to 14:47 UTC. Fix Tavily 432. Patience > activity.
 
 ---
+
+### Dec 30 — EOD Snapshot (Day 216, Wednesday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY -0.10% vs 50DMA $737.41 pre-mkt, VIX 15.65 — per Dec 30 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:07 ET (pre-close IEX quotes, not closes): SPY ~$727.7 (~-1.2% vs Tue $736.27), ~-1.3% vs 50DMA and only ~$5 above the ~$722.7 BEAR line — regime could flip. Cause of the drop not checked this run (FOMC minutes were due 14:00 ET). DIS quote too wide to use ($128.47/$134.66); its setup fails anyway: XLC ~$114.1 is below the $115.79 condition. META ~$700.4 (~-3.0%) fell through the $706–716 pullback zone; AVGO ~$392.4 below $403 (XLK ~$164.4 below $168.3 re-arm); COP ~$138.6 below $139.6; CVX ~$213.3 below $215; AMD ~$470.8 below $490; PG ~$174.0 below $178.24; JNJ ~$256.6 (wide quote) below $267.5. XOM and GE quotes too wide to use. Day P&L vs logged 12/29 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/28: 0 of 2 CHOP new-trade slots used — final (no Thu entries per plan; Fri closed). Tomorrow: monitor only; re-stamp regime (SPY close < ~$722.7 = BEAR), claims 08:30 ET. Jan 1 chip-law deadline falls on the holiday close. Next entry window Mon 1/4. Market-open run fired pre-bell again but held to 09:45 ET and did a live check; still move cron to 14:47 UTC. Fix Tavily 432. Patience > activity.
+
+---
