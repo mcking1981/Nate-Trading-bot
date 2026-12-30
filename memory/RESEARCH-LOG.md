@@ -7192,3 +7192,9 @@ TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >
 
 ### Decision
 TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >$136.64) with XLC >$115.79. All else HOLD. No confirm = no trade; no Thu entries. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- Fired PRE-BELL again (13:47 UTC = 08:47 EST; open 09:30). Alpaca paper live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. Levels below are from today's pre-market entry, not live.
+- DIS — NO CONFIRMED SETUP: $135.18 pre-mkt vs pullback $131–135 / hold >$136.64 — between, needs live confirm post-09:45 ET.
+- CVX $214.33 vs $215; COP $139.56 (Tue close) vs $139.6; META $717.50 vs $706–716 / >$737; AVGO $401.90 vs $403; GE $354.10 vs $361.61; XOM $162.10 vs $165.5; PG $175.31 vs $178.24; JNJ $259.80 vs $267.5; AMD $479.00 vs $490 — NO CONFIRMED SETUP, none in zone, carry. VLO — no entry today per plan.
+- Action: NONE. Holding for a live check after 09:45 ET.
