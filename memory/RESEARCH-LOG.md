@@ -7208,3 +7208,62 @@ TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >
 - AVGO — NO CONFIRMED SETUP: $399.73 vs $403 — below; XLK below $168.3 re-arm, stand aside.
 - GE $354.92 vs $361.61; XOM $161.86 vs $165.5; PG $175.40 vs $178.24; JNJ $260.37 vs $267.5; AMD $482.83 vs $490 — NO CONFIRMED SETUP, all below, carry. VLO $372.94 (-1.3%) — no trigger set, no entry today per plan.
 - Action: NONE. No trades, no Telegram.
+
+## 2026-12-31 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -1.18% (pre-mkt $728.01 at 05:01 ET; Wed close $729.61 = -0.96%; 50DMA $736.67, 200DMA $738.07, self-computed from Yahoo closes; BEAR line ~$721.9, BULL line ~$751.4) | VIX: 17.66 (04:47 ET; Wed close 16.82)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. Week 0/2 slots used; no Thu entries per weekly plan.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (paper endpoint, balance as-of 12/30)
+
+### Macro (Sub-agent 1 synthesis)
+- Futures 04:04 ET: ES 7,357 (-0.5%), NQ 27,676.5 (-0.5%), vs Yahoo 12/30 daily close. Wed: S&P 7,331.44 (-0.84%, 3rd straight loss), Nasdaq -0.83%.
+- FOMC minutes hawkish: almost all see further hikes as likely, some saw merit in 50bp; Jan hike odds ~85% (Yahoo Finance). AI and chip-bill worries also blamed.
+- Oil spiking: WTI $80.64 (+5.6%), Brent $88.89 (+2.1%) at 04:04 ET, vs Yahoo 12/30 close. NYT via Al Jazeera 12/31: Trump weighing new Iran strikes, no final decision; Iran's military claims 13 vessels hit mines in two days. Reverses Wed's -3.3% WTI drop on EIA crude +5.0M vs -2.1M est (secondary).
+- DXY 106.92. 10Y 5.06% Wed close.
+- Cuba: US strike 12/28; Trump "not finished" (secondary).
+- Chip export bill: Trump neither signs nor vetoes; becomes law Jan 1 (StockAnalysis 12/27). China threatens countermeasures, reportedly weighing rare-earth ban; none found enacted.
+- Wed data: Chicago PMI 53.9 vs 56.4 est, prior 57.4 (secondary recap).
+- Today (ET): claims 08:30 (prior 181K; consensus conflicts, 187K or 190K). Full NYSE session to 16:00 (secondary); bonds early close 14:00 recommended. Fri 1/1 closed.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- YTD (12/30, price-only, self-computed): XLE +40.2, XLV +16.7, XLK +14.8, XLP +13.4, XLRE +9.8; laggards XLC -2.7, XLY -1.4, XLU +0.7, XLF +1.2. SPY +7.0.
+- 5 days: XLE +2.0, XLV +1.2, XLI +0.9; laggards XLC -1.5, XLY -0.3, XLU -0.2. SPY +0.1.
+- Wed: all 11 sector ETFs fell; least bad XLV -0.6, XLY -0.6, XLK -0.6; worst XLB -1.7, XLU -1.4, XLC -1.3.
+- Strongest: XLE ($62.67 close vs 50DMA $63.13; pre-mkt $63.30 back above, on oil headlines). XLC has lost momentum (5d now worst).
+- Cybersecurity the bright spot Wed: PANW +3.0% (record high $535.85), CRWD +3.4%.
+- Wed close | 50DMA | 200DMA: DIS 134.86 | 123.31 | 107.49; AVGO 393.69 | 341.88 | 370.44; META 705.19 | 649.00 | 631.05; AMD 473.05 | 481.55 | 462.31; COP 138.39 | 138.10 | 126.82; XOM 161.81 | 165.13 | 157.79; CVX 213.12 | 213.80 | 199.33; PG 173.85 | 169.70 | 152.25; JNJ 257.93 | 267.50 | 253.31; GE 351.43 | 327.27 | 325.73; VLO 375.14 | 363.50 | 316.71; CRWD 272.10 | 240.87 | 194.55; ABT 111.44 | 106.12 | 100.58.
+- Pre-mkt (thin, 04:00–05:02 ET): COP 141.15, CVX 216.00, XOM 164.24, DIS 134.20, META 699.83, AVGO 390.60, AMD 468.55, CRWD 279.47, PANW 533.50, ABT 112.00; VLO, PG no print.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Pre-market today / after-hours Wed: no notable reports found (19 small names listed today, unverified).
+- No large-cap pre-announcements, guidance or M&A found in last 24h (limited search).
+- Ahead, company-announced: RPM Jan 5, CALM + CAG Jan 6, STZ Jan 6 after close, SNX + LW Jan 7.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(NO ENTRIES TODAY — all levels are for Mon 1/4, re-verify then. ≤15% ≈ $7.28k/position; live confirm post-09:45 ET. Max one name per sector.)*
+1. COP — WATCH (XLE): pre-mkt $141.15 is over $139.6 breakout, but on oil headlines only; director sold $3.2M at ~$139.31 (Investing.com 12/30), no company catalyst = checklist fail. If held >$139.6 Mon with a verified catalyst: cut ~$130, target ~$159 (2:1), 52sh ≈ $7.3k. regime check: PASS on size, FAIL checklist.
+2. CVX — WATCH (XLE): needs close >$215 (pre-mkt $216.00, Wed close $213.12); no company catalyst found. regime check: NOT TRIGGERED on close, FAIL checklist.
+3. CRWD — NEW WATCH (cybersecurity/XLK): catalyst = cyberattack/Gemini code-theft demand theme (sales link unproven). Breakout >$281, cut ~$261.3 (-7%), target ~$320.3 (2:1), 25sh ≈ $7.0k. regime check: NOT TRIGGERED ($279.47 pre-mkt); XLK $165.25 below 50DMA $167.87; target above 52w high $286.99.
+4. ABT — NEW WATCH (XLV): catalyst Medicare raised Cologuard Plus payment (TheStreet 12/30, single source, verify at CMS/company). Breakout >$113.34, cut ~$105.4, target ~$129.2 (2:1), 64sh ≈ $7.3k. regime check: NOT TRIGGERED (-1.7% at close); XLV 5d second-best but below 50DMA.
+5. DIS — WATCH (XLC): $134.20 pre-mkt is inside $131–135, but XLC $114.50 fails the $115.79 condition, sector momentum gone, no news found 12/29–31. Re-arm: XLC >$115.79. regime check: PASS on size, FAIL checklist.
+6. META — DROP pullback plan: $705.19 close is through the $706–716 zone (pre-mkt $699.83); AI chief apology over leaked remarks (Invezz 12/30), no positive catalyst. Only >$737 stays.
+7. AVGO — STAND ASIDE (XLK): $393.69 vs $403; chip law live Fri. Re-arm: XLK >$167.9 (50DMA) with AVGO >$403.
+8. PANW — WATCH only: record-high extension (31% above 50DMA), StoneX downgrade. No level set.
+9. GE >$361.61 / XOM >$165.2 (50DMA) / PG close >$178.24 / JNJ close >$267.5 / AMD close >$490 / VLO (no catalyst found, no level) — WATCH, not triggered.
+
+### Risk Factors
+- SPY only ~0.8% above BEAR line (~$721.9); a close below flips Mon to 2 positions / 10% / 1 trade.
+- Possible Iran strikes over a 3-day close (Fri–Sun): oil can gap either way; energy pop is headline-driven and reversible.
+- Chip law effective Jan 1 + possible China rare-earth response while US market is closed.
+- Hawkish Fed: ~85% Jan hike odds, 10Y >5%.
+- Year-end thin liquidity; pre-mkt prints unreliable.
+- Process: market-open cron fires 08:47 ET (pre-bell) — move to 14:47 UTC before Mon 1/4.
+- Data: Tavily 432 again — all research via WebSearch/WebFetch/Yahoo.
+
+### Decision
+HOLD — no entries today (3-day weekend gap risk, no idea passes the full checklist). Mon 1/4: re-stamp regime, new week 0/2 slots. Patience > activity.
