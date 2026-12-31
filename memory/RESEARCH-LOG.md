@@ -7267,3 +7267,7 @@ TRADE (conditional) — DIS only, live post-09:45 ET confirm in $131–135 (or >
 
 ### Decision
 HOLD — no entries today (3-day weekend gap risk, no idea passes the full checklist). Mon 1/4: re-stamp regime, new week 0/2 slots. Patience > activity.
+
+### Market-Open Check — 08:47 ET
+- Fired PRE-BELL again (13:47 UTC = 08:47 EST; open 09:30). Alpaca paper live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. IEX quotes still Wed's close, not usable.
+- Plan today = HOLD, no entries. Action: NONE. Holding for a live watchlist check after 09:45 ET.
