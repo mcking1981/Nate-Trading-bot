@@ -7271,3 +7271,13 @@ HOLD — no entries today (3-day weekend gap risk, no idea passes the full check
 ### Market-Open Check — 08:47 ET
 - Fired PRE-BELL again (13:47 UTC = 08:47 EST; open 09:30). Alpaca paper live: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. IEX quotes still Wed's close, not usable.
 - Plan today = HOLD, no entries. Action: NONE. Holding for a live watchlist check after 09:45 ET.
+
+### Market-Open Check — 09:46 ET (live, post-bell; same run held past 09:45)
+- Alpaca paper: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). 0/2 wk slots used. SPY $725.53 (-0.6%, low $724.81) — ~0.5% above ~$721.9 BEAR line; VIX 17.39 (09:31 ET). XLC $113.72, XLK $164.06, XLE $62.90. Prices = Yahoo 1-min last (several IEX quotes too wide).
+- COP — NO CONFIRMED SETUP: $138.79 (high $140.42) vs $139.6 — below, breakout failed to hold; no company catalyst, carry.
+- CVX — NO CONFIRMED SETUP: $213.35 (high $215.39) vs $215 close — below, faded; no company catalyst, carry.
+- CRWD — NO CONFIRMED SETUP: $274.01 vs $281 — below; XLK under 50DMA, carry.
+- ABT — NO CONFIRMED SETUP: $111.12 vs $113.34 — below, carry.
+- DIS — NO CONFIRMED SETUP: $134.34 in $131–135 price zone, but XLC $113.72 fails $115.79 condition, carry.
+- META $698.50 vs $737; AVGO $389.77 vs $403; GE $342.78 (-2.4%) vs $361.61; XOM $162.28 vs $165.2; PG $172.90 vs $178.24; JNJ $257.69 vs $267.5; AMD $467.15 vs $490 — NO CONFIRMED SETUP, all below, carry. PANW $527.00, VLO $381.22 (+1.7%) — no trigger set.
+- Action: NONE (plan = HOLD, no Thu entries). No trades, no Telegram.
