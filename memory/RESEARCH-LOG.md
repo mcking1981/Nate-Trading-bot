@@ -7281,3 +7281,54 @@ HOLD — no entries today (3-day weekend gap risk, no idea passes the full check
 - DIS — NO CONFIRMED SETUP: $134.34 in $131–135 price zone, but XLC $113.72 fails $115.79 condition, carry.
 - META $698.50 vs $737; AVGO $389.77 vs $403; GE $342.78 (-2.4%) vs $361.61; XOM $162.28 vs $165.2; PG $172.90 vs $178.24; JNJ $257.69 vs $267.5; AMD $467.15 vs $490 — NO CONFIRMED SETUP, all below, carry. PANW $527.00, VLO $381.22 (+1.7%) — no trigger set.
 - Action: NONE (plan = HOLD, no Thu entries). No trades, no Telegram.
+
+## 2027-01-01 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -1.68% (Thu close $723.41; 50DMA $735.76, 200DMA $738.34, self-computed from Yahoo closes; BEAR line ~$721.0, BULL line ~$750.5) | VIX: 17.69 (Thu close)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. NEW YEAR'S DAY — US market CLOSED; levels are Thu 12/31 closes. Mon 1/4 re-stamp governs; new week 0/2 slots.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (paper endpoint, balance as-of 12/31)
+
+### Macro (Sub-agent 1 synthesis)
+- Thu 12/31: S&P 7,265.61 (-0.90%, 4th straight loss), Nasdaq 24,493.17 (-0.96%), Dow 49,520.78 (-0.88%). Cause: NYT report Trump weighing new Iran strikes + oil, higher yields, AI weakness (CNBC 12/31). No Jan 1 futures quote found.
+- Oil Thu: WTI $80.87 (+5.9%), Brent $90.33 (+3.8% on Yahoo's series; press says +7.1%, unreconciled).
+- 10Y 5.20% (+14bp, 20-day high 5.21%). DXY 107.44 (+0.4%).
+- Iran: Trump Thu evening "Nothing imminent, but Iran is misbehaving" (Clash Report 1/1); blasts reported Bandar Abbas/Qeshm, no verified link to US/Israeli strikes (Gulf News 1/1). No confirmed new US strikes found.
+- Chip law: due to take effect unsigned ~Jan 1 (Troutman, as of 12/30); enactment NOT confirmed. China vowed countermeasures 12/25, none specified.
+- Today: no data. Wk 1/4 (ET): Mon construction spending 10:00; Tue ISM Mfg + JOLTS 10:00; Wed ADP 08:15; Thu claims 08:30, ISM Services 10:00; Fri jobs 08:30 (est 70K, 4.1%). CPI 1/13, FOMC decision 1/27.
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- 2026 full year (price-only, self-computed): XLE +40.3, XLV +16.1, XLK +13.2, XLP +13.1, XLRE +8.3; laggards XLC -3.2, XLY -2.2, XLU -0.2, XLF +0.2. SPY +6.1.
+- 5 days: XLE +2.0, XLV -0.1, XLP -0.6, XLB -0.8; worst XLC -2.3, XLK -2.3, XLRE -2.1. SPY -1.5.
+- Strongest: XLE ($62.74 vs 50DMA $63.02, only sector up Thu), then XLV ($179.66 vs 50DMA $182.31, relative only). Both below 50DMA.
+- Thu close | 50DMA | 200DMA: COP 139.42 | 137.97 | 126.90; CVX 215.87 | 213.61 | 199.42; XOM 163.73 | 164.85 | 157.81; VLO 378.55 | 362.41 | 317.42; ABT 110.01 | 106.27 | 100.58; CRWD 269.57 | 241.71 | 195.36; DIS 133.12 | 123.74 | 107.66; META 703.13 | 649.17 | 631.45; AVGO 386.85 | 342.93 | 370.77; AMD 466.37 | 480.18 | 463.66; GE 340.96 | 328.09 | 325.93; PG 172.63 | 169.96 | 152.35; JNJ 257.09 | 267.46 | 253.41.
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Today: none (holiday). Thu after-hours: no notable reporters found.
+- No large-cap pre-announcements, guidance or M&A found in last 24h (thin coverage).
+- Wk 1/4, company-confirmed: RPM Tue 1/5 BMO; CAG Wed 1/6 BMO; STZ, JEF Wed 1/6 AMC; AYI, SNX, LW Thu 1/7 BMO. Banks from 1/14 (unverified).
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(No entries today — market closed. Watchlist for Mon 1/4; ≤15% ≈ $7.28k/position; re-stamp regime first — if BEAR, 1 trade, ≤10%. Live confirm post-09:45 ET. Max one name per sector.)*
+1. ABT — WATCH, best catalyst (XLV): CMS CY2027 final determination reversed the proposed Cologuard Plus payment cut — verified at CMS by sub-agent; dollar rate unsettled (~$745–760, secondary), reconsideration open to 3/1. Breakout >$113.34, cut ~$105.4 (-7%), target ~$129.2 (2:1), 64sh ≈ $7.25k. Needs XLV >$182.3 (50DMA) for sector check. regime check: PASS on size, FAIL today — not triggered (-2.9%).
+2. CVX — WATCH (XLE): closed $215.87, OVER $215 close trigger on ~1.6x avg volume, but no company catalyst found = checklist fail; move is Iran/oil headlines. With a verified catalyst only: entry >$216.04, cut ~$200.9, target ~$246.3 (2:1), 33sh ≈ $7.1k. regime check: PASS on size, FAIL checklist.
+3. COP — WATCH (XLE, only if CVX not taken): $139.42 vs $139.6; raise trigger to >$140.46 (Thu high, breakout failed there), cut ~$130.6, target ~$160.1 (2:1), 51sh ≈ $7.2k. No catalyst found; director sold $3.2M at ~$139.31. regime check: NOT TRIGGERED, FAIL checklist.
+4. CRWD — WATCH (cyber/XLK): breakout >$281, cut ~$261.3, target ~$320.3, 25sh ≈ $7.0k. Sector news only, no company driver. regime check: NOT TRIGGERED (-4.1%); XLK $162.99 below 50DMA $167.42.
+5. DIS — STAND ASIDE (XLC): $133.12 in $131–135 zone, but XLC $113.92 fails $115.79 re-arm and is worst sector over 5d. regime check: FAIL checklist.
+6. AVGO — STAND ASIDE (XLK): $386.85; re-arm XLK >$167.4 (50DMA) with AVGO >$403.
+7. META >$737 / GE >$361.61 / XOM >$164.9 (50DMA, 20d high) / PG close >$178.24 / JNJ close >$267.5 / AMD close >$490 — WATCH, not triggered. VLO — no catalyst found, no level.
+
+### Risk Factors
+- SPY only ~0.3% above BEAR line (~$721.0): any weak Mon open flips regime to 2 positions / 10% / 1 trade.
+- Iran strike risk over 3-day close: oil gap either way; XLE strength is headline-driven and reversible.
+- Chip law start + unspecified China countermeasures while US market closed.
+- 10Y 5.20% after hawkish FOMC minutes; heavy data week ending in Fri jobs report.
+- Process: market-open cron fires 08:47 ET (pre-bell) — move to 14:47 UTC before Mon.
+- Data: Tavily WORKING again (all queries exit 0; first after weeks of 432 — likely monthly quota reset, so could run out again).
+
+### Decision
+HOLD. Market closed; no idea passes the full checklist. Next entry window Mon 1/4. Patience > activity.
