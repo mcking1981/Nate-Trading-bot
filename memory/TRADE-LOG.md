@@ -2396,3 +2396,14 @@ No session since Friday 8/21 close (`change_today: 0` on all three positions, pr
 **Notes:** No trades. Account flat, 100% cash, 0 positions, 0 open orders. Snapshot ~15:07 ET (pre-close IEX quotes + Yahoo last, not closes): SPY ~$722.1 (~-1.0% vs Wed $729.61), ~-2.0% vs 50DMA — sitting on the ~$721.9 BEAR line after trading below it intraday (low $718.71); VIX 18.39 (high 19.47). Final close decides, not captured this run. Cause of the drop not checked. No trigger hit: COP ~$139.3 just under $139.6; CVX ~$214.8 just under $215 close; both still lack a company catalyst. DIS ~$132.7 in $131–135 zone but XLC ~$113.6 fails $115.79; CRWD ~$269.1 vs $281; ABT ~$110.2 vs $113.34; META ~$699.9 vs $737; AVGO ~$387.9 vs $403 (XLK ~$162.8 below $167.9 re-arm); XOM ~$162.9 vs $165.2; GE ~$339.9 (~-3.3%) vs $361.61; PG ~$172.3 vs $178.24; JNJ ~$256.5 vs $267.5; AMD ~$463.9 vs $490. Day P&L vs logged 12/30 equity $48,502.77 (= Alpaca last_equity). Phase P&L uses $50,000 start. Week of 12/28 final: 0 of 2 CHOP new-trade slots used. Fri 1/1: market closed. Mon 1/4: re-stamp regime off Thu close (BEAR = max 2 positions, 10%, 1 new trade/week); new week's slots open; COP/CVX only with a verified catalyst. 3-day gap risk: possible Iran strikes/oil, chip law effective Jan 1 + China response. Market-open run fired pre-bell again but held to 09:46 ET and did a live check; move cron to 14:47 UTC before Mon. Fix Tavily 432. Patience > activity.
 
 ---
+
+### Jan 1 — EOD Snapshot (Day 218, Friday)
+
+**Portfolio:** $48,502.77 | **Cash:** $48,502.77 (100.0%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$1,497.23 (-2.99%)
+**Regime:** CHOP (SPY -1.68% vs 50DMA $735.76 at Thu close $723.41, VIX 17.69 — per Jan 1 pre-market)
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — |
+**Notes:** New Year's Day — market closed, no trades. Alpaca pull live (equity = last_equity $48,502.77, balance as-of 12/31); 0 positions, 0 open orders. Day P&L vs logged 12/31 equity $48,502.77. Phase P&L uses $50,000 start. Week of 12/28 final: 0 of 2 CHOP new-trade slots used. Mon 1/4: re-stamp regime — SPY only ~0.3% above ~$721.0 BEAR line (BEAR = max 2 positions, 10%, 1 new trade/week); new week's slots open. First choice ABT >$113.34 with XLV >$182.3; CVX >$216.04 or COP >$140.46 only with a verified catalyst (one XLE name only). 3-day gap risk: Iran/oil, chip law + China response. Blocker: market-open cron still fires 08:47 ET (pre-bell) — move to 14:47 UTC before Mon. Tavily working again per pre-market. Patience > activity.
+
+---
