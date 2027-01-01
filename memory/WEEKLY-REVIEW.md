@@ -1177,3 +1177,62 @@ No rule changes this week — performance within thresholds. CHECK A: not trigge
 - Chip bill signing + Wed FOMC minutes = gap risk; Fri 1/1 closed — enter Mon-Wed only
 
 ### Overall Grade: D+
+
+
+---
+
+## Week ending 2027-01-01
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $48,502.77 (Mon 12/28 = Fri 12/25 close) |
+| Ending portfolio | $48,502.77 (Fri 1/1, Alpaca equity; 100% cash; market closed, last session Thu 12/31) |
+| Week return | $0.00 (0.00%) |
+| S&P 500 week | -2.22% (SPX 7,430.93 Thu 12/24 -> 7,265.61 Thu 12/31, Yahoo closes; 12/31 matches CNBC/MarketScreener) |
+| Bot vs S&P | +2.22% |
+| Dominant regime | CHOP (5/5 stamps Mon-Fri; SPY -0.04% to -1.68% vs 50DMA ~$736-739; VIX 15.65 -> 17.69) |
+| Trades | 0 new, 0 closed (W:0 / L:0 / open:0) |
+| Win rate | N/A (no closed trades) |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|---|---|---|---|---|
+| — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|---|---|---|---|---|
+| — | — | — | — | Flat, 100% cash, 0 open orders |
+
+### What Worked
+- 100% cash through a 4-session S&P slide (-2.22%; Thu low 7,217.92) — zero drawdown
+- AVGO stand-aside: closed $404.12 Mon, over the $403 trigger, but failed the sector check (XLK <50DMA) -> $386.85 Thu, avoided ~-4%
+- META pullback not bought without a catalyst: fell through $706–716 to $703.13
+- Market-open runs Mon-Thu held past 09:45 ET and did a live check — entries were executable for the first time in weeks
+- Tavily working again Fri (after weeks of 432)
+
+### What Didn't Work
+- 0% deployed vs 60% CHOP target, 0/2 slots used — 2nd straight week with no entry; flat since 12/15
+- Beat came from cash, not stock selection; phase still -2.99%
+- DIS missed the $131–135 zone by $0.28 at the Mon and Wed checks; later dips into zone had no run to act on them (closed $133.12 Thu, so no gain missed)
+- Energy was the only sector up on the week, but COP/CVX (+2.3% / +2.9%) had no company catalyst -> never eligible
+- Market-open cron still fires 08:47 ET (9th week flagged); works only because the run waits an hour
+
+### Key Lessons
+- Sector check earned its keep: price trigger alone would have bought AVGO into the slide
+- One 09:45 ET look per day misses intraday zone entries — midday needs an entry step or triggers need to be close-based
+- Cash wins down weeks, loses up weeks: last 4 weeks vs S&P ~+2.96 / -3.52 / -1.78 / +2.22 = ~-0.1% net, no edge yet
+
+### Rule Changes This Week
+No rule changes this week — performance within thresholds. CHECK A: not applicable (outperformed by 2.22%). CHECK B: not triggered — this week beat S&P by >2% with 0% drawdown, but last week lagged by 1.78%; both must beat by >2% (CHOP cap already at 15% matrix ceiling anyway). CHECK C: no trades closed; Staples still 1 loss (WMT), needs 2 consecutive. Avoid Sectors block empty, nothing expired to remove.
+
+### Adjustments for Next Week
+- Mon 1/4 re-stamp first: SPY $723.41 is ~0.3% above BEAR line (~$721.0); if BEAR, 1 new trade, ≤10% (~$4.85k), max 2 positions; if CHOP, 2 slots ≤15% (~$7.28k)
+- First choice ABT >$113.34 with XLV >$182.3 (CMS catalyst verified); CVX >$216.04 or COP >$140.46 only with a verified catalyst, one XLE name only; no entry just ahead of Fri 1/8 jobs report
+- Owner action: move market-open cron 13:47 -> 14:47 UTC; decide whether midday gets an entry step
+
+### Overall Grade: C
