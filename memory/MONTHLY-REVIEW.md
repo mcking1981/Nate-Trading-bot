@@ -94,3 +94,30 @@ Template for each entry:
 - XOM (Nov 1 KEEP) stopped out 11/3 on 10% trail @ $169.62, +$297.90 (+4.06%) vs +14.9% peak — never reached +15% tighten trigger; giveback of ~11pp argues for earlier partial tightening in regime flips.
 - Book ~10% deployed (1 of 2 BEAR slots, WMT only); flat cash dodged the mid-Nov drawdown (S&P -8.6% week of 11/16). Phase P&L -2.40% vs $50,000 baseline.
 - Process gaps: Tavily HTTP 432 (quota) 3+ days; DST cron drift caused market-open to fire pre-bell and miss a live WMT trigger 11/23.
+
+---
+
+## Month ending 2027-01-01
+
+### Open Positions at Review Date
+| Ticker | Entry Date | Entry Price | Current Price | Unrealized P&L | Regime at Entry |
+|--------|------------|-------------|---------------|----------------|-----------------|
+| — | — | — | — | — | — |
+
+No open positions this month-end. Alpaca: equity $48,502.77, 100% cash, 0 positions, 0 open orders.
+
+### Position Verdicts
+| Ticker | Thesis Status | Sector Momentum | Verdict | Reasoning |
+|--------|---------------|-----------------|---------|-----------|
+| — | — | — | — | No positions to review |
+
+### Actions Taken
+- None — no open positions. No tightens queued.
+
+### Monthly Observations
+- Regime distribution this month (31 stamps, 12/1–12/31): BEAR x18 (12/1–12/18), CHOP x13 (12/19–12/31), BULL x0. Thu 12/31 close: SPY $723.41 = -1.68% vs 50DMA $735.76 (Yahoo closes), VIX 17.69 → still CHOP, only ~0.3% above the ~$721.0 BEAR line.
+- Sector cooldowns active: none (Avoid Sectors block empty). Staples: 1 failed trade (WMT).
+- December P&L: -$296.85 (-0.61%) vs 11/30 snapshot $48,799.62; SPY -1.30% ($732.92 → $723.41, price only) → ~+0.7pp, from holding cash, not stock picks. Phase P&L -2.99% vs $50,000 baseline.
+- WMT (Dec 1 TIGHTEN) cut 12/15 @ $121.67, -$354.72 (-7.30%) — the month's only closed trade, 0 new entries. Queued 7% trail (~$123.87) was skipped 12/1 (within 3% of price) and never placed; at that level the loss would have been ~$81 smaller before slippage.
+- Flat since 12/15: 0% deployed vs 60% CHOP target, 0 slots used in both CHOP weeks. Market-open cron still fires pre-bell (13:47 UTC); since 12/28 runs hold to ~09:45 ET for a live check, so entries are possible again but none triggered. Move cron to 14:47 UTC.
+- Tavily still HTTP 432 (re-tested this run).
