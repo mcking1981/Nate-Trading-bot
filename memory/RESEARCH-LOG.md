@@ -7332,3 +7332,13 @@ HOLD — no entries today (3-day weekend gap risk, no idea passes the full check
 
 ### Decision
 HOLD. Market closed; no idea passes the full checklist. Next entry window Mon 1/4. Patience > activity.
+
+### Market-Open Check — 08:47 ET (US market CLOSED — New Year's Day; no live session, prices = Thu 12/31 closes)
+- Alpaca paper: equity $48,502.77, 100% cash, 0 positions, 0 orders. Regime CHOP (per pre-market). Latest IEX quotes are stale, wide 12/31 16:00 ET — not used.
+- ABT — NO CONFIRMED SETUP: $110.01 vs $113.34 — below, carry to Mon 1/4.
+- CVX — NO CONFIRMED SETUP: $215.87 vs $216.04 — below; no company catalyst, carry.
+- COP — NO CONFIRMED SETUP: $139.42 vs $140.46 — below; no company catalyst, carry.
+- CRWD — NO CONFIRMED SETUP: $269.57 vs $281 — below; XLK under 50DMA, carry.
+- DIS — NO CONFIRMED SETUP: $133.12 in $131–135 price zone, but XLC $113.92 fails $115.79 condition, carry.
+- AVGO $386.85 vs $403; META $703.13 vs $737; GE $340.96 vs $361.61; XOM $163.73 vs $164.9; PG $172.63 vs $178.24; JNJ $257.09 vs $267.5; AMD $466.37 vs $490 — NO CONFIRMED SETUP, all below, carry. VLO $378.55 — no trigger set.
+- Action: NONE (market closed, plan = HOLD). No trades, no Telegram.
