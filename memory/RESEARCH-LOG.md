@@ -7342,3 +7342,55 @@ HOLD. Market closed; no idea passes the full checklist. Next entry window Mon 1/
 - DIS — NO CONFIRMED SETUP: $133.12 in $131–135 price zone, but XLC $113.92 fails $115.79 condition, carry.
 - AVGO $386.85 vs $403; META $703.13 vs $737; GE $340.96 vs $361.61; XOM $163.73 vs $164.9; PG $172.63 vs $178.24; JNJ $257.09 vs $267.5; AMD $466.37 vs $490 — NO CONFIRMED SETUP, all below, carry. VLO $378.55 — no trigger set.
 - Action: NONE (market closed, plan = HOLD). No trades, no Telegram.
+
+## 2027-01-02 — Pre-market Research
+
+**REGIME: CHOP** | SPY vs 50DMA: -1.68% (Thu close $723.41; 50DMA $735.76, 200DMA $738.34, self-computed from Yahoo closes; BEAR line ~$721.0, BULL line ~$750.5) | VIX: 17.69 (Thu close)
+*(Regime limits: max 4 positions, max 15%/position (≈$7.28k), max 2 new trades/week, 60% target deployed. SATURDAY — market closed; levels are Thu 12/31 closes and PRE-DATE the US/Israel strikes on Iran. BEAR likely Mon 1/4: weekend S&P perp ~-1.4% implies SPY ~$713, under the BEAR line. Mon re-stamp governs; new week 0/2 slots, 0/1 if BEAR.)*
+
+### Account Snapshot
+- Equity: $48,502.77 | Cash: $48,502.77 (100%) | Buying power: $194,011.08 | Daytrade count: n/a | 0 positions, 0 open orders (paper endpoint, balance as-of 1/1)
+
+### Macro (Sub-agent 1 synthesis)
+- **MAJOR: US + Israel launched new joint strikes on Iran Fri 1/1 ~17:39 ET; Trump confirmed (AP, CNN, AFP 1/2).** Iran fired missiles/drones at Israel and Gulf states; 1 dead in Dubai (Madar). Supreme leader targeted, condition unconfirmed. No reports found of oil-facility damage.
+- Shipping: IRGC bans tanker docking at Gulf/Oman terminals from 08:30 ET today (Bernama); US suspended Hormuz transit support (Bloomberg, excerpt only).
+- Oil: Thu settles WTI $80.87, Brent $90.33. Weekend quotes ~+8% (Reuters); Hyperliquid 02:00 ET WTI $88.03, Brent $96.92 (thin, unofficial).
+- S&P weekend perp ~-1.4% (thin); BTC ~$46.9k (-4.9%). ES + oil futures reopen Sun 18:00 ET.
+- 10Y 5.20%, DXY 107.44, VIX 17.69 = Thu closes; no post-strike prints.
+- Chip law: 10-day window lapsed 1/1, reported in effect unsigned (Canadian Mining Report; no public-law number found). No specific China countermeasure found; rare-earth control pause ends 1/10.
+- New: 15% refined-copper tariff effective 1/1, 30% from 1/1/28 (Section 232 proclamation 12/30). Copper +10.1% Thu.
+- Wk 1/4 (ET): Tue ISM Mfg + JOLTS 10:00; Wed ADP 08:15, EIA crude 10:30; Thu claims 08:30, ISM Services 10:00; Fri jobs 08:30 (est +70K, 4.1%).
+
+### Sector Momentum (Sub-agent 2 synthesis)
+- 2026 full year: XLE +40.3, XLV +16.1, XLK +13.2, XLP +13.1; laggards XLC -3.2, XLY -2.2. SPY +6.1 (per 1/1 entry).
+- 5 days: XLE +2.0, XLV -0.1, XLP -0.6, XLB -0.8; worst XLC -2.3, XLK -2.3, XLRE -2.1. SPY -1.5.
+- Strongest: XLE ($62.74 vs 50DMA $63.02), then XLV ($179.66 vs $182.31). Both below 50DMA. Only XLC ($113.92 vs $108.20) is above its 50DMA.
+- Thu closes/DMAs unchanged from 1/1 entry. New: FCX 56.30 (+12.5%, high 57.50) | 50DMA 55.47 | 200DMA 63.34; LLY 1326.73 | 50DMA 1368.95 (no catalyst, skip).
+
+### Earnings Today (Sub-agent 3 synthesis)
+- Saturday — none. No large-cap pre-announcements, guidance or new M&A found in 48h (thin coverage).
+- TSLA Q4 deliveries: consensus ~481.9k, expected ~1/2 (date unconfirmed); no result found yet.
+- Wk 1/4: RPM Tue BMO; CAG Wed BMO; STZ, JEF Wed AMC; AYI, SNX, LW Thu BMO. Banks company-confirmed Thu 1/14: JPM, WFC, C.
+
+### Holdings News (Sub-agent 4 synthesis)
+- No open positions. (Sub-agent 4 not spawned — empty ticker list.)
+
+### Trade Ideas
+*(No entries today — market closed. Watchlist for Mon 1/4; re-stamp regime first — share counts shown CHOP ≤15% / BEAR ≤10% (≈$4.85k, 1 trade/week). Live confirm post-09:45 ET. Max one name per sector. Gap rule: recompute cut/target/shares from actual fill.)*
+1. ABT — WATCH, first choice (XLV): CMS CY2027 final file moves Cologuard Plus to better-paid crosswalk 0433U (verified at CMS 12/29; ~$745 vs $592 is press only; Evercore sees just ~5% ASP uplift in FY27). Breakout >$113.34, cut ~$105.4 (-7%), target ~$129.2 (2:1), 64sh / 42sh. Needs XLV >$182.3. regime check: PASS on size, FAIL today — not triggered (-2.9%).
+2. CVX — WATCH (XLE): >$216.04, cut ~$200.9, target ~$246.3 (2:1), 33sh / 22sh. War likely gaps it over the trigger Mon, but that is an oil headline, not a company catalyst = checklist FAIL. Do not chase the gap. regime check: PASS on size, FAIL checklist.
+3. COP — WATCH (XLE, only if CVX not taken): >$140.46, cut ~$130.6, target ~$160.1 (2:1), 51sh / 34sh. Same catalyst problem. regime check: PASS on size, FAIL checklist.
+4. FCX — NEW WATCH (XLB): dated policy catalyst (copper tariff; one of two US smelter operators). Breakout >$57.50, cut ~$53.5, target ~$65.6 (2:1), 126sh / 84sh. regime check: PASS on size, FAIL checklist — XLB $48.92 is 4.0% below 50DMA, not in momentum; already +12.5%; past tariff pops often faded within a week (secondary source, small sample).
+5. CRWD >$281 / AVGO >$403 (both need XLK >$167.4, now $162.99) / DIS (needs XLC >$115.79) — STAND ASIDE. regime check: FAIL checklist.
+6. META >$737 / GE >$361.61 / XOM >$164.9 / PG close >$178.24 / JNJ close >$267.5 / AMD close >$490 — WATCH, not triggered. VLO — no company catalyst, no level.
+
+### Risk Factors
+- Iran war re-escalation: large Mon gap risk both ways (oil up, equities down); ceasefire headlines could reverse XLE fast.
+- SPY only ~0.3% above BEAR line (~$721.0) before any war reaction.
+- Oil spike + 10Y 5.20% + Jan hike bets = stagflation-type pressure on multiples.
+- Chip law in effect + possible China rare-earth response (pause ends 1/10).
+- Process: market-open cron fires 08:47 ET (pre-bell) — move to 14:47 UTC before Mon.
+- Data: Tavily working; weekend quotes are thin and unofficial — recheck ES/oil after Sun 18:00 ET.
+
+### Decision
+HOLD. Market closed; 100% cash, no exposure to the gap. Mon 1/4: re-stamp regime (BEAR likely), no chasing war gaps. Patience > activity.
